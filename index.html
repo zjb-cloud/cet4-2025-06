@@ -386,6 +386,23 @@ mark.answer-hl:hover{
   .section-body{display:block!important}
   body{background:#fff}
 }
+
+/* ====== Listening rebuild ====== */
+.answer-strip{display:flex;flex-wrap:wrap;gap:.35rem .85rem;background:#f7fafc;border:1px dashed #cbd5e0;border-radius:8px;padding:.6rem .9rem;font-size:.9rem;font-weight:600;color:#2d3748;line-height:1.9}
+.listen-module{margin:1.1rem 0;border-left:3px solid #90cdf4;padding-left:.9rem}
+.listen-module-head{font-weight:700;color:#2c5282;margin-bottom:.45rem;font-size:.98rem}
+.listen-module-head .mini-note{font-weight:400;color:#a0aec0;font-size:.8rem;display:block;margin-top:.15rem}
+details.listen-transcript{background:#f7fafc;border:1px solid #e2e8f0;border-radius:6px;padding:.5rem .8rem;margin:.45rem 0}
+details.listen-transcript summary{cursor:pointer;font-weight:600;color:#4a5568;font-size:.88rem}
+.lt-en{font-size:.9rem;line-height:1.8;color:#1a202c;margin:.55rem 0 .15rem}
+.lt-zh{font-size:.86rem;line-height:1.7;color:#718096;margin:0 0 .7rem;padding-left:.6rem;border-left:2px solid #e2e8f0}
+.listen-q{border:1px solid #e2e8f0;border-radius:8px;padding:.7rem .95rem;margin:.6rem 0;background:#fff}
+.listen-q .q-options{display:flex;flex-direction:column;gap:.18rem;margin:.4rem 0 .5rem;padding:0;background:none;border:none}
+.listen-q .q-opt{font-size:.9rem;line-height:1.6;padding:2px 7px;border-radius:4px}
+.listen-q .q-opt.correct{background:#e6f5e9;border:1px solid #9ae6b4;color:#1a7a2e;font-weight:600}
+.en-quote{font-size:.88rem;line-height:1.65;color:#2d3748;font-style:italic;margin:.15rem 0 .1rem;padding-left:.6rem;border-left:2px solid #f6e05e}
+.zh-quote{font-size:.84rem;line-height:1.6;color:#718096;margin:0 0 .45rem;padding-left:.6rem;border-left:2px solid #e2e8f0}
+
 </style>
 </head>
 <body>
@@ -426,12 +443,12 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is considering whether to make <span class="hl">College Chinese</span> a compulsory course for all students. You are to write an essay to express your view. (120-180 words)</p>
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is <span class="hl">seeking students' opinions</span> on the necessity of making <span class="hl">College Chinese</span> a compulsory course. You are now to write an essay to express your view. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.</p>
 
       <div class="strategy-box blue">
         <h4>🧠 审题三步</h4>
         <ol class="step-list">
-          <li><strong>划关键词</strong>：College Chinese / compulsory course / all students → 辩论性质"是否设为必修"</li>
+          <li><strong>划关键词</strong>：seeking students' opinions / necessity / compulsory course → 辩论性质"是否该设为必修"（题目要 express your view，不是提建议）</li>
           <li><strong>定立场</strong>：赞同！观点越鲜明越好写 → 传统文化+语言能力双重论证</li>
           <li><strong>列框架</strong>：重要性（both 文化+实用）→ 课程设计建议 → 总结观点</li>
         </ol>
@@ -466,65 +483,521 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <div class="tip-box"><strong>答案速查：</strong>1C 2A 3D 4B 5D 6A 7C 8B 9C 10D 11A 12B 13A 14D 15C 16A 17B 18C 19D 20B 21C 22A 23B 24D 25C</div>
-
-      <div class="strategy-box">
-        <h4>📡 信号词定位法（四级听力核心技巧）</h4>
-        <p>四级听力遵循"<strong>信号词后必有答案</strong>"原则。下面每篇列出关键信号词和听到后要做什么：</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>News 1 (1-2题)：Tariq "Corn Kid" — 玉米大使</h4>
-        <p class="passage-para"><span class="para-num">[Q1]</span> A 7-year-old boy named Tariq became an internet sensation... <mark class="answer-hl" data-q="Q1">He actually posted videos about his love for corn</mark>. He later became known as the "Corn Kid" and was appointed as a <mark class="answer-hl" data-q="Q2">corn ambassador</mark> by the South Dakota Corn Council.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">actually</span>（Q1答案前出现转折信号）→ <span class="hl">became</span>（Q2身份转变信号）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>News 2 (3-4题)：Postal Key Theft — 邮件被盗</h4>
-        <p class="passage-para"><span class="para-num">[Q3]</span> Mail theft is increasing <mark class="answer-hl" data-q="Q3">because criminals are stealing postal keys</mark>. <mark class="answer-hl" data-q="Q4">In fact, these keys can be sold for thousands of dollars on the black market</mark>.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">because</span>（Q3原因题，because后就是答案）→ <span class="hl">in fact</span>（Q4事实强调信号）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>News 3 (5-7题)：Fast Fashion &amp; Environment — 快时尚环境问题</h4>
-        <p class="passage-para"><span class="para-num">[Q5]</span> <mark class="answer-hl" data-q="Q5">The problem is that fast fashion produces massive textile waste</mark>. <mark class="answer-hl" data-q="Q6">Especially, microplastics from synthetic fabrics are polluting oceans</mark>. Experts <mark class="answer-hl" data-q="Q7">suggest consumers buy fewer but better-quality clothes</mark>.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">the problem is</span>（Q5问题是什么）→ <span class="hl">especially</span>（Q6强调）→ <span class="hl">suggest</span>（Q7建议）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>Conversation 1 (8-11题)：Mary's Commute — 通勤太热</h4>
-        <p class="passage-para"><span class="para-num">[Q8-11]</span> Mary complains about her daily commute. <mark class="answer-hl" data-q="Q8">But the subway has no air conditioning</mark>. <mark class="answer-hl" data-q="Q9">The reason why she takes the subway is because it's the fastest option</mark>. She <mark class="answer-hl" data-q="Q10">used to drive but parking is too expensive</mark>. She <mark class="answer-hl" data-q="Q11">suggests the city install air conditioning in all subway cars</mark>.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">but</span>（Q8核心问题）→ <span class="hl">the reason why</span>（Q9原因）→ <span class="hl">used to</span>（Q10过去对比）→ <span class="hl">suggest</span>（Q11建议）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>Conversation 2 (12-15题)：Johnny's Surgery — 整形去疤痕</h4>
-        <p class="passage-para"><span class="para-num">[Q12-15]</span> Johnny decided to have plastic surgery. <mark class="answer-hl" data-q="Q12">Actually, he wanted to remove a scar from his face</mark>. He chose the surgery <mark class="answer-hl" data-q="Q13">because the scar made him feel self-conscious</mark>. <mark class="answer-hl" data-q="Q14">But the recovery was more painful than expected</mark>. <mark class="answer-hl" data-q="Q15">The most important thing is that he feels more confident now</mark>.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">actually</span>（Q12真相）→ <span class="hl">because</span>（Q13原因）→ <span class="hl">but</span>（Q14转折）→ <span class="hl">the most important</span>（Q15最高级强调）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>Passage 1 (16-18题)：Origin of Language — 语言起源</h4>
-        <p class="passage-para"><span class="para-num">[Q16]</span> <mark class="answer-hl" data-q="Q16">First, early humans may have imitated natural sounds</mark> — like animal calls and thunder. <mark class="answer-hl" data-q="Q17">Second, gestures may have preceded spoken language</mark>. <mark class="answer-hl" data-q="Q18">Finally, the vocal theory suggests that sounds emerged from emotional expressions</mark> like cries of pain or joy.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">first...second...finally</span>（顺序词直接定位三道题，依次对应 Q16→Q17→Q18）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>Passage 2 (19-21题)：Showing Off Social Status — 炫耀社会地位</h4>
-        <p class="passage-para"><span class="para-num">[Q19]</span> Many people buy luxury goods to signal status. <mark class="answer-hl" data-q="Q19">However, this strategy often backfires</mark>. <mark class="answer-hl" data-q="Q20">As a result, people who flaunt wealth are perceived as less likable</mark>. <mark class="answer-hl" data-q="Q21">In fact, subtle signals of status are more effective</mark> than obvious displays.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">however</span>（Q19转折）→ <span class="hl">as a result</span>（Q20因果）→ <span class="hl">in fact</span>（Q21强调真实情况）</p>
-      </div>
-
-      <div class="passage-box">
-        <h4>Passage 3 (22-25题)：Human Fascination with Animals — 动物迷恋</h4>
-        <p class="passage-para"><span class="para-num">[Q22]</span> Humans are fascinated by animals <mark class="answer-hl" data-q="Q22">because they represent a world different from our own</mark>. <mark class="answer-hl" data-q="Q23">But this fascination has led to ethical concerns about zoos</mark>. <mark class="answer-hl" data-q="Q24">The reason modern zoos focus on conservation is to address these concerns</mark>. <mark class="answer-hl" data-q="Q25">Today, many zoos prioritize animal welfare and education</mark> over entertainment.</p>
-        <p><strong>🔑 信号词</strong>：<span class="hl">because</span>（Q22原因）→ <span class="hl">but</span>（Q23转折引出问题）→ <span class="hl">the reason</span>（Q24原因）→ <span class="hl">today</span>（Q25时间对比）</p>
-      </div>
-
       <div class="strategy-box orange">
-        <h4>⚡ 考场听力实战口诀</h4>
-        <p>🎯 <strong>三部曲</strong>：①读题时圈选项差异词（名词/动词/数字）→ ②听到 <span class="hl">but / because / actually / however / suggest</span> 立刻警觉，下一句就是答案 → ③错过就果断跳，不纠结</p>
+        <h4>🎧 做题方式：先听题，再看原文</h4>
+        <p>本站不托管音频。录音请到 <a href="https://english-exam.lazynote.cn/cet4/sections/listening/2025-06-1/" target="_blank" rel="noopener">懒笔记听力页</a> 在线播放（或下载听力 PDF）。建议流程：<strong>盲听一遍 → 对答案 → 精读原文稿 → 回来查下面每题的定位句</strong>。</p>
+        <p>下面 25 题的题干、选项、答案、原文定位句全部按官方答案逐题核对，一字未改。</p>
       </div>
+
+      <h4>✅ 25题答案速查</h4>
+      <div class="answer-strip">1 A · 2 B · 3 A · 4 D · 5 C · 6 D · 7 B · 8 A · 9 C · 10 C · 11 B · 12 D · 13 B · 14 C · 15 D · 16 B · 17 A · 18 D · 19 C · 20 A · 21 D · 22 B · 23 C · 24 D · 25 A</div>
+
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 1 · 第1–2题 <span class="mini-note">Questions 1 and 2 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，2 段）</summary>
+          <p class="lt-en">Everything changed for 7-year-old Tariq when he slapped some butter on an ear of corn. He knew it tasted good, but butter made it better. His passion for produce got him a position as South Dakota's official Corn Ambassador.</p>
+          <p class="lt-zh">当7岁的Tariq在一根玉米上抹了些黄油时，一切都改变了。他知道玉米本来就好吃,但黄油让它变得更美味。他对农产品的热情为他赢得了南达科他州官方玉米大使的职位。</p>
+          <p class="lt-en">Tariq's profession of love for his favorite vegetable earned him the name "the Corn Kid". This was after his online interview attracted millions of views and was made into a song. South Dakota is one of the top corn producers in America. The corn provides nourishment across the globe. Tariq said, "Not everyone has to like corn, but everyone should definitely try it, especially with butter." Tariq and his family were invited to South Dakota to attend the honorary ceremony at the state's Corn Palace. Officials wanted to highlight South Dakota's two largest industries: tourism and agriculture. Tariq couldn't believe his eyes when he saw the palace made of corn.</p>
+          <p class="lt-zh">Tariq对他最喜爱的蔬菜表白的热情为他赢得了"玉米小子"的称号。这是在他的网络访谈吸引了数百万次观看并被制作成一首歌曲之后。南达科他州是美国顶级玉米生产州之一。这些玉米为全球提供营养。Tariq说:"不是每个人都必须喜欢玉米,但每个人都绝对应该尝试一下,尤其是配上黄油。"Tariq和他的家人受邀前往南达科他州参加在该州玉米宫举行的荣誉仪式。官员们希望突出南达科他州最大的两个产业:旅游业和农业。当Tariq看到用玉米建造的宫殿时,简直不敢相信自己的眼睛。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>1.</strong> How did Tariq make corn taste better? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) By slapping some butter on it.</span>
+            <span class="q-opt">B) By enhancing its nourishment.</span>
+            <span class="q-opt">C) By growing it in South Dakota.</span>
+            <span class="q-opt">D) By cooking it in vegetable oil.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Everything changed for 7-year-old Tariq when he slapped some butter on an ear of corn. He knew it tasted good, but butter made it better."</p>
+          <p class="zh-quote">对 7 岁的塔里克来说，当他往一根玉米上抹了点黄油时，一切都变了。他本就知道玉米好吃，但黄油让它更好吃了。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">but 后点出"黄油让它更好吃"</strong>。答案句的信号是转折词 but：but butter made it better 直接把 butter 和 made it better 挂钩，正好回答"怎么让玉米更好吃"，转折之后的这半句才是落点。</p>
+          <p><strong>🔄 替换：</strong>he slapped some butter on an ear of corn ↔ By slapping some butter on it.（an ear of corn 被代词 it 概括）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>2.</strong> Why were Tariq and his family invited to South Dakota? <span class="badge badge-gray">目的题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) To introduce their corn to tourists.</span>
+            <span class="q-opt correct">B) To attend an honorary ceremony.</span>
+            <span class="q-opt">C) To share experience with other corn growers.</span>
+            <span class="q-opt">D) To exhibit their corn at the state's Corn Palace.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Tariq and his family were invited to South Dakota to attend the honorary ceremony at the state's Corn Palace."</p>
+          <p class="zh-quote">塔里克和他的家人受邀前往南达科他，去参加该州玉米宫举行的荣誉典礼。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">invited to… to attend… 把人和目的连起来</strong>。答案信号是 invited 后接的目的不定式：were invited to South Dakota to attend the honorary ceremony，to attend 直接说明受邀目的就是参加荣誉典礼，这句一字对上题干所问。</p>
+          <p><strong>🔄 替换：</strong>to attend the honorary ceremony ↔ To attend an honorary ceremony.（the→an，去掉地点状语，核心动作不变）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 2 · 第3–4题 <span class="mini-note">Questions 3 and 4 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，4 段）</summary>
+          <p class="lt-en">Two arrests were announced Thursday. The arrests were in connection with a string of mail thefts from U.S. Postal Service's collection boxes in Marion County and for the possession of a stolen postal key, according to the Department of Justice.</p>
+          <p class="lt-zh">周四宣布了两起逮捕行动。据司法部称,这些逮捕与Marion County美国邮政管理局收集箱的一系列邮件盗窃案以及持有被盗邮政钥匙有关。</p>
+          <p class="lt-en">Jordan Jax and Tarod Goodman, both 23, were arrested after evidence gathered in an investigation showed the pair stole mail on multiple occasions using a postal key, according to a news release.</p>
+          <p class="lt-zh">据新闻稿称,23岁的Jordan Jax和Tarod Goodman在调查中收集的证据显示两人多次使用邮政钥匙盗窃邮件后被逮捕。</p>
+          <p class="lt-en">Jax and Goodman stole mail for around four months. Investigators reviewed videos of the collection boxes; the video showed the two men loading the stolen mail into Jax's vehicle. Investigators were also able to recover the key that was used to open the collection boxes.</p>
+          <p class="lt-zh">Jax和Goodman盗窃邮件约四个月。调查人员查看了收集箱的监控视频;视频显示两名男子将被盗邮件装入Jax的车辆。调查人员还找回了用于打开收集箱的钥匙。</p>
+          <p class="lt-en">Jax and Goodman each face up to five years in federal prison in the mail thefts and up to ten years for possession of the postal key.</p>
+          <p class="lt-zh">Jax和Goodman各自面临邮件盗窃罪最高五年联邦监禁,以及持有邮政钥匙罪最高十年监禁。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>3.</strong> What did Jordan Jax and Tarod Goodman do according to a news release? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) Stole mail several times.</span>
+            <span class="q-opt">B) Forged postal keys illegally.</span>
+            <span class="q-opt">C) Attacked postmen on multiple occasions.</span>
+            <span class="q-opt">D) Broke a number of postal collection boxes.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Jordan Jax and Tarod Goodman, both 23, were arrested after evidence gathered in an investigation showed the pair stole mail on multiple occasions using a postal key, according to a news release."</p>
+          <p class="zh-quote">据一份新闻稿，乔丹·贾克斯和塔罗德·古德曼，两人均为 23 岁，在一项调查所收集的证据显示二人多次盗窃邮件、并使用了一把邮政钥匙后，被逮捕。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干来源词回扣定位</strong>。题干里的 according to a news release 与录音 according to a news release 逐字对应，这处来源短语就是定位信号：它出现的那一句正是承载答案的句子，紧接的 stole mail on multiple occasions 即两人所做之事。</p>
+          <p><strong>🔄 替换：</strong>stole mail on multiple occasions ↔ Stole mail several times.（多次的同义改写）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>4.</strong> What do Jordan Jax and Tarod Goodman face? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) A sentence for life.</span>
+            <span class="q-opt">B) Loss of all their possessions.</span>
+            <span class="q-opt">C) Twenty-three years' hard labor.</span>
+            <span class="q-opt correct">D) Up to fifteen years in prison.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P4</span></p>
+          <p class="en-quote">"Jax and Goodman each face up to five years in federal prison in the mail thefts and up to ten years for possession of the postal key."</p>
+          <p class="zh-quote">贾克斯和古德曼二人因盗窃邮件各面临最高五年的联邦监禁，并因持有邮政钥匙各面临最高十年监禁。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干动词 face 原句重现</strong>。题干的 face 在录音 each face up to five years 里原样念出，这处动词回扣即定位信号；该句把两项刑期 up to five years 与 up to ten years 一并给出，正是答案所在。</p>
+          <p><strong>🔄 替换：</strong>up to five years in federal prison ↔ Up to fifteen years in prison.（两项刑期相加得十五年） ／ up to ten years for possession of the postal key ↔ Up to fifteen years in prison.（另一项刑期并入总数）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 3 · 第5–7题 <span class="mini-note">Questions 5 to 7 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，4 段）</summary>
+          <p class="lt-en">Can fast-fashion be sustainable? Researchers think yes. Identifying why the fast-fashion business model creates waste and determining whether regulators can establish incentives for consumers and manufacturers are steps to reduce waste.</p>
+          <p class="lt-zh">快时尚能否实现可持续发展？研究人员认为可以。确定快时尚商业模式为何会造成浪费，以及判断监管机构能否建立激励机制来引导消费者和制造商，是减少浪费的关键步骤。</p>
+          <p class="lt-en">Recently, the clothing industry has come under attack for creating a waste problem with serious environmental consequences. In the absence of environmentally and economically feasible recycling options, fast-fashion manufacturers pump out low-quality clothes produced in high volumes that are worn only a few times and then discarded.</p>
+          <p class="lt-zh">近年来，服装行业因制造严重的环境后果的废物问题而受到抨击。在缺乏环境和经济上可行的回收选择的情况下，快时尚制造商大量生产低质量的服装，这些服装只穿几次就被丢弃。</p>
+          <p class="lt-en">The researchers put forth policy contributions, ranging from sustainable disposal of leftover stock to production tax to incentivize both manufacturers and consumers to be more waste conscious.</p>
+          <p class="lt-zh">研究人员提出了一系列政策建议，从可持续处置剩余库存到征收生产税，以激励制造商和消费者更加注重减少浪费。</p>
+          <p class="lt-en">In order to devise effective policies to curb the environmental impact of the clothing industry, it is important to identify the source of the problem in the supply chain. Manufacturers, consumers, and regulatory bodies can then take an informed approach to recognize the environmental impact of fast-fashion and to design an ecosystem to reduce waste, incentivize innovation, and create new business models to manage waste.</p>
+          <p class="lt-zh">为了制定有效的政策来遏制服装行业对环境的影响，确定供应链中问题的根源至关重要。然后，制造商、消费者和监管机构可以采取知情的方法来认识快时尚的环境影响，并设计一个生态系统来减少浪费、激励创新以及创建新的商业模式来管理废物。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>5.</strong> Why has the clothing industry come under attack? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It escapes regulation and misleads consumers.</span>
+            <span class="q-opt">B) It ignores economically feasible recycling options.</span>
+            <span class="q-opt correct">C) It creates waste and severely impacts the environment.</span>
+            <span class="q-opt">D) It produces clothes affordable only to a tiny minority.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Recently, the clothing industry has come under attack for creating a waste problem with serious environmental consequences."</p>
+          <p class="zh-quote">最近，服装业因制造废物问题、带来严重环境后果而受到抨击。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干原词 come under attack 复现处</strong>。录音中 has come under attack for 与题干 come under attack 几乎一字不差，听到这个短语就锁定这句；紧跟 for 后面的内容正是被抨击的原因，即答案所在。</p>
+          <p><strong>🔄 替换：</strong>creating a waste problem ↔ It creates waste（动名词转一般现在时） ／ serious environmental consequences ↔ severely impacts the environment（名词短语改写成动词短语）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>6.</strong> Why did the researchers put forth such policies as production tax? <span class="badge badge-gray">目的题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) To cut consumers' expenses in buying quality clothes.</span>
+            <span class="q-opt">B) To enable the whole fast-fashion industry to be sustainable.</span>
+            <span class="q-opt">C) To incentivize manufacturers to be more consumer-friendly.</span>
+            <span class="q-opt correct">D) To urge manufacturers and consumers to reduce waste.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P3</span></p>
+          <p class="en-quote">"The researchers put forth policy contributions, ranging from sustainable disposal of leftover stock to production tax to incentivize both manufacturers and consumers to be more waste conscious."</p>
+          <p class="zh-quote">研究者提出了一系列政策建议，从对剩余库存的可持续处理到征收生产税，目的是激励生产商和消费者都更有减废意识。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">目的状语 to incentivize</strong>。录音里 to incentivize both manufacturers and consumers to be more waste conscious 是 production tax 后面的目的状语，to incentivize 就是表目的的信号，它后面的内容正是这些政策要达成的目标。</p>
+          <p><strong>🔄 替换：</strong>incentivize both manufacturers and consumers ↔ urge manufacturers and consumers（同义动词替换） ／ to be more waste conscious ↔ to reduce waste（概括式改写）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>7.</strong> What should be done first to eliminate the harm caused by the clothing industry? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Recognizing the impact on consumers.</span>
+            <span class="q-opt correct">B) Identifying the source of the problem.</span>
+            <span class="q-opt">C) Abandoning the current business model.</span>
+            <span class="q-opt">D) Establishing powerful regulatory bodies.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P4</span></p>
+          <p class="en-quote">"In order to devise effective policies to curb the environmental impact of the clothing industry, it is important to identify the source of the problem in the supply chain."</p>
+          <p class="zh-quote">为了制定有效政策来遏制服装业对环境的影响，关键是先找出供应链中问题的根源。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">强调句 it is important to</strong>。录音 it is important to identify the source of the problem 用 it is important to 强调首要之事，这就是表先后、表首要的信号词；它后面的动作 identify the source 即题目问的第一步。</p>
+          <p><strong>🔄 替换：</strong>identify the source of the problem ↔ Identifying the source of the problem（动词原形转动名词，近乎原句）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">💬 Conversation 1 · 第8–11题 <span class="mini-note">Questions 8 to 11 are based on the conversation you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，13 段）</summary>
+          <p class="lt-en">M: Hey Mary, you seem to be very much annoyed. What happened?</p>
+          <p class="lt-zh">M: 嘿，Mary，你看起来很烦恼。怎么了?</p>
+          <p class="lt-en">W: Rush hour in this city is killing me.</p>
+          <p class="lt-zh">W: 这个城市的高峰期快把我逼疯了。</p>
+          <p class="lt-en">M: Ah, yes. Rush hour is terrible, especially in the morning between 8 and 9. But what else can you expect in a city this big?</p>
+          <p class="lt-zh">M: 啊，是的。高峰期确实很糟糕，尤其是早上8点到9点之间。但在这么大的城市里你还能指望什么呢?</p>
+          <p class="lt-en">W: Well, I think the local government could help improve things. I mean, getting rid of rush hour may be impossible, but it could be made more tolerable, don't you think?</p>
+          <p class="lt-zh">W: 嗯，我觉得当地政府可以帮忙改善一下。我的意思是，消除高峰期可能不太可能，但可以让它变得更能忍受一些，你不觉得吗?</p>
+          <p class="lt-en">M: Um… but I'm not sure how.</p>
+          <p class="lt-zh">M: 嗯……但我不太确定怎么做。</p>
+          <p class="lt-en">W: Well, for example, the subway system could have air conditioning. I know many cities in the world have air conditioning in their subway, so why can't we? It gets so hot in the summer. I can hardly breathe down there. And add to that the rush-hour crowds with strangers packed close together in the subway carriages, the whole thing is just horrible.</p>
+          <p class="lt-zh">W: 嗯，比如说，地铁系统可以装空调。我知道世界上很多城市的地铁都有空调，那我们为什么不能有呢?夏天的时候太热了。我在下面几乎喘不过气来。再加上高峰期的人群，陌生人在地铁车厢里挤在一起，整个事情简直太可怕了。</p>
+          <p class="lt-en">M: Ah, yes, you are completely right. The trains here are too old. The government should definitely invest in new ones with air conditioning. I guess I'm fortunate I take the bus instead.</p>
+          <p class="lt-zh">M: 啊，是的，你说得完全对。这里的列车太旧了。政府绝对应该投资购买带空调的新列车。我想我很幸运，我坐公交车。</p>
+          <p class="lt-en">W: Oh, that's much better.</p>
+          <p class="lt-zh">W: 哦，那好多了。</p>
+          <p class="lt-en">M: Yeah, it's more convenient. Bus No. 36 goes straight from my house to the office. It's a 30-minute ride and I don't have to make any changes.</p>
+          <p class="lt-zh">M: 是啊，更方便。36路公交车从我家直达办公室。30分钟的车程，而且不用换乘。</p>
+          <p class="lt-en">W: That sounds nice. I tell you, my current commute is killing me. Maybe I should move closer to the office.</p>
+          <p class="lt-zh">W: 听起来不错。告诉你，我现在的通勤快把我逼疯了。也许我应该搬到离办公室近一点的地方。</p>
+          <p class="lt-en">M: Well, I know a great housing agent. I found the flat I'm living in now through him. And I love it.</p>
+          <p class="lt-zh">M: 嗯，我认识一个很棒的房产中介。我现在住的公寓就是通过他找到的。我很喜欢。</p>
+          <p class="lt-en">W: Hmm, could you send me his number, please?</p>
+          <p class="lt-zh">W: 嗯，你能把他的号码发给我吗?</p>
+          <p class="lt-en">M: Sure thing. Just tell him exactly what you are looking for and I'm sure he will find something good.</p>
+          <p class="lt-zh">M: 当然可以。只要告诉他你具体在找什么，我相信他会找到好房子的。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>8.</strong> Why is the woman complaining? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) The city's rush-hour traffic is intolerable.</span>
+            <span class="q-opt">B) She cannot avoid rush-hour traffic.</span>
+            <span class="q-opt">C) The local government is inefficient.</span>
+            <span class="q-opt">D) The city is too big to move around easily.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Rush hour in this city is killing me."</p>
+          <p class="zh-quote">这座城市的高峰期真要把我折腾死了。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">她开口的第一句直接吐槽</strong>。男方问"你怎么这么烦/出什么事了"之后，女方应答的第一句 Rush hour in this city is killing me. 就是直接吐槽，is killing me 这种强烈情绪用语正是抱怨的落点信号——被问者的第一反应往往就是答案句。</p>
+          <p><strong>🔄 替换：</strong>Rush hour in this city is killing me. ↔ The city's rush-hour traffic is intolerable.（is killing me 改写成 intolerable）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>9.</strong> What does the woman suggest doing? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Upgrading subway carriages.</span>
+            <span class="q-opt">B) Increasing the number of bus routes.</span>
+            <span class="q-opt correct">C) Air conditioning the city's subway.</span>
+            <span class="q-opt">D) Learning from other big cities.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P6</span></p>
+          <p class="en-quote">"Well, for example, the subway system could have air conditioning. I know many cities in the world have air conditioning in their subway, so why can't we?"</p>
+          <p class="zh-quote">比如说，地铁系统可以装空调嘛。我知道世界上很多城市的地铁都有空调，咱们为什么不能有呢？</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">建议信号 could 与 why can't we</strong>。the subway system could have air conditioning 里的 could（可以…）就是建议信号，紧接着 why can't we（咱为什么不能）用反问加重了这条提议——could + 反问，正是"我建议这么做"的落点。</p>
+          <p><strong>🔄 替换：</strong>the subway system could have air conditioning ↔ Air conditioning the city's subway.（句子改写成动名词短语）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>10.</strong> What do we learn about the man from the conversation? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) He suffers from rush-hour crowding too.</span>
+            <span class="q-opt">B) He is fortunate to live very near to work.</span>
+            <span class="q-opt correct">C) He takes a half-hour bus ride to work.</span>
+            <span class="q-opt">D) He is going to move closer to his office.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P9</span></p>
+          <p class="en-quote">"Yeah, it's more convenient. Bus No. 36 goes straight from my house to the office. It's a 30-minute ride and I don't have to make any changes."</p>
+          <p class="zh-quote">对，公交更方便。36 路车从我家直达办公室，车程 30 分钟，中途不用换乘。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">男方自述上班方式 + 数字 30-minute</strong>。Bus No. 36 goes straight from my house to the office 是男方在讲自己怎么上班，紧跟的 It's a 30-minute ride 给出具体时长——"自述 + 数字"是细节题最硬的落点信号，听到数字就要立刻记下。</p>
+          <p><strong>🔄 替换：</strong>It's a 30-minute ride ↔ He takes a half-hour bus ride to work.（30-minute 换说成 half-hour） ／ Bus No. 36 goes straight from my house to the office ↔ bus ride to work（坐公交去办公室=坐公交上班）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>11.</strong> What does the woman ask the man to do at the end of the conversation? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Recommend to her a good house near his office.</span>
+            <span class="q-opt correct">B) Send her his housing agent's telephone number.</span>
+            <span class="q-opt">C) Tell her exactly what kind of property to look for.</span>
+            <span class="q-opt">D) Make sure the agent finds something good for her.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P12</span></p>
+          <p class="en-quote">"Hmm, could you send me his number, please?"</p>
+          <p class="zh-quote">嗯，你能把他的电话号码发给我吗？</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">请求句 could you…please</strong>。could you send me his number, please? 用 could you…please 提出请求，正是"请对方做某事"的标准信号，且出现在对话末尾，与题干"at the end"对得上——这就是答案句。</p>
+          <p><strong>🔄 替换：</strong>could you send me his number, please? ↔ Send her his housing agent's telephone number.（his number 补全为中介的电话号码）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">💬 Conversation 2 · 第12–15题 <span class="mini-note">Questions 12 to 15 are based on the conversation you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，18 段）</summary>
+          <p class="lt-en">M: Did you hear about Johnny?</p>
+          <p class="lt-zh">M: 你听说Johnny的事了吗？</p>
+          <p class="lt-en">W: No. Why? Is he okay?</p>
+          <p class="lt-zh">W: 没有。怎么了？他还好吗？</p>
+          <p class="lt-en">M: He had some plastic surgery done.</p>
+          <p class="lt-zh">M: 他做了整形手术。</p>
+          <p class="lt-en">W: What? Why?</p>
+          <p class="lt-zh">W: 什么？为什么？</p>
+          <p class="lt-en">M: Do you remember he had a scar on his face?</p>
+          <p class="lt-zh">M: 你还记得他脸上有道疤吗？</p>
+          <p class="lt-en">W: Yes, of course. He always had that. I've known him since primary school, and I always remember him having that on his cheek.</p>
+          <p class="lt-zh">W: 记得，当然记得。他一直都有那道疤。我从小学就认识他了，一直记得他脸颊上有那道疤。</p>
+          <p class="lt-en">M: Well, he had it fixed.</p>
+          <p class="lt-zh">M: 嗯，他把它修复了。</p>
+          <p class="lt-en">W: Fixed? What do you mean? You can't fix a scar.</p>
+          <p class="lt-zh">W: 修复？什么意思？疤痕是修复不了的。</p>
+          <p class="lt-en">M: You know what I mean? He had an operation done on it, plastic surgery, in order to cover it and make it less noticeable.</p>
+          <p class="lt-zh">M: 你懂我的意思吧？他做了个手术，整形手术，用来遮盖疤痕，让它不那么明显。</p>
+          <p class="lt-en">W: Oh, well, that's ridiculous, isn't it? It was noticeable, sure. But it wasn't an ugly scar. It never occurred to me that he should have it taken care of like that.</p>
+          <p class="lt-zh">W: 哦，这太荒唐了，不是吗？那道疤确实挺明显的。但它并不丑。我从来没想过他应该那样处理它。</p>
+          <p class="lt-en">M: I agree. I can understand some scars and physical defects can be ugly and distracting, but not Johnny's. In fact, I thought it added character… like it gave him a certain uniqueness.</p>
+          <p class="lt-zh">M: 我同意。我能理解有些疤痕和身体缺陷可能很丑、很扎眼，但Johnny的不是。事实上，我觉得那道疤为他增添了个性……让他有了某种独特性。</p>
+          <p class="lt-en">W: He must have felt differently though. He must have felt self-conscious and insecure, perhaps.</p>
+          <p class="lt-zh">W: 但他肯定想法不一样。他可能觉得难为情、不自信吧。</p>
+          <p class="lt-en">M: No, no, that's not the reason. He was totally fine with his scar. As you said, he had had it for most of his life.</p>
+          <p class="lt-zh">M: 不，不，不是那个原因。他对自己的疤完全没问题。就像你说的，他大半辈子都带着那道疤。</p>
+          <p class="lt-en">W: Then why did he have the operation?</p>
+          <p class="lt-zh">W: 那他为什么要做手术？</p>
+          <p class="lt-en">M: Because his girlfriend wanted him to.</p>
+          <p class="lt-zh">M: 因为他女朋友想让他做。</p>
+          <p class="lt-en">W: What? That's so superficial and selfish of her. If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend.</p>
+          <p class="lt-zh">W: 什么？她也太肤浅、太自私了。如果Johnny的女朋友不喜欢真实的他，那她就不配做他女朋友。</p>
+          <p class="lt-en">M: You are right. So he is insane to give in to her like that. But when I told him, he said he loves her and would just do what she wants him to.</p>
+          <p class="lt-zh">M: 你说得对。所以他那样向她妥协简直疯了。但当我跟他说的时候，他说他爱她，愿意做她想让他做的事。</p>
+          <p class="lt-en">W: What a fool he is.</p>
+          <p class="lt-zh">W: 他真是个傻瓜。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>12.</strong> What does the man say about Johnny? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) He was remembered for the scar on his cheek.</span>
+            <span class="q-opt">B) He received a heart operation a few days ago.</span>
+            <span class="q-opt">C) He used to wear a sad face in school.</span>
+            <span class="q-opt correct">D) He had some plastic surgery done.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P3</span></p>
+          <p class="en-quote">"He had some plastic surgery done."</p>
+          <p class="zh-quote">他做了整形手术。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">对方一开口的核心信息</strong>。男生在被问『他还好吗』之后，第一句给出的实质消息就是 He had some plastic surgery done.，这是整段对话的引子和核心事件，承载本题答案。</p>
+          <p><strong>🔄 替换：</strong>He had some plastic surgery done. ↔ He had some plastic surgery done.（几乎原句照搬）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>13.</strong> What does the woman find puzzling? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) The man's deep sympathy for Johnny.</span>
+            <span class="q-opt correct">B) The man's use of the expression 'fixed'.</span>
+            <span class="q-opt">C) The man's covering up of what happened.</span>
+            <span class="q-opt">D) The man's good memory of his childhood.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P8</span></p>
+          <p class="en-quote">"Fixed? What do you mean? You can't fix a scar."</p>
+          <p class="zh-quote">修好？你什么意思？疤是没法『修好』的。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">对某个用词的反问</strong>。女生紧接男生说的 he had it fixed，立刻反问 Fixed? What do you mean? You can't fix a scar.——她重复并质疑了 fixed 这个词，反问语气正是『困惑』的信号，答案句就在此。</p>
+          <p><strong>🔄 替换：</strong>Fixed? What do you mean? You can't fix a scar. ↔ The man's use of the expression 'fixed'.（把疑问句概括为『对用词不解』）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>14.</strong> What did the man think of Johnny's scar? <span class="badge badge-gray">态度观点题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It gave him a noticeable smartness.</span>
+            <span class="q-opt">B) It made him appear even more manly.</span>
+            <span class="q-opt correct">C) It seemed to give him a certain uniqueness.</span>
+            <span class="q-opt">D) It seemed to make up for his physical defects.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P11</span></p>
+          <p class="en-quote">"In fact, I thought it added character… like it gave him a certain uniqueness."</p>
+          <p class="zh-quote">其实我觉得那道疤还添了几分个性……好像让他有种独特感。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">I thought 引出的主观评价</strong>。男生用 In fact, I thought it added character… like it gave him a certain uniqueness，I thought 直接亮出他对疤的看法，且 In fact 加重了肯定语气，是承载态度的答案句。</p>
+          <p><strong>🔄 替换：</strong>it gave him a certain uniqueness ↔ It seemed to give him a certain uniqueness.（近乎同句，只换了语气词）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>15.</strong> How could we describe the speakers' attitude towards Johnny's girlfriend? <span class="badge badge-gray">态度观点题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Liberal.</span>
+            <span class="q-opt">B) Hostile.</span>
+            <span class="q-opt">C) Indifferent.</span>
+            <span class="q-opt correct">D) Critical.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P16</span></p>
+          <p class="en-quote">"What? That's so superficial and selfish of her. If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend."</p>
+          <p class="zh-quote">什么？她这么做也太肤浅、太自私了。如果 Johnny 的女友不能接受真实的他，那她就不配做他女友。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">连串贬义评价词</strong>。女生对女友连用 so superficial and selfish（肤浅、自私）和 does not deserve（不配），都是强烈负面用词；加上男生附和 You are right，两人态度一致偏负面，这几句是态度答案句。</p>
+          <p><strong>🔄 替换：</strong>That's so superficial and selfish of her ↔ Critical.（贬义评价归为『批评』）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 1 · 第16–18题 <span class="mini-note">Questions 16 to 18 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，3 段）</summary>
+          <p class="lt-en">Talking is unique to humans. An animal might make 10 different sounds, but an adult human knows more than 20,000 words. Additionally, we're the only animal that expresses thoughts in full sentences. Researchers don't think language was invented; instead, they think it evolved. How did talking evolve? There are two main theories.</p>
+          <p class="lt-zh">说话是人类独有的能力。动物可能会发出10种不同的声音,但成年人掌握的词汇超过20,000个。此外,我们是唯一能用完整句子表达思想的动物。研究人员认为语言不是被发明出来的,而是进化而来的。说话是如何进化的?有两种主要理论。</p>
+          <p class="lt-en">The first theory is that language started with people making different sounds, mostly imitating the things around them, like animal calls, nature sounds, and the sounds of tools. Perhaps they made the sound of wind to comment on the weather or imitated the sound of a bird to tell a friend that there was a bird nearby. Then over hundreds of thousands of years, those sounds turned into words that people began to learn as part of their language. At some point, people started stringing the words together to form sentences.</p>
+          <p class="lt-zh">第一种理论认为,语言起源于人们发出不同的声音,主要是模仿周围的事物,比如动物叫声、自然界的声音以及工具的声音。也许他们发出风的声音来评论天气,或者模仿鸟叫声来告诉朋友附近有一只鸟。然后在数十万年的时间里,这些声音演变成了词汇,人们开始将其作为语言的一部分来学习。在某个时刻,人们开始将词汇串联起来形成句子。</p>
+          <p class="lt-en">The other main theory, which is more recent, is that people started off by gesturing—pointing at things with their hands and imitating actions using their bodies. Eventually these gestures turned into a full sign language. This theory guesses that after developing sign languages, people eventually started making sounds along with their gestures. At some point, they switched to mostly making sounds that became words instead of just using their bodies. The reason they switched to making sounds, the theory goes, is that talking out loud lets you communicate with someone even when you can't see them.</p>
+          <p class="lt-zh">另一种主要理论更为近期,认为人们最初是通过手势——用手指向事物并用身体模仿动作来交流的。最终这些手势演变成了完整的手语。这个理论推测,在发展出手语之后,人们最终开始在做手势的同时发出声音。在某个时刻,他们转变为主要发出声音形成词汇,而不仅仅是使用身体。该理论认为,他们转向发出声音的原因是,出声说话可以让你即使在看不见对方的情况下也能进行交流。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>16.</strong> How did language come into being according to researchers? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Through deliberation.</span>
+            <span class="q-opt correct">B) Through evolution.</span>
+            <span class="q-opt">C) Through invention.</span>
+            <span class="q-opt">D) Through collaboration.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Researchers don't think language was invented; instead, they think it evolved."</p>
+          <p class="zh-quote">研究者不认为语言是被发明出来的；相反，他们认为它是进化（演变）而来的。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">否定+instead 的对比落点</strong>。这句靠 don't think 先否掉一个说法、再用 instead 引出真正的答案——『否定 + instead/but』之后才是真意。前半 language was invented（被发明）是要被排除的，后半 they think it evolved（进化而来）才是研究者的真实立场。</p>
+          <p><strong>🔄 替换：</strong>they think it evolved ↔ Through evolution.（动词 evolved 名词化为 evolution）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>17.</strong> How did language start according to the first theory? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) With people imitating sounds around them.</span>
+            <span class="q-opt">B) With people interacting with animals close by.</span>
+            <span class="q-opt">C) With people showing each other things nearby.</span>
+            <span class="q-opt">D) With people trying to string sounds together.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"The first theory is that language started with people making different sounds, mostly imitating the things around them, like animal calls, nature sounds, and the sounds of tools."</p>
+          <p class="zh-quote">第一个理论是：语言始于人们发出各种不同的声音，主要是模仿周围的事物，比如动物的叫声、自然的声响和工具发出的声音。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">started with 直接点出起点</strong>。这句用 language started with（语言始于……）这种明确的『起点』标志词，正面回答题干问的『怎么开始』；其后的 imitating the things around them（模仿周围事物）就是起步的具体动作。</p>
+          <p><strong>🔄 替换：</strong>making different sounds, mostly imitating the things around them ↔ With people imitating sounds around them.（imitating things around→imitating sounds around）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>18.</strong> Why did people switch from gesturing to making sounds according to the more recent theory? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Making sounds can free one's hands for doing other things.</span>
+            <span class="q-opt">B) Making sounds proves markedly easier than sign languages.</span>
+            <span class="q-opt">C) Making sounds enables one to express their ideas more explicitly.</span>
+            <span class="q-opt correct">D) Making sounds helps one communicate with people they can't see.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P3</span></p>
+          <p class="en-quote">"The reason they switched to making sounds, the theory goes, is that talking out loud lets you communicate with someone even when you can't see them."</p>
+          <p class="zh-quote">按这个理论的说法，人们之所以改用发声，原因是大声说话能让你即使在看不见对方的时候也能与之交流。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">The reason…is that 直给原因</strong>。这句以 The reason they switched to making sounds 开头、用 is that 直接引出理由，是最明确的因果信号；is that 后面的 even when you can't see them 就是『为什么改成出声』的答案。</p>
+          <p><strong>🔄 替换：</strong>communicate with someone even when you can't see them ↔ Making sounds helps one communicate with people they can't see.（几乎逐词对应的同义改写）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 2 · 第19–21题 <span class="mini-note">Questions 19 to 21 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，3 段）</summary>
+          <p class="lt-en">Is it a good idea to display luxury brands and other signals of status? It depends on the situation. Studies have shown that people who appear to be wealthy tend to be considered more intelligent, disciplined, and competent than those who do not. But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others. This means people are less willing to collaborate with them. Modesty may be key when cooperation is essential, but the researchers also found that in some cases, status signaling has advantages.</p>
+          <p class="lt-zh">展示奢侈品牌和其他地位象征是个好主意吗？这取决于具体情况。研究表明,看起来富有的人往往被认为比那些看起来不富有的人更聪明、更自律、更有能力。但新研究发现,人们认为炫耀社会地位的人更关心自身利益而非帮助他人。这意味着人们不太愿意与他们合作。当合作至关重要时,谦逊可能是关键,但研究人员也发现,在某些情况下,地位信号具有优势。</p>
+          <p class="lt-en">Experiments showed that participants were less likely to choose someone who signals their wealth or status to join a group seeking cooperative members. But participants were more likely to choose that person when they're looking for a competitive team member. These findings suggest that people should change how they present themselves depending on their social goal.</p>
+          <p class="lt-zh">实验表明,当参与者寻找合作型成员加入团队时,他们不太可能选择那些展示财富或地位的人。但当他们寻找竞争型团队成员时,参与者更有可能选择那个人。这些发现表明,人们应该根据自己的社交目标来改变展示自己的方式。</p>
+          <p class="lt-en">This is the era of social media. People can easily share their wealth and status to large audiences, but they need to consider the consequences. Posting about luxury purchases and expensive vacations online may help you to persuade others and frighten competitors, but it could also signal to potential friends or future employers that you are unlikely to think about the needs of others. This makes things tricky for people who may want to impress others while also demonstrating that they are a team player.</p>
+          <p class="lt-zh">这是社交媒体的时代。人们可以轻松地向广大受众分享自己的财富和地位,但他们需要考虑后果。在网上发布关于奢侈品购买和昂贵假期的内容可能有助于你说服他人并威慑竞争对手,但它也可能向潜在朋友或未来雇主发出信号,表明你不太可能考虑他人的需求。这使得那些既想给他人留下深刻印象又想表明自己是团队合作者的人处境尴尬。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>19.</strong> How would people describe someone who shows off their social status according to new research? <span class="badge badge-gray">态度观点题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Well disciplined.</span>
+            <span class="q-opt">B) Quite confident.</span>
+            <span class="q-opt correct">C) Somewhat selfish.</span>
+            <span class="q-opt">D) Highly intelligent.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others."</p>
+          <p class="zh-quote">但新研究发现，人们认为炫耀自己社会地位的人更在意让自己得益，而非帮助他人。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 But + new research</strong>。答案句以 But new research found 起头，转折词 But 加上题干点名的『new research』双重信号——前一句讲『显得有钱被认为更聪明自律』是铺垫，But 之后才是新研究的真正结论，这正是答案落点。</p>
+          <p><strong>🔄 替换：</strong>cares more about benefiting themselves than helping others ↔ Somewhat selfish.（整句释义→一词概括）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>20.</strong> When were participants more likely to choose someone who signaled their wealth or status? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) When they wanted to have a competitive team member.</span>
+            <span class="q-opt">B) When they were looking for a cooperative workmate.</span>
+            <span class="q-opt">C) When they found collaboration essential to them.</span>
+            <span class="q-opt">D) When they were seeking someone to help them.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"But participants were more likely to choose that person when they're looking for a competitive team member."</p>
+          <p class="zh-quote">但当参与者在寻找一名有竞争力的团队成员时，他们更倾向于选这个人。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 But + more likely</strong>。本段先说『seeking cooperative members 时不太会选』，But participants were more likely to choose 用 But 转折并出现题干同款的 more likely to choose，这句把『更愿意选』明确配给了后面那种情形，正是答案句。</p>
+          <p><strong>🔄 替换：</strong>looking for a competitive team member ↔ When they wanted to have a competitive team member.（近义动词替换）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>21.</strong> What should people do when sharing their wealth and status online? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Avoid frightening competitors.</span>
+            <span class="q-opt">B) Make clear their social goal.</span>
+            <span class="q-opt">C) Adopt persuasive strategies.</span>
+            <span class="q-opt correct">D) Consider the consequences.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P3</span></p>
+          <p class="en-quote">"People can easily share their wealth and status to large audiences, but they need to consider the consequences."</p>
+          <p class="zh-quote">人们可以轻松地向广大受众展示自己的财富和地位，但他们需要考虑后果。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">建议信号 need to + 转折 but</strong>。末段先说『社媒能轻易把财富地位分享给大众』，but they need to consider the consequences 用 but 转折并带 need to（需要做某事）这一建议信号，把『该怎么做』直接点出，是答案句。</p>
+          <p><strong>🔄 替换：</strong>need to consider the consequences ↔ Consider the consequences.（建议句去主语即选项）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 3 · 第22–25题 <span class="mini-note">Questions 22 to 25 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，4 段）</summary>
+          <p class="lt-en">Human fascination with animals goes back as far as humans do. Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans. At some point, humans began to capture and hold animals.</p>
+          <p class="lt-zh">人类对动物的迷恋可以追溯到人类诞生之初。在已发现的最古老洞穴壁画中,有些距今已有4万年之久,其中动物图像多于人类图像。在某个时期,人类开始捕获和饲养动物。</p>
+          <p class="lt-en">The first-known collections were held by royalty and were not open to the public. In Egypt, researchers have found buildings from around 3500 B.C., containing the remains of animals, including elephants, which were not native to Egypt. But life wasn't easy for these animals. They probably had short lives, and their remains show evidence of severe injuries.</p>
+          <p class="lt-zh">已知最早的动物收藏由王室持有,不对公众开放。在埃及,研究人员发现了约公元前3500年的建筑,其中存有动物遗骸,包括并非埃及本土物种的大象。但这些动物的生活并不轻松。它们的寿命可能很短,其遗骸显示出严重受伤的痕迹。</p>
+          <p class="lt-en">The first public exhibit of animals may have been created by Egypt's Queen Hatshepsut around 1480 B.C. Researchers think the zoo was started with animals brought home from a far-off land known as Punt. It's unclear why the Queen built the zoo, but it might have been to show off her wealth and power.</p>
+          <p class="lt-zh">首个向公众展出的动物园可能由埃及女王Hatshepsut于公元前1480年左右建造。研究人员认为该动物园始于从一个名为Punt的遥远之地带回的动物。女王建造动物园的原因尚不清楚,但可能是为了炫耀她的财富和权力。</p>
+          <p class="lt-en">Early zoos are found all over the world. In China, Emperor Wenwang is said to have built a "Garden of Intelligence" around 1060 B.C. It included deer, birds, and many fish. In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate. His collection included tigers and lions. This collection eventually moved to the Tower of London in 1235. The collection stayed at that location for 600 years.</p>
+          <p class="lt-zh">早期动物园遍布世界各地。在中国,据说周文王于公元前1060年左右建造了一座"灵囿",其中包括鹿、鸟类和许多鱼类。在英国,亨利一世国王于1110年左右在皇家庄园内设立了动物收藏。他的收藏包括老虎和狮子。这个收藏最终于1235年迁至伦敦塔。该收藏在那里保留了600年。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>22.</strong> What can we see in the oldest cave paintings? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Much evidence of humans capturing animals.</span>
+            <span class="q-opt correct">B) More images of animals than humans.</span>
+            <span class="q-opt">C) Fewer images of buildings than animals.</span>
+            <span class="q-opt">D) Little proof of human fascination with animals.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans."</p>
+          <p class="zh-quote">在已发现的最古老的洞穴壁画中，有些距今多达四万年，而且其中动物的图像比人类的图像更多。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干原词 oldest cave paintings 复现处</strong>。原文 Of the oldest cave paintings discovered 与题干 the oldest cave paintings 是同一处，紧跟其后的 there are more images of animals than humans 就是承载答案的关键句，靠题干主题词在原文复现来定位。</p>
+          <p><strong>🔄 替换：</strong>more images of animals than humans ↔ More images of animals than humans.（几乎原句照搬）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>23.</strong> What do we learn about the first-known collections of animals? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) They were open to the public.</span>
+            <span class="q-opt">B) They were primarily native.</span>
+            <span class="q-opt correct">C) They were kept by royalty.</span>
+            <span class="q-opt">D) They were hardly injured.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"The first-known collections were held by royalty and were not open to the public."</p>
+          <p class="zh-quote">已知最早的（动物）收藏由王室持有，并且不对公众开放。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干主语 first-known collections 在原文复现处</strong>。原文 The first-known collections were held by royalty 与题干 the first-known collections of animals 是同一主语，紧跟其后对「归谁所有、是否开放」的正面陈述就是答案句，靠题干主语在原文复现来定位。</p>
+          <p><strong>🔄 替换：</strong>were held by royalty ↔ They were kept by royalty.（held 同义替换为 kept）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>24.</strong> What might be the reason the Egyptian Queen created the zoo? <span class="badge badge-gray">目的题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) To enable the public to watch animals close by.</span>
+            <span class="q-opt">B) To introduce to Egyptians animals from Punt.</span>
+            <span class="q-opt">C) To protect the endangered animals.</span>
+            <span class="q-opt correct">D) To show off her riches and power.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P3</span></p>
+          <p class="en-quote">"It's unclear why the Queen built the zoo, but it might have been to show off her wealth and power."</p>
+          <p class="zh-quote">女王为何建这座动物园尚不清楚，但可能是为了炫耀她的财富与权力。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 but 之后的目的句</strong>。答案句的信号是转折加目的：It's unclear why 先说原因不明，转折词 but 之后 it might have been to show off her wealth and power 才给出真正的可能原因，but 后 + to do 处即答案。</p>
+          <p><strong>🔄 替换：</strong>to show off her wealth and power ↔ To show off her riches and power.（wealth 同义替换为 riches）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>25.</strong> What do we learn about King Henry I's collection of animals in England? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) It was part of the royal estate.</span>
+            <span class="q-opt">B) It was a shelter for wild animals.</span>
+            <span class="q-opt">C) It was the kingdom's best-equipped zoo.</span>
+            <span class="q-opt">D) It was the first public exhibit of animals.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P4</span></p>
+          <p class="en-quote">"In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate."</p>
+          <p class="zh-quote">在英格兰，亨利一世国王约在 1110 年建立了一处动物收藏，作为王室领地的一部分。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">人名 King Henry I 后紧跟的定性</strong>。定位靠人名复现：题干问 King Henry I，原文 In England, King Henry I set up a collection of animals 一出现这个名字，紧跟的 as part of the royal estate 就是对这处收藏的定性，即答案句。</p>
+          <p><strong>🔄 替换：</strong>as part of the royal estate ↔ It was part of the royal estate.（近乎原句对应）</p>
+        </div>
+      </div>
+
+      <div class="strategy-box blue">
+        <h4>📡 听力信号词总表（通用，不针对某一题）</h4>
+        <table class="synonym-table">
+          <tr><th>信号类型</th><th>高频词</th><th>听到之后要做什么</th></tr>
+          <tr><td class="syn-type">转折</td><td class="syn-q">but / however / yet / actually / in fact / instead</td><td>答案往往在转折<b>之后</b>，前面的内容多为干扰</td></tr>
+          <tr><td class="syn-type">因果</td><td class="syn-q">because / since / so / therefore / as a result / the reason why</td><td>问"为什么/结果"的题，答案就在因果词后半句</td></tr>
+          <tr><td class="syn-type">强调</td><td class="syn-q">the most important / especially / indeed / above all / do</td><td>强调处几乎必有考点，尤其适用于"最重要的一点"</td></tr>
+          <tr><td class="syn-type">建议</td><td class="syn-q">suggest / recommend / should / why not / had better</td><td>建议题、下一步做什么题的答案来源</td></tr>
+          <tr><td class="syn-type">顺序</td><td class="syn-q">first / second / then / finally / meanwhile</td><td>一篇多题时，顺序词帮你把题目和段落对上</td></tr>
+          <tr><td class="syn-type">数字与时间</td><td class="syn-q">数字、年份、百分比、ago / later / by then</td><td>数字题要听清"变了没有"，常在数字后补一句修正</td></tr>
+        </table>
+      </div>
+
     </div>
   </div>
 
@@ -977,35 +1450,39 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <h4>📄 中文原文</h4>
+      <h4>📄 中文原文（2025年6月真题原文）</h4>
       <div class="passage-box" style="background:#fffdf0;border-color:#fbd38d">
-        <p class="passage-para">袁隆平是中国著名的农业科学家，被誉为"<span class="hl">杂交水稻之父</span>"。他于1930年出生于北京，一生致力于水稻研究。<mark class="answer-hl" data-q="tr1-key">他成功培育出世界上第一个高产杂交水稻品种</mark>，大大提高了水稻的产量。<mark class="answer-hl" data-q="tr2-key">他的研究成果不仅解决了中国的粮食问题</mark>，也为解决世界饥饿问题作出了巨大贡献。袁隆平于2021年在长沙逝世，享年91岁。</p>
+        <p class="passage-para">被誉为"<span class="hl">杂交水稻（hybrid rice）之父</span>"的袁隆平和他的科研团队克服重重困难，<mark class="answer-hl" data-q="tr1-zh">研发出了一种超级杂交水稻</mark>。这项技术获得了举世公认的巨大成功。通过这项技术的应用，水稻抗旱抗病能力更强，能适应不同的气候和土壤条件，<mark class="answer-hl" data-q="tr2-zh">产量可提高20-30%</mark>。超级杂交水稻营养丰富，口感更佳。目前，这项技术已经在许多国家得到广泛应用，<mark class="answer-hl" data-q="tr3-zh">为全球粮食安全做出了重大贡献</mark>。</p>
       </div>
 
       <div class="strategy-box blue">
         <h4>🧩 拆句策略（翻译核心技巧）</h4>
         <ol class="step-list">
-          <li><strong>拆成3句英文</strong>：第一句介绍身份+出生；第二句讲科研成果；第三句讲影响+逝世</li>
-          <li><strong>定主干</strong>：每句先找出主谓宾 → S1: 袁隆平(主) 是(系) 科学家(表) | S2: 他(主) 培育出(谓) 品种(宾) | S3: 成果(主) 解决(谓) 问题(宾)</li>
-          <li><strong>加修饰</strong>：被誉为... = known as... / 大大提高 = significantly increased / 不仅...也 = not only...but also...</li>
-          <li><strong>术语处理</strong>：杂交水稻之父 = Father of Hybrid Rice（专有名词首字母大写）</li>
+          <li><strong>拆成5句</strong>：① 袁隆平+团队克服困难、研发成功 ② 技术获得公认成功 ③ 应用效果（抗旱抗病、适应环境、增产） ④ 营养与口感 ⑤ 国际推广与贡献</li>
+          <li><strong>长定语后置</strong>："被誉为……之父的袁隆平" → 同位语/分词短语：Yuan Longping, known as the "father of hybrid rice", ...</li>
+          <li><strong>无主句补主语</strong>："通过这项技术的应用，水稻……更强" → Through the application of this technology 作状语，主语补出 rice</li>
+          <li><strong>并列靠 and 扛</strong>："抗旱抗病" → resistant to drought and disease；"气候和土壤条件" → climate and soil conditions</li>
+          <li><strong>数字与百分比</strong>："提高20-30%" → increase by 20 to 30 percent（用 by 表幅度，不能省）</li>
         </ol>
       </div>
 
       <h4 style="margin-top:.75rem">🌐 参考译文</h4>
       <div class="translation-box">
-        <p class="trans-para"><strong>Yuan Longping</strong>, a renowned Chinese agricultural scientist, is known as the "<span class="hl-green">Father of Hybrid Rice</span>." Born in Beijing in 1930, he devoted his entire life to rice research. <mark class="answer-hl" data-q="tr1-en">He successfully cultivated the world's first high-yield hybrid rice variety</mark>, which significantly increased rice production. <mark class="answer-hl" data-q="tr2-en">His research achievements not only solved China's food problem</mark> but also made tremendous contributions to solving the world hunger issue. Yuan Longping passed away in Changsha in 2021 at the age of 91.</p>
+        <p class="trans-para"><strong>Yuan Longping</strong>, known as the "<span class="hl-green">father of hybrid rice</span>", and his research team overcame numerous difficulties and <mark class="answer-hl" data-q="tr1-en">developed a kind of super hybrid rice</mark>. This technology has won universally recognised success. Through the application of this technology, rice has become more resistant to drought and disease, can adapt to different climate and soil conditions, and <mark class="answer-hl" data-q="tr2-en">its yield can be raised by 20 to 30 percent</mark>. Super hybrid rice is rich in nutrients and tastes better. At present, this technology has been widely applied in many countries and <mark class="answer-hl" data-q="tr3-en">has made great contributions to global food security</mark>.</p>
       </div>
 
       <div class="strategy-box purple">
         <h4>💡 得分点提示</h4>
-        <p><strong>黄色标记</strong>（"杂交水稻之父"）→ 专有名词翻译准确得分 | <strong>蓝色标记</strong> → 核心动词/短语译法</p>
-        <p>• 被誉为 = is known as / is hailed as</p>
-        <p>• 一生致力于 = devoted his entire life to</p>
-        <p>• 大大提高 = significantly increased / dramatically boosted</p>
-        <p>• 不仅...也 = not only...but also...（加分衔接！）</p>
-        <p>• 逝世 = passed away（委婉表达，比 died 更恰当）</p>
+        <p>• 被誉为……之父 = known as / hailed as the father of ...（用同位语，别堆成定语从句）</p>
+        <p>• 克服重重困难 = overcame numerous difficulties</p>
+        <p>• 举世公认的 = universally recognized / recognized worldwide</p>
+        <p>• 抗旱抗病 = resistant to drought and disease（drought 拼写是高频错点）</p>
+        <p>• 适应不同的气候和土壤条件 = adapt to different climate and soil conditions</p>
+        <p>• 产量可提高20-30% = the yield can be raised by 20 to 30 percent</p>
+        <p>• 营养丰富 = rich in nutrients；口感更佳 = tastes better</p>
+        <p>• 粮食安全 = food security（food safety 指食品安全，别混）</p>
       </div>
+
     </div>
   </div>
 </div>
@@ -1033,12 +1510,12 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is conducting a survey on the <span class="hl">use of AI technology in assisting learning</span>. You are to write an essay stating your opinion. (120-180 words)</p>
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is conducting a survey to <span class="hl">collect students' opinions on the appropriate use of AI technology in assisting learning</span>. You are now to write an essay to express your view. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.</p>
 
       <div class="strategy-box blue">
         <h4>🧠 审题三步</h4>
         <ol class="step-list">
-          <li><strong>划关键词</strong>：AI technology / assisting learning → 讨论AI辅助学习的利与弊</li>
+          <li><strong>划关键词</strong>：appropriate use / AI technology in assisting learning → 讨论"怎样用才算恰当"，落点在 appropriate 这个词上</li>
           <li><strong>定立场</strong>：两面看——AI可以当工具但不能替代思考</li>
           <li><strong>列框架</strong>：AI的好处（效率+个性化）→ AI的风险（依赖+抄袭）→ 结论（合理使用）</li>
         </ol>
@@ -1070,12 +1547,489 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <div class="tip-box"><strong>答案速查：</strong>（与第3套共用同一套听力题）</div>
-      <div class="strategy-box">
-        <h4>📡 听力信号词技巧</h4>
-        <p>与第1套相同的信号词定位法：<span class="hl">but</span>（转折后出答案）、<span class="hl">because</span>（原因后出答案）、<span class="hl">actually / in fact</span>（强调真实情况）、<span class="hl">suggest / recommend</span>（建议是答案）、<span class="hl">the most important</span>（最高级定位）</p>
-        <p>详见第3套听力部分解析。</p>
+      <div class="strategy-box orange">
+        <h4>🎧 做题方式：先听题，再看原文</h4>
+        <p>本站不托管音频。录音请到 <a href="https://english-exam.lazynote.cn/cet4/sections/listening/2025-06-2/" target="_blank" rel="noopener">懒笔记听力页</a> 在线播放（或下载听力 PDF）。建议流程：<strong>盲听一遍 → 对答案 → 精读原文稿 → 回来查下面每题的定位句</strong>。</p>
+        <p>下面 25 题的题干、选项、答案、原文定位句全部按官方答案逐题核对，一字未改。</p>
       </div>
+
+      <h4>✅ 25题答案速查</h4>
+      <div class="answer-strip">1 B · 2 D · 3 D · 4 A · 5 C · 6 D · 7 A · 8 C · 9 B · 10 C · 11 A · 12 C · 13 B · 14 B · 15 A · 16 B · 17 A · 18 D · 19 C · 20 D · 21 A · 22 B · 23 C · 24 D · 25 A</div>
+
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 1 · 第1–2题 <span class="mini-note">Questions 1 and 2 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，1 段）</summary>
+          <p class="lt-en">A Florida teenager and an Atlanta woman won the overall men's and women's divisions Saturday at the annual 7 Mile Bridge Run. Vaclav Bursa, 15, of Big Pine Key, Florida, finished first overall. He completed the race in 41 minutes and 1 second and claimed the top spot in the men's division. Bursa won third place in the 2022 race. He is a student at Marathon High School. Joanna Stephens, 28, of Atlanta, completed the course in 41 minutes and 12 seconds. She won the women's division title and placed second overall. The race drew competitors from 41 US states. There were also runners from other countries, including Canada, the UK and Switzerland. The run closed the span between the Middle and Lower Keys to traffic for 3 hours Saturday. The April contest is one of the most popular running events in the southeastern United States. The race field filled within minutes after online registration opened in January.</p>
+          <p class="lt-zh">佛罗里达州一名青少年和亚特兰大一名女性在周六的年度七英里大桥跑比赛中分别赢得男子组和女子组总冠军。来自佛罗里达州Big Pine Key的15岁选手Vaclav Bursa获得总成绩第一名。他以41分1秒的成绩完成比赛,夺得男子组冠军。Bursa在2022年的比赛中获得第三名。他是Marathon High School的学生。28岁的Joanna Stephens来自亚特兰大,以41分12秒的成绩完成赛程。她赢得女子组冠军,总成绩排名第二。本次比赛吸引了来自美国41个州的参赛者。还有来自其他国家的选手,包括加拿大、英国和瑞士。比赛于周六封闭了连接Middle Keys和Lower Keys之间的桥梁路段3小时。这项4月举办的赛事是美国东南部最受欢迎的跑步活动之一。1月份网上报名开放后,参赛名额在几分钟内就被抢光。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>1.</strong> What does the news report say about Vaclav Bursa and Joanna Stephens? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) They are young teenagers from Atlanta.</span>
+            <span class="q-opt correct">B) They won this year's 7 Mile Bridge Run.</span>
+            <span class="q-opt">C) They completed the race in less than 40 minutes.</span>
+            <span class="q-opt">D) They are both students at Marathon High School.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Vaclav Bursa, 15, of Big Pine Key, Florida, finished first overall. ... Joanna Stephens, 28, of Atlanta, completed the course in 41 minutes and 12 seconds. She won the women's division title and placed second overall."</p>
+          <p class="zh-quote">来自佛罗里达州大派恩礁的 15 岁的瓦茨拉夫·布尔萨获得总排名第一。……来自亚特兰大的 28 岁的乔安娜·斯蒂芬斯以 41 分 12 秒完成赛程。她赢得女子组冠军，总排名第二。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">两人各自的名次陈述</strong>。答案句不靠转折词，而靠「人物+成绩」的并列陈述定位：finished first overall 和 won the women's division title 分别说明两人都拿了各自组别第一——他们都是「这场 7 Mile Bridge Run 的获胜者」，这正是选项 B 的概括。</p>
+          <p><strong>🔄 替换：</strong>finished first overall ↔ won this year's 7 Mile Bridge Run（「总排名第一」=「赢了这场比赛」）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>2.</strong> What do we learn about the April contest? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It drew competitors from more than 40 countries.</span>
+            <span class="q-opt">B) It is watched live online by fans all over the world.</span>
+            <span class="q-opt">C) It closed the city of Big Pine Key to traffic for three hours.</span>
+            <span class="q-opt correct">D) It is one of the most popular running events in the southeastern U.S.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"The April contest is one of the most popular running events in the southeastern United States."</p>
+          <p class="zh-quote">这场四月的赛事是美国东南部最受欢迎的跑步活动之一。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">最高级定性句即结论</strong>。答案句靠最高级信号锁定：one of the most popular running events in the southeastern United States 是对赛事地位的定性总结，几乎与选项 D 逐字对应。听到「one of the most…」这种最高级评价句，要立刻意识到它往往就是某道题的答案落点。</p>
+          <p><strong>🔄 替换：</strong>one of the most popular running events in the southeastern United States ↔ It is one of the most popular running events in the southeastern U.S.（几乎逐字对应，仅缩写化）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 2 · 第3–4题 <span class="mini-note">Questions 3 and 4 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，1 段）</summary>
+          <p class="lt-en">British astronaut Tim Peake is stepping down permanently from his role as a European astronaut. He's going to take up a full-time position as ambassador for science and space instead—work he's been doing since 2019. The former British Army Air Corps helicopter pilot was selected as a European Space Agency astronaut in 2009. He flew to the space station for a 6-month tour in 2015. The tour saw him control a robot on earth remotely from orbit. He also helped dock two spacecraft. Tim said, "Being an astronaut has been the most extraordinary experience. I've had the privilege of working with an exceptional team of individuals during the past 13 years with the agency. It has been incredibly exciting and rewarding. By assuming the role of an ambassador for human flights to space, I'll continue to support the European and the UK space agencies."</p>
+          <p class="lt-zh">英国宇航员Tim Peake将永久卸任欧洲宇航员职位。他将转而担任科学与太空大使的全职职务——这是他自2019年以来一直从事的工作。这位前英国陆军航空兵直升机飞行员于2009年被选为欧洲航天局宇航员。2015年,他飞往空间站执行为期6个月的任务。在此次任务中,他从轨道上远程控制了地球上的机器人,还协助完成了两艘航天器的对接。Tim说:"担任宇航员是最非凡的经历。在过去13年里,我有幸与该机构一支杰出的团队共事。这段经历令人无比兴奋且收获颇丰。通过担任载人航天大使一职,我将继续支持欧洲和英国航天局。"</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>3.</strong> What do we learn from the news report about Tim Peake? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) He was once a full-time ambassador.</span>
+            <span class="q-opt">B) He was soon to retire from the army.</span>
+            <span class="q-opt">C) He became an astronaut in 2015.</span>
+            <span class="q-opt correct">D) He used to be a helicopter pilot.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"The former British Army Air Corps helicopter pilot was selected as a European Space Agency astronaut in 2009."</p>
+          <p class="zh-quote">这位前英国陆军航空兵的直升机飞行员于 2009 年被选为欧洲航天局的宇航员。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">former 点出'过去身份'</strong>。答案句开头的 The former British Army Air Corps helicopter pilot 里 former(过去的)就是信号词：它直接交代了 Tim Peake 过去的身份是直升机飞行员，正对 Q3 '关于他我们了解到什么'。</p>
+          <p><strong>🔄 替换：</strong>The former British Army Air Corps helicopter pilot ↔ He used to be a helicopter pilot.（former 名词 = used to be 动词）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>4.</strong> What does Tim Peake say about his work with the European Space Agency? <span class="badge badge-gray">态度观点题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) It has been unbelievably exciting and rewarding.</span>
+            <span class="q-opt">B) It has been extraordinarily tough and demanding.</span>
+            <span class="q-opt">C) It has contributed a great deal to human flights to space.</span>
+            <span class="q-opt">D) It has given him exceptional privilege as an ambassador.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"It has been incredibly exciting and rewarding."</p>
+          <p class="zh-quote">这(段经历)一直非常激动人心、收获满满。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">引语里的评价形容词即落点</strong>。态度题的落点在当事人自述的评价词。录音引语里 It has been incredibly exciting and rewarding. 用 exciting、rewarding 两个褒义形容词直接给出他对工作的评价，正是答案句。</p>
+          <p><strong>🔄 替换：</strong>incredibly exciting and rewarding ↔ unbelievably exciting and rewarding（incredibly = unbelievably 同义替换）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">📰 News 3 · 第5–7题 <span class="mini-note">Questions 5 to 7 are based on the news report you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，1 段）</summary>
+          <p class="lt-en">An Asda store in Wales is now home to five cats after they wandered in and made themselves comfortable. The supermarket is known for its loyal customers, but now has a different kind of visitor that has appeared over the last year. Regular shoppers at the supermarket are familiar with the sight of several cats settling down in the shop aisles. The unusual situation started about 12 months ago, when one cat routinely started visiting the store. Local newspapers reported that puzzled customers posted on Facebook groups to try to find out if the cat was lost. But its owner assured the concerned customers it was very much loved and fed at home. It just enjoyed visiting the shop. Staff did their best to discourage the pet from hanging around. But instead of leaving and never coming back, it invited its friends round. There are now at least five different cats who come almost on a daily basis. They visit the store so much that staff have been forced to put up signs, asking their customers not to feed them.</p>
+          <p class="lt-zh">威尔士的一家Asda超市现在成了五只猫的家，它们闲逛进来后就舒适地住了下来。这家超市以忠实顾客而闻名,但现在有了一种不同类型的访客,它们在过去一年里出现了。超市的常客们对几只猫在店内过道安顿下来的景象已经很熟悉。这种不寻常的情况始于大约12个月前,当时一只猫开始例行光顾这家店。当地报纸报道称,困惑的顾客在Facebook群组上发帖,试图查明这只猫是否走失。但它的主人向关心的顾客们保证,这只猫在家里非常受宠爱且喂养充足,它只是喜欢光顾这家店。工作人员尽力阻止这只宠物在附近逗留,但它非但没有离开且再也不回来,反而邀请了它的朋友们过来。现在至少有五只不同的猫几乎每天都来。它们光顾超市的次数如此之多,以至于工作人员不得不张贴告示,要求顾客不要喂它们。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>5.</strong> What do we learn about the five cats seen in the Asda store? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) They are known for their loyalty to their owners.</span>
+            <span class="q-opt">B) They are brought in by the store's customers.</span>
+            <span class="q-opt correct">C) They are regular visitors to the store.</span>
+            <span class="q-opt">D) They are pets kept by the store staff.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"There are now at least five different cats who come almost on a daily basis."</p>
+          <p class="zh-quote">如今至少有五只不同的猫几乎天天都来。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">频率短语直接交代猫的到店常态</strong>。新闻里没有转折，答案就藏在平铺直叙交代事实的句子里：five different cats who come almost on a daily basis 用 almost on a daily basis（几乎每天都来）直接说明这几只猫是天天到店的常客。听到频率词 daily 与题目对象 cats 正面挂钩，就该锁定这是答案句。</p>
+          <p><strong>🔄 替换：</strong>five different cats who come almost on a daily basis ↔ regular visitors to the store（"几乎每天来"="常客"）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>6.</strong> What did some customers think when they saw the first cat routinely appear in the store? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It might be a nuisance to the loyal shoppers.</span>
+            <span class="q-opt">B) It might have been abandoned by its owner.</span>
+            <span class="q-opt">C) It might be 12 months old.</span>
+            <span class="q-opt correct">D) It might have got lost.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Local newspapers reported that puzzled customers posted on Facebook groups to try to find out if the cat was lost."</p>
+          <p class="zh-quote">当地报纸报道说，困惑的顾客在脸书群组里发帖，想弄清楚这只猫是不是走丢了。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">顾客行为句直接道出"以为它丢了"</strong>。描述顾客当时反应的句子就是答案句：puzzled customers posted on Facebook groups to try to find out if the cat was lost——困惑的顾客发帖打听"猫是不是走丢了"。其中 if the cat was lost 直接点出顾客脑中的念头。听到 puzzled（困惑的）和 lost 就该锁定。</p>
+          <p><strong>🔄 替换：</strong>to try to find out if the cat was lost ↔ It might have got lost.（"想弄清是否走丢"="它可能走丢了"）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>7.</strong> What are customers asked not to do? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) Feed the cats.</span>
+            <span class="q-opt">B) Remove any store signs.</span>
+            <span class="q-opt">C) Sit in the shop aisles.</span>
+            <span class="q-opt">D) Bring in pets with them.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"They visit the store so much that staff have been forced to put up signs, asking their customers not to feed them."</p>
+          <p class="zh-quote">这些猫太常来店里，以至于店员不得不张贴告示，要求顾客不要喂它们。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">请求句 asking…not to 直接给出禁止内容</strong>。答案句末尾的请求结构就是定位信号：asking their customers not to feed them（要求顾客不要喂它们）。听到 not to + 动词，紧跟的 feed 就是被禁止的那件事。这是"听要求句、抓 not to 后面的动作"的标准落点。</p>
+          <p><strong>🔄 替换：</strong>not to feed them ↔ Feed the cats.（"不要喂它们"对应被禁动作"喂猫"）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">💬 Conversation 1 · 第8–11题 <span class="mini-note">Questions 8 to 11 are based on the conversation you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，10 段）</summary>
+          <p class="lt-en">W: I've been thinking about moving off campus next semester.</p>
+          <p class="lt-zh">W: 我一直在考虑下学期搬出学校住。</p>
+          <p class="lt-en">M: Hmm… I don't know if that's a good idea as your mother and I would worry about you living all by yourself in an apartment so far from home. And then there's the expense, too. I'm not sure we can afford it.</p>
+          <p class="lt-zh">M: 嗯……我不知道这是不是个好主意，你妈妈和我会担心你一个人住在离家这么远的公寓里。还有费用问题。我不确定我们负担得起。</p>
+          <p class="lt-en">W: Well, I wouldn't be alone, actually. Three of my friends from the dormitory would share the place with me. And with four of us, it wouldn't cost any more than living in the dorm.</p>
+          <p class="lt-zh">W: 其实我不会一个人住。宿舍里的三个朋友会和我一起合租。我们四个人的话，花费不会比住宿舍多。</p>
+          <p class="lt-en">M: Are you sure about that? Rents in big cities are high, and then there's the cost of electricity and gas. Have you factored those in?</p>
+          <p class="lt-zh">M: 你确定吗?大城市的房租很高，还有电费和燃气费。你把这些都算进去了吗?</p>
+          <p class="lt-en">W: We've budgeted for those, and for Internet and transportation. And if we move far enough from the city center, the rent is low enough for us to afford all of it.</p>
+          <p class="lt-zh">W: 我们已经把这些都做了预算，还有网费和交通费。如果我们搬得离市中心远一点，房租就足够低,我们能负担得起所有这些。</p>
+          <p class="lt-en">M: What's about the commute to and from campus? It sounds like you'll be wasting several hours every day on the road instead of studying.</p>
+          <p class="lt-zh">M: 那往返学校怎么办?听起来你每天要在路上浪费好几个小时，而不是用来学习。</p>
+          <p class="lt-en">W: It's about an hour to campus, but there's no reason I can't study on the bus. After all, I did that during high school and my commute was even longer then.</p>
+          <p class="lt-zh">W: 到学校大约一小时，但我完全可以在公交车上学习。毕竟我高中时就是这么做的，那时候通勤时间还更长呢。</p>
+          <p class="lt-en">M: That's true. But I'm not sure why you want to leave campus and go through all that trouble when the cost is the same.</p>
+          <p class="lt-zh">M: 这倒是真的。但我不明白既然费用一样，你为什么要离开学校，费这么大劲儿。</p>
+          <p class="lt-en">W: For a lot of reasons. We'd have a kitchen, so we could cook ourselves. And we'd each have our own bedroom, where we could study instead of going to the library. We just have more space and privacy.</p>
+          <p class="lt-zh">W: 原因有很多。我们会有厨房，可以自己做饭。而且我们每个人都有自己的卧室，可以在那里学习，不用去图书馆。我们就是有更多空间和隐私。</p>
+          <p class="lt-en">M: I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother.</p>
+          <p class="lt-zh">M: 我还不确定好处是否大于坏处，但我会和你妈妈商量一下。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>8.</strong> What has the woman been thinking of doing next semester? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Sharing her room with friends.</span>
+            <span class="q-opt">B) Cutting down her living expenses.</span>
+            <span class="q-opt correct">C) Living off campus.</span>
+            <span class="q-opt">D) Moving to the city center.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"W: I've been thinking about moving off campus next semester."</p>
+          <p class="zh-quote">女：我一直在考虑下学期搬到校外去住。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">开场首句直陈打算</strong>。信号是女方对话开场第一句的直接陈述 I've been thinking about moving off campus next semester.，与题干 thinking of doing 完全对应——这就是承载答案的那句。</p>
+          <p><strong>🔄 替换：</strong>moving off campus ↔ Living off campus（moving=living 同指搬离校园住）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>9.</strong> What does the man suggest the woman take into consideration? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) The facilities available.</span>
+            <span class="q-opt correct">B) Various costs involved.</span>
+            <span class="q-opt">C) Changes in living conditions.</span>
+            <span class="q-opt">D) The distance to her home.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P4</span></p>
+          <p class="en-quote">"M: Are you sure about that? Rents in big cities are high, and then there's the cost of electricity and gas. Have you factored those in?"</p>
+          <p class="zh-quote">男：你确定吗？大城市的房租很高，还有电费和燃气费。这些你都算进去了吗？</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">连列费用项+反问提醒</strong>。信号是男方一口气列出 Rents in big cities are high, and then there's the cost of electricity and gas 并反问 Have you factored those in?——他反复强调、要女方算进去的正是各项费用，这就是答案句。</p>
+          <p><strong>🔄 替换：</strong>Rents in big cities are high, and then there's the cost of electricity and gas ↔ Various costs involved（罗列各项费用=概括为各种费用）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>10.</strong> What does the woman say she did during high school? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Went through much trouble.</span>
+            <span class="q-opt">B) Commuted to save money.</span>
+            <span class="q-opt correct">C) Studied on the bus.</span>
+            <span class="q-opt">D) Lived on campus.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P7</span></p>
+          <p class="en-quote">"W: It's about an hour to campus, but there's no reason I can't study on the bus. After all, I did that during high school and my commute was even longer then."</p>
+          <p class="zh-quote">女：到学校大约一小时，但我没理由不能在公交车上学习啊。毕竟我高中时就是这么做的，那时候我通勤路上的时间还更长呢。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">时间词 during high school 处的回指</strong>。信号是题干时间词在原文的复现 I did that during high school，而 that 回指紧挨着的 study on the bus——这句就是答案句。</p>
+          <p><strong>🔄 替换：</strong>I did that during high school ↔ Studied on the bus（that 回指 study on the bus）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>11.</strong> What does the man say he'll do at the end of the conversation? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) Discuss the matter with the woman's mother.</span>
+            <span class="q-opt">B) Make a decision within a few days.</span>
+            <span class="q-opt">C) Try his best to persuade his wife.</span>
+            <span class="q-opt">D) Weigh the benefits against the disadvantages.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P10</span></p>
+          <p class="en-quote">"M: I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother."</p>
+          <p class="zh-quote">男：我还不太相信好处大过坏处，不过我会和你妈妈商量一下这件事。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 but 后的 I'll 表态</strong>。信号是结尾男方转折词 but 之后的 I'll discuss this with your mother——but 之后才是他真正要做的事，这就是答案句。</p>
+          <p><strong>🔄 替换：</strong>I'll discuss this with your mother ↔ Discuss the matter with the woman's mother（this=the matter、your mother=woman's mother）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">💬 Conversation 2 · 第12–15题 <span class="mini-note">Questions 12 to 15 are based on the conversation you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，16 段）</summary>
+          <p class="lt-en">W: Good morning. I'm looking for a present for my nephew, Lawrence.</p>
+          <p class="lt-zh">W: 早上好。我想给我侄子Lawrence买个礼物。</p>
+          <p class="lt-en">M: Hi. Do you have anything in mind?</p>
+          <p class="lt-zh">M: 您好。您有什么想法吗?</p>
+          <p class="lt-en">W: I'm not sure. No. Do you know what boys aged around ten typically like?</p>
+          <p class="lt-zh">W: 我不太确定。没有。您知道十岁左右的男孩一般喜欢什么吗?</p>
+          <p class="lt-en">M: For that age group, our biggest seller this year has been this action figure. It's called Bobo Man, and it's incredibly popular.</p>
+          <p class="lt-zh">M: 对于这个年龄段,我们今年卖得最好的是这个动作人偶。它叫Bobo Man,非常受欢迎。</p>
+          <p class="lt-en">W: Does it do anything?</p>
+          <p class="lt-zh">W: 它能做什么吗?</p>
+          <p class="lt-en">M: Not by itself. It has no batteries, if that's what you mean. There's a Bobo Man cartoon popular amongst young children, you see. And this toy is the lead character from the show.</p>
+          <p class="lt-zh">M: 它本身不会动。如果您是问它有没有电池的话,是没有的。您看,有一部叫Bobo Man的动画片在小孩子中很受欢迎。这个玩具就是剧中的主角。</p>
+          <p class="lt-en">W: Oh, I understand now. I've never heard of it, but I do know little Lawrence loves cartoons. Do you have any other popular toys? Perhaps something educational.</p>
+          <p class="lt-zh">W: 哦,我现在明白了。我从来没听说过,但我知道小Lawrence很喜欢看动画片。您还有其他受欢迎的玩具吗?也许是有教育意义的。</p>
+          <p class="lt-en">M: Yes, of course. Right over here, we have dozens of puzzles for children of all ages. They are fun, great for exercising the mind and can be played either alone or in groups.</p>
+          <p class="lt-zh">M: 有的,当然有。就在这边,我们有几十种适合各个年龄段儿童的拼图。它们很有趣,非常适合锻炼思维,而且可以单独玩也可以多人一起玩。</p>
+          <p class="lt-en">W: I like this sort of idea. Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good.</p>
+          <p class="lt-zh">W: 我喜欢这种想法。Lawrence有个姐姐年龄稍大一点,所以也许买个他们可以一起玩的游戏会不错。</p>
+          <p class="lt-en">M: What do you think of Battleships, then? It's a total classic. It has been around since the 1930s.</p>
+          <p class="lt-zh">M: 那您觉得海战棋怎么样?这是个绝对的经典游戏。从1930年代就有了。</p>
+          <p class="lt-en">W: Oh, yeah. We had one of those when growing up.</p>
+          <p class="lt-zh">W: 哦,对。我们小时候就有一套。</p>
+          <p class="lt-en">M: Of course you did. Everyone did. And kids enjoy it just as much today as you and I did when we were young. Some games just never get old.</p>
+          <p class="lt-zh">M: 当然了。每个人都有。而且孩子们现在玩它和我们小时候一样喜欢。有些游戏就是永远不会过时。</p>
+          <p class="lt-en">W: I suppose you are right. I have fond memories playing Battleships when it was raining outside and we had to stay indoors. That's decided then. How much?</p>
+          <p class="lt-zh">W: 我想您说得对。我对在外面下雨不得不待在室内时玩海战棋有着美好的回忆。那就这么定了。多少钱?</p>
+          <p class="lt-en">M: 19 pounds and 90 pence, please.</p>
+          <p class="lt-zh">M: 19英镑90便士。</p>
+          <p class="lt-en">W: There you are. Have a nice day.</p>
+          <p class="lt-zh">W: 给您。祝您愉快。</p>
+          <p class="lt-en">M: Thank you. You too.</p>
+          <p class="lt-zh">M: 谢谢。您也是。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>12.</strong> What is the woman doing? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Interviewing the man.</span>
+            <span class="q-opt">B) Looking for Lawrence.</span>
+            <span class="q-opt correct">C) Choosing a present for her nephew.</span>
+            <span class="q-opt">D) Helping the man with his shopping.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"W: Good morning. I'm looking for a present for my nephew, Lawrence."</p>
+          <p class="zh-quote">女：早上好。我在给我侄子劳伦斯找一份礼物。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">开场自报来意</strong>。女士一开口就用 I'm looking for a present for my nephew 交代了来店目的，这种"开场自述要做什么"的句子就是 What doing 题的答案句。</p>
+          <p><strong>🔄 替换：</strong>looking for a present for my nephew ↔ Choosing a present for her nephew（looking for=Choosing 同义改写）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>13.</strong> How does the man describe Bobo Man, the action figure? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Quite educational.</span>
+            <span class="q-opt correct">B) Incredibly popular.</span>
+            <span class="q-opt">C) Driven by batteries.</span>
+            <span class="q-opt">D) Obviously childish.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P4</span></p>
+          <p class="en-quote">"M: For that age group, our biggest seller this year has been this action figure. It's called Bobo Man, and it's incredibly popular."</p>
+          <p class="zh-quote">男：对这个年龄段，我们今年卖得最好的就是这个人偶。它叫 Bobo Man，非常受欢迎。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">店员正面推介的形容</strong>。男士介绍这件玩具时直接说 it's incredibly popular，这句正面评价就是"他如何描述它"的答案句。</p>
+          <p><strong>🔄 替换：</strong>it's incredibly popular ↔ Incredibly popular.（原句直取，几乎零改写）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>14.</strong> What kind of game does the woman think would be good for Lawrence? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) One he loves for helping exercise his mind.</span>
+            <span class="q-opt correct">B) One he can play together with his sister.</span>
+            <span class="q-opt">C) One he finds interesting and challenging.</span>
+            <span class="q-opt">D) One he can play either alone or in a group.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P9</span></p>
+          <p class="en-quote">"W: I like this sort of idea. Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good."</p>
+          <p class="zh-quote">女：我喜欢这个主意。劳伦斯有个稍大一点的姐姐，所以也许一款他们能一起玩的游戏会不错。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">女士本人 so...would be good 的结论</strong>。女士先说有姐姐，再用 so maybe a game that they can play together would be good 给出她看重的条件——"两人一起玩"，这正是 think...good 的答案句。</p>
+          <p><strong>🔄 替换：</strong>a game that they can play together ↔ One he can play together with his sister（they=他和姐姐，指代还原）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>15.</strong> What do we learn from the conversation about the game Battleships? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) It has been enjoyed by kids for decades.</span>
+            <span class="q-opt">B) It always reminds people of times of war.</span>
+            <span class="q-opt">C) It has been played both indoors and outdoors.</span>
+            <span class="q-opt">D) It distinguishes itself as one of the oldest games.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P12</span></p>
+          <p class="en-quote">"M: Of course you did. Everyone did. And kids enjoy it just as much today as you and I did when we were young. Some games just never get old."</p>
+          <p class="zh-quote">男：你当然玩过。人人都玩过。而且如今的孩子玩它玩得和当年的你我一样开心。有些游戏就是永不过时。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">多年仍受孩子喜爱的信息点</strong>。男士说 kids enjoy it just as much today as you and I did when we were young，加上前文 It has been around since the 1930s，合起来支持"几十年来一直被孩子喜爱"。</p>
+          <p><strong>🔄 替换：</strong>It has been around since the 1930s ↔ It has been enjoyed by kids for decades（since the 1930s=for decades） ／ kids enjoy it just as much today as you and I did when we were young ↔ It has been enjoyed by kids for decades（孩子持续喜爱=enjoyed by kids）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 1 · 第16–18题 <span class="mini-note">Questions 16 to 18 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，2 段）</summary>
+          <p class="lt-en">We assume that if we offer our customers more choices, then they'll be more likely to buy our products. But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy. In 2012, psychologists published a study about jams. On a regular day at a local food market, people would find a display table with 24 different kinds of jams. Then on another day, at that same food market, people were given only 6 different types of jam choices. Guess which display table led to more sales?</p>
+          <p class="lt-zh">我们假设如果给顾客提供更多选择，他们就更有可能购买我们的产品。但这里存在选择悖论：如果一个人面对太多选择，他们实际上购买的可能性反而更低。2012年，心理学家发表了一项关于果酱的研究。在当地食品市场的普通日子里，人们会看到一张陈列桌上摆放着24种不同的果酱。然后在另一天，在同一个食品市场，人们只被提供6种不同类型的果酱选择。猜猜哪张陈列桌带来了更多销售？</p>
+          <p class="lt-en">The study found that while the bigger display table created more interest, people were almost 10 times less likely to purchase a jar of jam than in the case of the smaller display. Customer satisfaction takes a hit as well. In the study, the bigger display of jams leads to lower customer satisfaction than the smaller display. In an extensive study published in 2015, researchers analyzed a total of 99 choice studies and specifically looked at those cases in which reducing choices helped to boost sales. They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences. So as you can see, when it comes to choices, less is more.</p>
+          <p class="lt-zh">研究发现，虽然更大的陈列桌引起了更多兴趣，但与较小陈列桌的情况相比，人们购买一罐果酱的可能性几乎低了10倍。顾客满意度也受到了影响。在该研究中，更大的果酱陈列带来的顾客满意度低于较小的陈列。在2015年发表的一项广泛研究中，研究人员分析了总共99项选择研究，并专门关注那些减少选择有助于促进销售的案例。他们发现了四条激励消费者购买的规则：当人们想要做出快速简单的选择时，当产品复杂时，当难以比较替代品时，以及当消费者没有明确偏好时。所以你可以看到，在选择方面，少即是多。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>16.</strong> What do we learn from the passage about the paradox of choice? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) A display of a variety of products increases consumers' interest.</span>
+            <span class="q-opt correct">B) Too many choices decrease one's desire to buy.</span>
+            <span class="q-opt">C) Fewer choices lead to lower customer satisfaction.</span>
+            <span class="q-opt">D) Customers given more choices are more likely to get confused.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy."</p>
+          <p class="zh-quote">但这就是“选择悖论”：如果一个人面对太多选择，他实际上反而更不可能购买。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 But 加冒号点题，后半才是真意</strong>。前一句 We assume that if we offer our customers more choices, then they'll be more likely to buy 是“我们以为”的错误假设，紧跟 But here's the paradox of choice 用转折加冒号正式抛出概念，转折后的内容才是答案句。</p>
+          <p><strong>🔄 替换：</strong>too many choices ↔ Too many choices（原词同形保留） ／ less likely to buy ↔ decrease one's desire to buy（“更不可能买”=“降低购买欲”，同义改写）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>17.</strong> What did the psychologists want to find out in their 2012 study about jams? <span class="badge badge-gray">目的题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) What kind of display results in more sales.</span>
+            <span class="q-opt">B) What kind of display creates more interest.</span>
+            <span class="q-opt">C) What kind of display attracts a greater crowd of customers.</span>
+            <span class="q-opt">D) What kind of display leads to greater customer satisfaction.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"Guess which display table led to more sales?"</p>
+          <p class="zh-quote">猜猜哪张陈列桌带来了更多销量？</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">设问句直接点出研究要回答的问题</strong>。原文以反问 Guess which display table led to more sales?把整段研究的核心问题挑明——研究就是要看“哪种展示带来更多销量”，这个设问句即研究目的的答案句。</p>
+          <p><strong>🔄 替换：</strong>which display table led to more sales ↔ What kind of display results in more sales.（“哪张桌带来更多销量”=“哪种陈列带来更多销量”）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>18.</strong> What is the finding of an extensive study published in 2015? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) There are situations where customers buy nothing.</span>
+            <span class="q-opt">B) There are tricks to increase customer satisfaction.</span>
+            <span class="q-opt">C) There are ways to predict customer preferences.</span>
+            <span class="q-opt correct">D) There are rules that motivate customers to buy.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences."</p>
+          <p class="zh-quote">他们发现了促使消费者购买的四条规则：当人们想做一个又快又省事的选择时、当产品很复杂时、当难以比较各个备选项时、以及当消费者没有明确偏好时。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">found 加冒号列举，结论句标志</strong>。原文 They found four rules that motivate consumers to buy以 found 引出、冒号后接四条列举，是这项 2015 研究的总结论句，正是“finding”所在。</p>
+          <p><strong>🔄 替换：</strong>four rules that motivate consumers to buy ↔ There are rules that motivate customers to buy.（“motivate consumers to buy”=“motivate customers to buy”，近乎同形）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 2 · 第19–21题 <span class="mini-note">Questions 19 to 21 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，2 段）</summary>
+          <p class="lt-en">The New Year has come and gone, and many may have already forgotten what they had resolved to do on January 1st. But if that resolution was to volunteer more, now is the best time to start. Volunteering can drop after the holiday season, and by February, some organizations lack the volunteers they had in surplus just a month ago. According to one survey, only 26% of Americans volunteered, despite reports that many Americans view volunteering as worthwhile.</p>
+          <p class="lt-zh">新年已经来了又过去了,许多人可能已经忘记了他们在1月1日下定的决心。但如果那个决心是多做志愿服务,现在正是开始的最佳时机。志愿服务在假期季节后会减少,到2月份,一些组织缺少他们在一个月前还富余的志愿者。根据一项调查,尽管有报告显示许多美国人认为志愿服务是有价值的,但只有26%的美国人参与了志愿服务。</p>
+          <p class="lt-en">Why such a disconnect? Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job. Researchers have found donating our time and talent to others can lower blood pressure, boost happiness and improve mental and physical health. Studies have also linked employee volunteer programs with more productive employees. With so much emphasis on employee wellness these days, company volunteer programs could be the perfect 2025 resolution. But for volunteering to benefit employees and the workplace, the entire organization needs to be involved. By allowing employees to donate their time during work hours, the workplace becomes an outlet for personal fulfillment without affecting personal time. In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being.</p>
+          <p class="lt-zh">为什么会有如此大的脱节?大多数人将时间和工作时间冲突列为主要障碍,但如果公司将员工志愿服务纳入工作的一部分,员工和雇主实际上都会受益。研究人员发现,向他人奉献我们的时间和才能可以降低血压、提升幸福感并改善身心健康。研究还将员工志愿者项目与更高效的员工联系起来。如今如此强调员工健康,公司志愿者项目可能是完美的2025年决心。但要让志愿服务使员工和工作场所受益,整个组织都需要参与其中。通过允许员工在工作时间内奉献他们的时间,工作场所成为个人实现的出口而不影响个人时间。在一项调查中,89%的员工认为赞助志愿活动的公司创造了更好的工作环境,75%的人表示志愿服务对他们的福祉至关重要。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>19.</strong> What do many Americans think of volunteering? <span class="badge badge-gray">态度观点题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) Stressful.</span>
+            <span class="q-opt">B) Burdensome.</span>
+            <span class="q-opt correct">C) Worthwhile.</span>
+            <span class="q-opt">D) Energy-boosting.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"According to one survey, only 26% of Americans volunteered, despite reports that many Americans view volunteering as worthwhile."</p>
+          <p class="zh-quote">据一项调查，只有 26% 的美国人做过志愿服务，尽管有报道称许多美国人认为志愿服务是值得做的。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">题干同词 many Americans 在 despite 让步从句里现身</strong>。答案句里 many Americans view volunteering as worthwhile 与题干 many Americans 完全对上，且 despite（尽管）这个让步信号后面跟的正是‘大家的看法’，听到 despite + many Americans 就该锁定这句。</p>
+          <p><strong>🔄 替换：</strong>view volunteering as worthwhile ↔ Worthwhile.（原句形容词被直接抽出做选项）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>20.</strong> How could companies ensure both employees and employers benefit from volunteering? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) By linking it with employees' salary.</span>
+            <span class="q-opt">B) By taking it as the New Year resolution.</span>
+            <span class="q-opt">C) By improving work schedules.</span>
+            <span class="q-opt correct">D) By making it part of the job.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job."</p>
+          <p class="zh-quote">大多数人把时间和工作排期冲突列为主要障碍，但如果公司把员工志愿服务变成工作的一部分，员工和雇主其实都会受益。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">转折 but 之后才是真正答案，且 benefit 与题干呼应</strong>。but employees and employers would actually benefit if companies made employee volunteering part of the job 里，转折词 but 后面才是作者的真意，且 benefit、employees and employers 与题干 both…benefit 直接对上，听到 but 紧跟 benefit 就锁定这句。</p>
+          <p><strong>🔄 替换：</strong>made employee volunteering part of the job ↔ By making it part of the job.（过去式陈述改写成 By doing，it 指代志愿）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>21.</strong> What did 75% of employees say about volunteering in a survey? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) It was very important to their well-being.</span>
+            <span class="q-opt">B) It had taken little of their spare time.</span>
+            <span class="q-opt">C) It was an outlet for their personal fulfillment.</span>
+            <span class="q-opt">D) It helped improve their working environment.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being."</p>
+          <p class="zh-quote">在一项调查中，89% 的员工认为赞助志愿活动的公司营造了更好的工作环境，75% 的员工则表示志愿服务对他们的幸福感至关重要。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">数字 75% 直接领出答案，须与相邻 89% 切开</strong>。录音连说两个数字，75% said volunteering was critical to their well-being 才是题干要的 75%；听到 75% said 就锁定它后半句，切勿被前面 89% 那句串台。</p>
+          <p><strong>🔄 替换：</strong>critical to their well-being ↔ It was very important to their well-being.（critical 同义替换为 very important）</p>
+        </div>
+      </div>
+      <div class="listen-module">
+        <div class="listen-module-head">🎙️ Passage 3 · 第22–25题 <span class="mini-note">Questions 22 to 25 are based on the passage you have just heard. 在线听力 &lt;div</span></div>
+        <details class="listen-transcript"><summary>展开录音原文（英中对照，2 段）</summary>
+          <p class="lt-en">The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets. But it's a problem that impacts independent luxury food suppliers too. The scale is small. It's estimated at less than one per cent of the UK's food waste total. But the quality from these suppliers is high. Everything from specialist cheeses to sought-after coffee beans gets thrown away every day in the current food system.</p>
+          <p class="lt-zh">英国零售行业每年20万吨食品浪费中，绝大多数来自超市。但这也是影响独立高端食品供应商的问题。规模虽小，估计不到英国食品浪费总量的百分之一，但这些供应商的产品质量很高。从特色奶酪到抢手的咖啡豆，在当前的食品系统中，各种食品每天都被丢弃。</p>
+          <p class="lt-en">This is where French entrepreneur Sophie André comes in. In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city. "Food delivery seems to be a big thing here," she says. "So I started delivering products by bicycle. Talking with local producers I learned that a small part of the production is sometimes wasted due to problems with size or shape, but the quality of the products remains unchanged." Unlike many food waste projects that have sprung up in recent years, the idea is not simply to redistribute waste food, but to provide a high-quality product. André's company Elysia offers breakfasts and snacks specifically aimed at business meetings and events. Once sourced, Elysia uses waste products to create "simple, natural, straightforward" meals and snacks. Perhaps unlike other waste food, the supply is regular. Suppliers will always have a certain amount of surplus. So the menus remain regular too. André believes this benefits both her business and her customers.</p>
+          <p class="lt-zh">这就是法国企业家Sophie André的切入点。2016年她搬到伦敦，开始建立一家在全市配送手工高端食品的企业。"食品配送在这里似乎很流行，"她说。"所以我开始骑自行车配送产品。在与当地生产商交流时，我了解到有时会因为尺寸或形状问题而浪费一小部分产品，但产品质量保持不变。"与近年来涌现的许多食品浪费项目不同，这个想法不仅仅是重新分配浪费的食品，而是提供高质量的产品。André的公司Elysia提供专门针对商务会议和活动的早餐和小吃。采购后，Elysia利用废弃产品制作"简单、天然、直接"的餐食和小吃。与其他废弃食品可能不同的是，供应是有规律的。供应商总会有一定数量的剩余。因此菜单也保持固定。André认为这对她的企业和客户都有益。</p>
+        </details>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>22.</strong> What do we learn about the UK's retail sector food waste? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It amounts to 2,000 tons daily.</span>
+            <span class="q-opt correct">B) It mostly comes from supermarkets.</span>
+            <span class="q-opt">C) It is estimated at 11% of the UK's total food supply.</span>
+            <span class="q-opt">D) It has a lot to do with independent luxury food suppliers.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>B　<strong>📍 定位：</strong><span class="loc-badge">P1</span></p>
+          <p class="en-quote">"The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets."</p>
+          <p class="zh-quote">英国零售业每年 20 万吨的食物浪费，绝大部分来自超市。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">首句正面定性 the vast majority</strong>。这是段落开篇的总起句，用 The vast majority（绝大部分）直接给 "来源" 下定性结论——细节题的答案常落在这种正面交代主体的句子上，而不是后面的补充。</p>
+          <p><strong>🔄 替换：</strong>The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets ↔ It mostly comes from supermarkets.（the vast majority = mostly）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>23.</strong> What does Sophie André's business do in London? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It rents bicycles to deliver food.</span>
+            <span class="q-opt">B) It sells sought-after coffee beans.</span>
+            <span class="q-opt correct">C) It delivers luxury hand-made food.</span>
+            <span class="q-opt">D) It recycles waste food from the city.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>C　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city."</p>
+          <p class="zh-quote">2016 年她搬到伦敦，先创办了一家在全城配送高端手工食品的公司。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">creating/setting up 引出业务定义</strong>。began by setting up a business delivering luxury hand-made food 用 "setting up a business doing…" 的句式直接给这家公司的主营下定义——这种 "创办一家做……的公司" 句就是业务题的答案句。</p>
+          <p><strong>🔄 替换：</strong>setting up a business delivering luxury hand-made food across the city ↔ It delivers luxury hand-made food.（几近原词的定性概括）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>24.</strong> In what way does Sophie André's business differ from many food waste projects? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt">A) It pays special attention to the size and shape of its products.</span>
+            <span class="q-opt">B) It tries to escape the constraints of the current food system.</span>
+            <span class="q-opt">C) It cooperates closely with local producers.</span>
+            <span class="q-opt correct">D) It aims to provide high-quality products.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>D　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Unlike many food waste projects that have sprung up in recent years, the idea is not simply to redistribute waste food, but to provide a high-quality product."</p>
+          <p class="zh-quote">与近年涌现的许多食物浪费项目不同，这个想法不只是重新分配废弃食物，而是提供高品质产品。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">Unlike + not…but 双重对比</strong>。这句同时挂着两个信号：开头 Unlike many food waste projects 是明示对比，中间 not simply…but… 把真正不同之处推到 but 之后——答案句就是这种 "对比词 + 转折落点" 叠加的句子。</p>
+          <p><strong>🔄 替换：</strong>to provide a high-quality product ↔ It aims to provide high-quality products.（but 后落点的同义保留）</p>
+        </div>
+        <div class="q-block listen-q">
+          <p class="q-title"><strong>25.</strong> Why will suppliers always have a certain amount of surplus? <span class="badge badge-gray">细节题</span></p>
+          <div class="q-options">
+            <span class="q-opt correct">A) To ensure a regular supply.</span>
+            <span class="q-opt">B) To maintain a unique menu.</span>
+            <span class="q-opt">C) To make up for the waste products.</span>
+            <span class="q-opt">D) To meet customers' urgent demand.</span>
+          </div>
+          <p><strong>✅ 答案：</strong>A　<strong>📍 定位：</strong><span class="loc-badge">P2</span></p>
+          <p class="en-quote">"Perhaps unlike other waste food, the supply is regular. Suppliers will always have a certain amount of surplus. So the menus remain regular too."</p>
+          <p class="zh-quote">也许与其他剩余食物不同，这里的供应是稳定的。供应商总会有一定量的剩余。所以菜单也保持稳定。</p>
+          <p><strong>🔑 信号：</strong><strong class="lqp-signal-core">the supply is regular 的因果链</strong>。这题的因果不在 "surplus" 那句本身，而在它前面的 the supply is regular——正因要保证 "稳定供应"，所以供应商总会留出一定剩余；"surplus" 那句与 "so the menus remain regular" 共同把 "regular（稳定）" 这条逻辑钉死。</p>
+          <p><strong>🔄 替换：</strong>the supply is regular ↔ To ensure a regular supply.（regular supply 几乎原词对应）</p>
+        </div>
+      </div>
+
+      <div class="strategy-box blue">
+        <h4>📡 听力信号词总表（通用，不针对某一题）</h4>
+        <table class="synonym-table">
+          <tr><th>信号类型</th><th>高频词</th><th>听到之后要做什么</th></tr>
+          <tr><td class="syn-type">转折</td><td class="syn-q">but / however / yet / actually / in fact / instead</td><td>答案往往在转折<b>之后</b>，前面的内容多为干扰</td></tr>
+          <tr><td class="syn-type">因果</td><td class="syn-q">because / since / so / therefore / as a result / the reason why</td><td>问"为什么/结果"的题，答案就在因果词后半句</td></tr>
+          <tr><td class="syn-type">强调</td><td class="syn-q">the most important / especially / indeed / above all / do</td><td>强调处几乎必有考点，尤其适用于"最重要的一点"</td></tr>
+          <tr><td class="syn-type">建议</td><td class="syn-q">suggest / recommend / should / why not / had better</td><td>建议题、下一步做什么题的答案来源</td></tr>
+          <tr><td class="syn-type">顺序</td><td class="syn-q">first / second / then / finally / meanwhile</td><td>一篇多题时，顺序词帮你把题目和段落对上</td></tr>
+          <tr><td class="syn-type">数字与时间</td><td class="syn-q">数字、年份、百分比、ago / later / by then</td><td>数字题要听清"变了没有"，常在数字后补一句修正</td></tr>
+        </table>
+      </div>
+
     </div>
   </div>
 
@@ -1648,24 +2602,38 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <h4>📄 中文原文</h4>
+      <h4>📄 中文原文（2025年6月真题原文）</h4>
       <div class="passage-box" style="background:#fffdf0;border-color:#fbd38d">
-        <p class="passage-para">中国东北地区<mark class="answer-hl" data-q="tr2-1">拥有丰富的冰雪资源</mark>。近年来，当地政府充分利用这一优势，<mark class="answer-hl" data-q="tr2-2">大力发展冰雪旅游产业</mark>。每年冬天，成千上万的游客来到这里，体验滑雪、滑冰等冰雪运动。<mark class="answer-hl" data-q="tr2-3">冰雪经济已经成为推动当地经济发展的重要力量</mark>，不仅增加了就业机会，也提高了当地居民的收入水平。</p>
+        <p class="passage-para">近年来，中国东北地区正在大力开发<mark class="answer-hl" data-q="tr1-zh">冰雪资源</mark>。例如，哈尔滨利用丰富的冰雪资源打造了极具地方特色的"<span class="hl">冰雪大世界</span>"，让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化。如今，<mark class="answer-hl" data-q="tr2-zh">曾令人畏惧的冰天雪地</mark>正吸引着四面八方的游客，成为深受欢迎的旅游胜地。<mark class="answer-hl" data-q="tr3-zh">冰雪旅游业正为当地的经济发展做出越来越大的贡献</mark>。</p>
       </div>
 
       <div class="strategy-box blue">
-        <h4>🧩 拆句策略</h4>
+        <h4>🧩 拆句策略（翻译核心技巧）</h4>
         <ol class="step-list">
-          <li><strong>拆成3句</strong>：资源禀赋 → 产业发展+游客 → 经济影响</li>
-          <li><strong>关键短语</strong>：冰雪资源 = ice and snow resources | 大力发展 = vigorously develop | 冰雪经济 = ice and snow economy</li>
-          <li><strong>加分衔接</strong>：不仅...也... = not only...but also... | 充分利用 = make full use of / fully utilize</li>
+          <li><strong>拆成4句</strong>：① 东北大力开发冰雪资源 ② 哈尔滨"冰雪大世界"+游客体验 ③ 冰天雪地变旅游胜地 ④ 冰雪旅游拉动经济</li>
+          <li><strong>"例如"另起一句</strong>：用 For example 引导，不要把例证硬塞进第一句</li>
+          <li><strong>"在欣赏……的同时也能体验……"</strong> → while 结构：allowing visitors to experience ... while enjoying ...</li>
+          <li><strong>对比反差要译出来</strong>："曾令人畏惧"对"深受欢迎" → what once frightened people / a much-loved destination（once 制造对比）</li>
+          <li><strong>"越来越大的贡献"</strong> → an increasingly greater contribution（比较级 + increasingly）</li>
         </ol>
       </div>
 
       <h4 style="margin-top:.75rem">🌐 参考译文</h4>
       <div class="translation-box">
-        <p class="trans-para"><mark class="answer-hl" data-q="tr2-1-en">Northeast China is endowed with abundant ice and snow resources</mark>. In recent years, the local government has <mark class="answer-hl" data-q="tr2-2-en">made full use of this advantage to vigorously develop the ice and snow tourism industry</mark>. Every winter, thousands of tourists flock to the region to experience winter sports such as skiing and skating. <mark class="answer-hl" data-q="tr2-3-en">The ice and snow economy has become a significant force driving local economic development</mark>, which has not only created more job opportunities but also increased the income levels of local residents.</p>
+        <p class="trans-para">In recent years, Northeast China has been <mark class="answer-hl" data-q="tr1-en">vigorously developing its ice and snow resources</mark>. For example, Harbin has used its abundant ice and snow to build the "<span class="hl-green">Ice and Snow World</span>", which is full of local flavour and allows visitors to experience the area's distinctive folk culture while enjoying the beauty of ice and snow. Today, <mark class="answer-hl" data-q="tr2-en">the world of ice and snow that once frightened people</mark> is attracting tourists from all directions and has become a much-loved tourist destination. <mark class="answer-hl" data-q="tr3-en">The ice and snow tourism industry is making an increasingly greater contribution to the local economy</mark>.</p>
       </div>
+
+      <div class="strategy-box purple">
+        <h4>💡 得分点提示</h4>
+        <p>• 大力开发 = vigorously develop / vigorously tap</p>
+        <p>• 极具地方特色 = full of local flavour / with strong local characteristics</p>
+        <p>• 民俗文化 = folk culture（不要写成 custom culture）</p>
+        <p>• 四面八方的游客 = tourists from all directions / from near and far</p>
+        <p>• 旅游胜地 = tourist destination / resort</p>
+        <p>• 做出越来越大的贡献 = make an increasingly greater contribution to</p>
+        <p>• 常见丢分点：漏掉"曾令人畏惧"的对比 → 用 once / used to 补出来</p>
+      </div>
+
     </div>
   </div>
 </div>
@@ -1693,33 +2661,39 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is taking measures to enhance students' <span class="hl">cross-cultural communication abilities</span>. You are to write an essay to state your suggestions. (120-180 words)</p>
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is organizing a <span class="hl">forum</span> on the development of students' <span class="hl">cross-cultural communication abilities</span>. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.</p>
+
+      <div class="strategy-box orange">
+        <h4>⚠️ 命题陷阱：这是「论坛」，不是「措施」</h4>
+        <p>真题原文是 <em>organizing a forum on the development of students' cross-cultural communication abilities</em>，要求 <strong>express your view</strong>（表明看法），<strong>不是</strong> "state your suggestions"。</p>
+        <p>所以重心是：<strong>这个论坛值不值得办、为什么值得</strong>。可以顺带写"论坛怎么办才有效"，但主体是<strong>评价</strong>而不是"学校应该开设哪些课程"的建议清单。</p>
+      </div>
 
       <div class="strategy-box blue">
         <h4>🧠 审题三步</h4>
         <ol class="step-list">
-          <li><strong>划关键词</strong>：cross-cultural communication / taking measures → 提建议（几个具体措施）</li>
-          <li><strong>定结构</strong>：why重要 → 措施1（课程）→ 措施2（活动）→ 措施3（交流）→ 总结</li>
-          <li><strong>列框架</strong>：重要性 → three measures → 呼吁行动</li>
+          <li><strong>划关键词</strong>：organizing a forum / development of cross-cultural communication abilities / express your view → 表态型（赞成或反对论坛的价值）</li>
+          <li><strong>定立场</strong>：赞成——论坛提供课堂给不了的"真实交流"</li>
+          <li><strong>列框架</strong>：表态 + 理由（全球化下这项能力必需）→ 论坛为何有效（多元声音、真实情境、讨论而非听讲）→ 收束：关键在能否促成持续练习</li>
         </ol>
       </div>
 
-      <h4 style="margin-top:.75rem">✏️ 参考范文（155词）</h4>
-      <div class="model-essay"><strong>In today's globalized world</strong>, <mark class="answer-hl" data-q="importance">cross-cultural communication skills are no longer optional — they are essential</mark>. Here are my suggestions for how universities can help.
+      <h4 style="margin-top:.75rem">✏️ 参考范文（156词）</h4>
+      <div class="model-essay"><strong>In my view</strong>, organizing a forum on cross-cultural communication is <mark class="answer-hl" data-q="view">a timely and worthwhile move</mark>. Such abilities have become indispensable in a world where students study, travel and eventually work across borders.
 
-<span class="hl-green">First</span>, universities should offer more <mark class="answer-hl" data-q="measure1">courses on intercultural studies, world history, and comparative culture</mark> to broaden students' horizons.
+A forum offers something ordinary classes rarely provide: <mark class="answer-hl" data-q="why1">the chance to hear different voices</mark> and to test one's own assumptions in open discussion.
 
-<span class="hl-green">Second</span>, <mark class="answer-hl" data-q="measure2">organizing exchange programs with overseas universities</mark> gives students firsthand experience of different cultures.
+To make it genuinely effective, however, <mark class="answer-hl" data-q="how1">the forum should go beyond lectures</mark>. It could invite international students and scholars to share personal stories, and set up small-group workshops where participants work through simulated culture-shock cases.
 
-<span class="hl-green">Third</span>, <mark class="answer-hl" data-q="measure3">establishing international student clubs where local and foreign students can interact</mark> on a daily basis is another effective measure.
-
-<span class="hl-green">In conclusion</span>, enhancing cross-cultural communication requires <strong>both classroom learning and real-world practice</strong>. I believe these measures will make a real difference.</div>
+<span class="hl-green">What matters most</span>, though, is not the event itself but <mark class="answer-hl" data-q="end">whether it encourages students to keep practising afterwards</mark>. If it sparks that habit, the forum will have achieved far more than a single day of speeches.</div>
 
       <div class="strategy-box purple">
         <h4>🔥 套模板说明</h4>
-        <p>用了<strong>建议型模板</strong>：背景引入 → 三个建议（First/Second/Third）→ In conclusion 总结</p>
-        <p><strong>亮点表达</strong>：no longer optional — they are essential（对比强调）、firsthand experience（原汁原味）、both...and...（并列加分）</p>
+        <p>用了<strong>观点型模板</strong>：表态 → 理由 → 让步补充（To make it genuinely effective, however...）→ What matters most is... 收束</p>
+        <p><strong>亮点表达</strong>：a timely and worthwhile move / go beyond lectures / work through simulated cases / spark that habit</p>
+        <p><strong>避坑</strong>：全文没有出现 "First, universities should offer more courses..." 这类建议清单句式——题目问的是 view，不是 suggestions。</p>
       </div>
+
     </div>
   </div>
 
@@ -1732,14 +2706,15 @@ mark.answer-hl:hover{
       <span class="toggle-icon">▼</span>
     </div>
     <div class="section-body">
-      <div class="tip-box"><strong>说明：</strong>第3套听力与第2套共用同一套听力题目，详见第2套。</div>
       <div class="strategy-box orange">
-        <h4>⚡ 四级听力通用技巧（三套通用）</h4>
-        <p>1. <strong>读题时</strong>：圈出每组选项的<strong>差异词</strong>（名词、动词、数字）——这是听的时候要盯的关键信息</p>
-        <p>2. <strong>听的时候</strong>：耳朵捕捉 <span class="hl">but / however / because / actually / in fact / the most important / suggest</span> → 听到这些词，下一句必出答案</p>
-        <p>3. <strong>选的时候</strong>：选"<strong>同义改写</strong>"的选项，不选"原词复现"的选项（同义改写 = 听懂了的标志）</p>
-        <p>4. <strong>错过时</strong>：果断跳，不要纠结——四级听力每题只有一次机会，回头追=错过下一题</p>
+        <h4>⚠️ 第3套的听力与第2套是同一份录音</h4>
+        <p>2025年6月第3套听力的 25 题与第2套完全相同（同一场考试的第二套卷只换写作、阅读、翻译）。所以本站不重复排印，直接看第2套即可。</p>
+        <p style="margin-top:.6rem"><button class="overview-btn" onclick="switchTab('set2');window.scrollTo({top:0,behavior:'smooth'})">→ 打开第2套听力</button></p>
       </div>
+      <h4>✅ 25题答案速查（同第2套）</h4>
+      <div class="answer-strip">1 B · 2 D · 3 D · 4 A · 5 C · 6 D · 7 A · 8 C · 9 B · 10 C · 11 A · 12 C · 13 B · 14 B · 15 A · 16 B · 17 A · 18 D · 19 C · 20 D · 21 A · 22 B · 23 C · 24 D · 25 A</div>
+      <p style="color:#718096;font-size:.9rem">录音地址：<a href="https://english-exam.lazynote.cn/cet4/sections/listening/2025-06-2/" target="_blank" rel="noopener">懒笔记 · 2025年6月第2套听力</a></p>
+
     </div>
   </div>
 
