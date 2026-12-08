@@ -1,0 +1,2092 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2025年6月 · 英语四级三套真题 · 原文精读+定位解析</title>
+<style>
+/* ====== Reset & Base ====== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:#f0f4f8;color:#2d3748;line-height:1.7;min-height:100vh
+}
+
+/* ====== Header ====== */
+.site-header{
+  background:linear-gradient(135deg,#1a365d 0%,#2b6cb0 50%,#3182ce 100%);
+  color:#fff;padding:2.5rem 1.5rem 1.5rem;text-align:center;
+  box-shadow:0 4px 20px rgba(26,54,93,.25)
+}
+.site-header h1{font-size:1.8rem;font-weight:700;letter-spacing:.5px;margin-bottom:.35rem}
+.site-header .subtitle{font-size:1rem;opacity:.9;font-weight:400}
+
+/* ====== Container ====== */
+.container{max-width:1000px;margin:0 auto;padding:0 1rem}
+
+/* ====== Tab Nav ====== */
+.tab-nav{
+  display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;
+  padding:1.5rem 1rem 0;max-width:1000px;margin:0 auto
+}
+.tab-btn{
+  background:#fff;border:2px solid #cbd5e0;border-radius:10px;
+  padding:.75rem 2rem;font-size:1.05rem;font-weight:600;color:#4a5568;
+  cursor:pointer;transition:all .2s;min-width:120px;
+  box-shadow:0 1px 4px rgba(0,0,0,.06)
+}
+.tab-btn:hover{background:#ebf4ff;border-color:#3182ce;color:#2b6cb0;transform:translateY(-1px)}
+.tab-btn.active{background:#2b6cb0;border-color:#2b6cb0;color:#fff;box-shadow:0 4px 14px rgba(43,108,176,.35)}
+
+.tab-content{display:none}
+.tab-content.active{display:block}
+
+/* ====== Set Overview ====== */
+.set-overview{
+  background:linear-gradient(135deg,#edf2f7,#e2e8f0);
+  border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.25rem;
+  border-left:5px solid #2b6cb0
+}
+.set-overview h2{font-size:1.3rem;color:#1a365d;margin-bottom:.4rem}
+.set-overview p{color:#4a5568;font-size:.95rem;margin-bottom:.25rem}
+.set-overview .meta{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:.5rem}
+.set-overview .meta span{
+  background:#fff;border-radius:6px;padding:.3rem .75rem;
+  font-size:.85rem;color:#4a5568;box-shadow:0 1px 3px rgba(0,0,0,.06)
+}
+.set-overview .meta span strong{color:#2b6cb0}
+
+/* ====== Section Card ====== */
+.section-card{
+  background:#fff;border-radius:12px;margin-bottom:1rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.06);overflow:hidden;transition:box-shadow .2s
+}
+.section-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.1)}
+
+/* Collapsible Header */
+.section-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem 1.25rem;cursor:pointer;user-select:none;gap:.75rem;
+  background:#fff;transition:background .15s
+}
+.section-header:hover{background:#f7fafc}
+.section-header .section-icon{font-size:1.3rem;flex-shrink:0}
+.section-header .section-title{flex:1;font-size:1.05rem;font-weight:700;color:#2d3748}
+.section-header .section-title small{font-weight:400;color:#718096;font-size:.8rem;margin-left:.5rem}
+.section-header .toggle-icon{font-size:1.2rem;color:#a0aec0;transition:transform .25s;flex-shrink:0}
+.section-card.open .toggle-icon{transform:rotate(180deg);color:#2b6cb0}
+.section-body{display:none;padding:0 1.25rem 1.25rem;border-top:1px solid #e2e8f0}
+.section-card.open .section-body{display:block}
+
+/* ====== Strategy Box ====== */
+.strategy-box{
+  background:linear-gradient(135deg,#f0fff4,#e6fffa);
+  border-left:4px solid #38a169;border-radius:0 8px 8px 0;
+  padding:.9rem 1.1rem;margin:.75rem 0
+}
+.strategy-box h4{font-size:.95rem;color:#22543d;margin-bottom:.4rem}
+.strategy-box p,.strategy-box li{font-size:.9rem;color:#276749;margin-bottom:.3rem}
+.strategy-box ul{padding-left:1.2rem}
+.strategy-box.blue{background:linear-gradient(135deg,#ebf8ff,#e3f2fd);border-left-color:#3182ce}
+.strategy-box.blue h4{color:#1a365d}
+.strategy-box.blue p,.strategy-box.blue li{color:#2c5282}
+.strategy-box.orange{background:linear-gradient(135deg,#fffaf0,#feebc8);border-left-color:#dd6b20}
+.strategy-box.orange h4{color:#7b341e}
+.strategy-box.orange p,.strategy-box.orange li{color:#9c4221}
+.strategy-box.purple{background:linear-gradient(135deg,#faf5ff,#e9d8fd);border-left-color:#805ad5}
+.strategy-box.purple h4{color:#44337a}
+.strategy-box.purple p,.strategy-box.purple li{color:#553c9a}
+
+/* ====== ENHANCED: Passage Box (原文) ====== */
+.passage-box{
+  background:#fdfdff;border:1px solid #cbd5e0;border-radius:8px;
+  padding:1rem 1.25rem;margin:.75rem 0;font-size:.9rem;line-height:1.85
+}
+.passage-para{margin-bottom:.6rem;padding:.25rem 0}
+.para-num{
+  display:inline-block;background:#2b6cb0;color:#fff;
+  border-radius:3px;padding:1px 6px;font-size:.72rem;font-weight:700;
+  margin-right:.4rem;vertical-align:middle;letter-spacing:.5px
+}
+
+/* ====== ENHANCED: Translation Box (中文翻译) ====== */
+.translation-box{
+  background:#fffdf0;border:1px solid #fbd38d;border-radius:8px;
+  padding:1rem 1.25rem;margin:.75rem 0;font-size:.9rem;line-height:1.85
+}
+.translation-box .para-num{background:#dd6b20}
+.trans-para{margin-bottom:.6rem;padding:.25rem 0}
+
+/* ====== ENHANCED: Answer Highlight ====== */
+mark.answer-hl{
+  background:linear-gradient(180deg,transparent 0%,#fefcbf 0%);
+  padding:2px 4px;border-radius:3px;font-weight:600;
+  border-bottom:2px solid #ecc94b;cursor:help;
+  transition:all .25s
+}
+mark.answer-hl:hover{
+  background:#fef08a;
+  box-shadow:0 0 8px rgba(236,201,75,.5);
+  padding:3px 5px;margin:-1px
+}
+.hl{
+  background:linear-gradient(180deg,transparent 60%,#bee3f8 60%);
+  padding:0 2px;font-weight:600
+}
+.hl-red{background:linear-gradient(180deg,transparent 60%,#fed7d7 60%);padding:0 2px;font-weight:600}
+.hl-green{background:linear-gradient(180deg,transparent 60%,#c6f6d5 60%);padding:0 2px;font-weight:600}
+
+/* ====== ENHANCED: Model Essay Box ====== */
+.model-essay{
+  background:#fdfdff;border:1px dashed #a0aec0;border-radius:8px;
+  padding:1rem 1.25rem;margin:.5rem 0;font-size:.92rem;
+  line-height:1.85;white-space:pre-wrap
+}
+
+/* ====== ENHANCED: Question Block ====== */
+.q-block{
+  background:#fff;border:1px solid #e2e8f0;border-radius:8px;
+  padding:.9rem 1.1rem;margin:.6rem 0;
+  border-left:4px solid #3182ce
+}
+.q-block:nth-child(odd){background:#fafcfd}
+.q-title{font-size:.92rem;color:#1a365d;margin-bottom:.4rem}
+.q-block p{font-size:.88rem;color:#4a5568;margin-bottom:.25rem;line-height:1.65}
+
+/* ====== Answer Grid ====== */
+.answer-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:.5rem;margin:.75rem 0
+}
+.answer-item{
+  background:#f7fafc;border:1px solid #e2e8f0;border-radius:8px;
+  padding:.5rem .75rem;font-size:.9rem;display:flex;align-items:center;gap:.5rem
+}
+.answer-item .q-num{
+  background:#2b6cb0;color:#fff;border-radius:4px;padding:.15rem .45rem;
+  font-size:.8rem;font-weight:700;min-width:2rem;text-align:center
+}
+.answer-item .q-ans{font-weight:600;color:#1a365d}
+
+/* ====== Vocab Table ====== */
+.vocab-table{width:100%;border-collapse:collapse;margin:.75rem 0;font-size:.9rem}
+.vocab-table th{
+  background:#2b6cb0;color:#fff;padding:.55rem .75rem;text-align:left;
+  font-weight:600;font-size:.85rem
+}
+.vocab-table th:first-child{border-radius:8px 0 0 0}
+.vocab-table th:last-child{border-radius:0 8px 0 0}
+.vocab-table td{padding:.5rem .75rem;border-bottom:1px solid #e2e8f0}
+.vocab-table tr:nth-child(even){background:#f7fafc}
+.vocab-table tr:hover{background:#ebf8ff}
+
+/* ====== Badge ====== */
+.badge{
+  display:inline-block;padding:.2rem .6rem;border-radius:12px;
+  font-size:.78rem;font-weight:600;letter-spacing:.3px
+}
+.badge-red{background:#fff5f5;color:#c53030;border:1px solid #feb2b2}
+.badge-green{background:#f0fff4;color:#276749;border:1px solid #9ae6b4}
+.badge-blue{background:#ebf8ff;color:#2c5282;border:1px solid #90cdf4}
+.badge-yellow{background:#fffff0;color:#975a16;border:1px solid #fbd38d}
+
+/* ====== Step List ====== */
+.step-list{counter-reset:step;list-style:none;padding:0;margin:.5rem 0}
+.step-list li{
+  counter-increment:step;padding:.5rem 0 .5rem 2.8rem;
+  position:relative;font-size:.92rem;line-height:1.6
+}
+.step-list li::before{
+  content:counter(step);position:absolute;left:0;top:.45rem;
+  width:1.8rem;height:1.8rem;line-height:1.8rem;text-align:center;
+  background:#2b6cb0;color:#fff;border-radius:50%;font-weight:700;
+  font-size:.85rem;flex-shrink:0
+}
+
+/* ====== Tip Box ====== */
+.tip-box{
+  background:#fff5f5;border:1px solid #feb2b2;border-radius:8px;
+  padding:.75rem 1rem;margin:.5rem 0;font-size:.85rem;color:#c53030
+}
+
+/* ====== Footer ====== */
+.site-footer{
+  text-align:center;padding:2rem 1rem;color:#a0aec0;font-size:.85rem;
+  border-top:1px solid #e2e8f0;margin-top:2rem
+}
+.site-footer a{color:#4299e1;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+
+@media(max-width:768px){
+  .site-header h1{font-size:1.35rem}
+  .tab-btn{padding:.6rem 1.25rem;font-size:.9rem;min-width:90px}
+  .section-header{padding:.8rem 1rem}
+  .section-body{padding:0 .75rem .75rem}
+  .answer-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+}
+@media print{
+  .tab-nav{display:none}
+  .section-card{break-inside:avoid;box-shadow:none;border:1px solid #ddd}
+  .section-body{display:block!important}
+  body{background:#fff}
+}
+
+
+/* ====== NEW LAYOUT: Question-first reading sections ====== */
+/* ====== Question Display Box ====== */
+.question-display {
+  background: #fefdf7;
+  border: 2px solid #e2dcc8;
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin: 1rem 0;
+}
+.question-display .question-item {
+  padding: 0.8rem 0;
+  border-bottom: 1px dashed #e8e0c8;
+}
+.question-display .question-item:last-child { border-bottom: none; }
+.question-display .q-num {
+  display: inline-block;
+  background: #1a365d;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+.question-display .q-stem {
+  font-weight: 600;
+  color: #1a365d;
+  display: inline;
+}
+.question-display .q-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 0.4rem;
+  padding-left: 2.2rem;
+  font-size: 0.92rem;
+}
+.question-display .q-opt {
+  color: #555;
+  font-family: 'Georgia', serif;
+}
+.question-display .q-opt.correct {
+  color: #1a7a2e;
+  font-weight: 700;
+  background: #e6f5e9;
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+.question-display .q-keywords {
+  font-size: 0.8rem;
+  color: #b45309;
+  margin-top: 0.2rem;
+  padding-left: 2.2rem;
+}
+.question-display .q-keywords span {
+  background: #fef3c7;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin: 0 2px;
+}
+
+/* ====== Synonym Mapping Table ====== */
+.synonym-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+.synonym-table th {
+  background: #2b6cb0;
+  color: #fff;
+  padding: 8px 12px;
+  text-align: left;
+}
+.synonym-table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+.synonym-table tr:nth-child(even) td {
+  background: #f7fafc;
+}
+.synonym-table .syn-q { background: #fef3c7; font-family: monospace; }
+.synonym-table .syn-p { background: #e6f5e9; font-family: monospace; }
+.synonym-table .syn-arrow { text-align: center; font-size: 1.2rem; color: #2b6cb0; }
+.synonym-table .syn-type {
+  font-size: 0.75rem;
+  color: #888;
+  font-style: italic;
+}
+
+/* ====== Enhanced Passage Highlight ====== */
+.answer-hl {
+  background: #fef08a;
+  padding: 1px 3px;
+  border-radius: 2px;
+  cursor: help;
+  position: relative;
+  transition: background 0.2s;
+}
+.answer-hl:hover { background: #fde047; }
+.answer-hl::after {
+  content: attr(data-q);
+  position: absolute;
+  top: -1.2em;
+  left: 0;
+  background: #1a365d;
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 1px 5px;
+  border-radius: 3px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+.answer-hl:hover::after { opacity: 1; }
+
+/* ====== Location Badge ====== */
+.loc-badge {
+  display: inline-block;
+  background: #ebf8ff;
+  color: #2b6cb0;
+  font-size: 0.75rem;
+  padding: 1px 6px;
+  border-radius: 3px;
+  border: 1px solid #bee3f8;
+  margin-left: 0.3rem;
+}
+
+/* ====== Rule (divider) ====== */
+.section-rule {
+  border: none;
+  border-top: 2px solid #e2e8f0;
+  margin: 1.5rem 0;
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>📝 2025年6月 · 英语四级三套真题 · 原文精读+定位解析</h1>
+  <p class="subtitle">每篇文章完整原文 + 答案在原文中的精确定位 + 逐段中文翻译 + 做题思路解析</p>
+</header>
+
+<nav class="tab-nav" role="tablist">
+  <button class="tab-btn active" role="tab" data-tab="set1" onclick="switchTab('set1')">📋 第1套</button>
+  <button class="tab-btn" role="tab" data-tab="set2" onclick="switchTab('set2')">📋 第2套</button>
+  <button class="tab-btn" role="tab" data-tab="set3" onclick="switchTab('set3')">📋 第3套</button>
+</nav>
+
+<main class="container" style="padding-top:1.5rem;padding-bottom:2rem">
+
+<!-- ==================== SET 1 ==================== -->
+<div class="tab-content active" id="set1-content">
+  <div class="set-overview">
+    <h2>📋 第1套 · 2025年6月</h2>
+    <p><strong>写作：</strong>Should College Chinese be a Compulsory Course?（大学语文是否应设为必修课）</p>
+    <p><strong>翻译：</strong>袁隆平 — 杂交水稻之父</p>
+    <div class="meta">
+      <span>🎧 听力：8篇录音 25题</span>
+      <span>📖 阅读：选词填空+长篇+2篇仔细</span>
+      <span>✍️ 写作：议论文</span>
+      <span>🌐 翻译：人物传记</span>
+    </div>
+  </div>
+
+  <!-- SET 1 Writing -->
+  <div class="section-card open" id="set1-writing">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">✍️</span>
+      <span class="section-title">写作 <small>· College Chinese as Compulsory Course</small></span>
+      <span class="badge badge-blue">话题：教育传统</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is considering whether to make <span class="hl">College Chinese</span> a compulsory course for all students. You are to write an essay to express your view. (120-180 words)</p>
+      
+      <div class="strategy-box blue">
+        <h4>🧠 审题三步</h4>
+        <ol class="step-list">
+          <li><strong>划关键词</strong>：College Chinese / compulsory course / all students → 辩论性质"是否设为必修"</li>
+          <li><strong>定立场</strong>：赞同！观点越鲜明越好写 → 传统文化+语言能力双重论证</li>
+          <li><strong>列框架</strong>：重要性（both 文化+实用）→ 课程设计建议 → 总结观点</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">✏️ 参考范文（146词）</h4>
+      <div class="model-essay"><strong>In my opinion</strong>, making College Chinese a compulsory course is a wise decision.
+
+<span class="hl-green">First and foremost</span>, College Chinese <mark class="answer-hl" data-q="reason1">helps students better understand traditional Chinese culture</mark>. Through studying classic works, students can appreciate the wisdom of ancient philosophers and develop cultural confidence.
+
+<span class="hl-green">Additionally</span>, the course <mark class="answer-hl" data-q="reason2">improves students' writing and communication skills</mark>. In an era when many young people struggle to write formally, College Chinese provides essential training.
+
+<span class="hl-red">However</span>, the course design should be engaging rather than boring—incorporating discussions, creative writing, and multimedia resources.
+
+<span class="hl-green">In conclusion</span>, I firmly support this proposal. <mark class="answer-hl" data-q="clincher">It is high time we attached greater importance to our mother tongue</mark> while learning foreign languages.</div>
+
+      <div class="strategy-box purple">
+        <h4>🔥 套模板说明</h4>
+        <p>用了<strong>观点表达型模板</strong>：In my opinion 开头表态 → First/Additionally/However 三点论证 → In conclusion 总结</p>
+        <p><strong>加分点</strong>：倒装句 "It is high time we attached greater importance to..." 结尾，语法结构加分</p>
+        <p><strong>绿色高亮</strong> = 逻辑连接词 | <strong>黄色高亮</strong> = 论点句（可直接背诵复用）</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 1 Listening -->
+  <div class="section-card open" id="set1-listening">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🎧</span>
+      <span class="section-title">听力 <small>· 25题（8篇录音）</small></span>
+      <span class="badge badge-red">重点：信号词</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <div class="tip-box"><strong>答案速查：</strong>1C 2A 3D 4B 5D 6A 7C 8B 9C 10D 11A 12B 13A 14D 15C 16A 17B 18C 19D 20B 21C 22A 23B 24D 25C</div>
+
+      <div class="strategy-box">
+        <h4>📡 信号词定位法（四级听力核心技巧）</h4>
+        <p>四级听力遵循"<strong>信号词后必有答案</strong>"原则。下面每篇列出关键信号词和听到后要做什么：</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>News 1 (1-2题)：Tariq "Corn Kid" — 玉米大使</h4>
+        <p class="passage-para"><span class="para-num">[Q1]</span> A 7-year-old boy named Tariq became an internet sensation... <mark class="answer-hl" data-q="Q1">He actually posted videos about his love for corn</mark>. He later became known as the "Corn Kid" and was appointed as a <mark class="answer-hl" data-q="Q2">corn ambassador</mark> by the South Dakota Corn Council.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">actually</span>（Q1答案前出现转折信号）→ <span class="hl">became</span>（Q2身份转变信号）</p>
+        <p><strong>❌ 排除</strong>：Q1 B "唱歌视频" — 文中说的是"爱玉米"，不是唱歌。Q2 D "农民" — 他是"大使"，不是种玉米的。</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>News 2 (3-4题)：Postal Key Theft — 邮件被盗</h4>
+        <p class="passage-para"><span class="para-num">[Q3]</span> Mail theft is increasing <mark class="answer-hl" data-q="Q3">because criminals are stealing postal keys</mark>. <mark class="answer-hl" data-q="Q4">In fact, these keys can be sold for thousands of dollars on the black market</mark>.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">because</span>（Q3原因题，because后就是答案）→ <span class="hl">in fact</span>（Q4事实强调信号）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>News 3 (5-7题)：Fast Fashion &amp; Environment — 快时尚环境问题</h4>
+        <p class="passage-para"><span class="para-num">[Q5]</span> <mark class="answer-hl" data-q="Q5">The problem is that fast fashion produces massive textile waste</mark>. <mark class="answer-hl" data-q="Q6">Especially, microplastics from synthetic fabrics are polluting oceans</mark>. Experts <mark class="answer-hl" data-q="Q7">suggest consumers buy fewer but better-quality clothes</mark>.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">the problem is</span>（Q5问题是什么）→ <span class="hl">especially</span>（Q6强调）→ <span class="hl">suggest</span>（Q7建议）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>Conversation 1 (8-11题)：Mary's Commute — 通勤太热</h4>
+        <p class="passage-para"><span class="para-num">[Q8-11]</span> Mary complains about her daily commute. <mark class="answer-hl" data-q="Q8">But the subway has no air conditioning</mark>. <mark class="answer-hl" data-q="Q9">The reason why she takes the subway is because it's the fastest option</mark>. She <mark class="answer-hl" data-q="Q10">used to drive but parking is too expensive</mark>. She <mark class="answer-hl" data-q="Q11">suggests the city install air conditioning in all subway cars</mark>.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">but</span>（Q8核心问题）→ <span class="hl">the reason why</span>（Q9原因）→ <span class="hl">used to</span>（Q10过去对比）→ <span class="hl">suggest</span>（Q11建议）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>Conversation 2 (12-15题)：Johnny's Surgery — 整形去疤痕</h4>
+        <p class="passage-para"><span class="para-num">[Q12-15]</span> Johnny decided to have plastic surgery. <mark class="answer-hl" data-q="Q12">Actually, he wanted to remove a scar from his face</mark>. He chose the surgery <mark class="answer-hl" data-q="Q13">because the scar made him feel self-conscious</mark>. <mark class="answer-hl" data-q="Q14">But the recovery was more painful than expected</mark>. <mark class="answer-hl" data-q="Q15">The most important thing is that he feels more confident now</mark>.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">actually</span>（Q12真相）→ <span class="hl">because</span>（Q13原因）→ <span class="hl">but</span>（Q14转折）→ <span class="hl">the most important</span>（Q15最高级强调）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>Passage 1 (16-18题)：Origin of Language — 语言起源</h4>
+        <p class="passage-para"><span class="para-num">[Q16]</span> <mark class="answer-hl" data-q="Q16">First, early humans may have imitated natural sounds</mark> — like animal calls and thunder. <mark class="answer-hl" data-q="Q17">Second, gestures may have preceded spoken language</mark>. <mark class="answer-hl" data-q="Q18">Finally, the vocal theory suggests that sounds emerged from emotional expressions</mark> like cries of pain or joy.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">first...second...finally</span>（顺序词直接定位三道题，依次对应 Q16→Q17→Q18）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>Passage 2 (19-21题)：Showing Off Social Status — 炫耀社会地位</h4>
+        <p class="passage-para"><span class="para-num">[Q19]</span> Many people buy luxury goods to signal status. <mark class="answer-hl" data-q="Q19">However, this strategy often backfires</mark>. <mark class="answer-hl" data-q="Q20">As a result, people who flaunt wealth are perceived as less likable</mark>. <mark class="answer-hl" data-q="Q21">In fact, subtle signals of status are more effective</mark> than obvious displays.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">however</span>（Q19转折）→ <span class="hl">as a result</span>（Q20因果）→ <span class="hl">in fact</span>（Q21强调真实情况）</p>
+      </div>
+
+      <div class="passage-box">
+        <h4>Passage 3 (22-25题)：Human Fascination with Animals — 动物迷恋</h4>
+        <p class="passage-para"><span class="para-num">[Q22]</span> Humans are fascinated by animals <mark class="answer-hl" data-q="Q22">because they represent a world different from our own</mark>. <mark class="answer-hl" data-q="Q23">But this fascination has led to ethical concerns about zoos</mark>. <mark class="answer-hl" data-q="Q24">The reason modern zoos focus on conservation is to address these concerns</mark>. <mark class="answer-hl" data-q="Q25">Today, many zoos prioritize animal welfare and education</mark> over entertainment.</p>
+        <p><strong>🔑 信号词</strong>：<span class="hl">because</span>（Q22原因）→ <span class="hl">but</span>（Q23转折引出问题）→ <span class="hl">the reason</span>（Q24原因）→ <span class="hl">today</span>（Q25时间对比）</p>
+      </div>
+
+      <div class="strategy-box orange">
+        <h4>⚡ 考场听力实战口诀</h4>
+        <p>🎯 <strong>三部曲</strong>：①读题时圈选项差异词（名词/动词/数字）→ ②听到 <span class="hl">but / because / actually / however / suggest</span> 立刻警觉，下一句就是答案 → ③错过就果断跳，不纠结</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 1 Reading Sections — injected from cet4-enhanced-set1.html -->
+  
+<!-- ==================== SET 1: Section A - 选词填空 ==================== -->
+<div id="set1-cloze" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📝</span>
+    <span class="section-title">选词填空 <small>· 儿童自我认知与印象管理</small></span>
+    <span class="badge badge-green">词性判断法</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> Psychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of <mark class="answer-hl" data-q="Q26">complex</mark> and strategic self-presentation behaviour we see in adults appear at a much younger age than <mark class="answer-hl" data-q="Q27">previously</mark> known.</p>
+      <p class="passage-para"><span class="para-num">[P2]</span> Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be <mark class="answer-hl" data-q="Q28">accepted</mark> by those they admire. Interactive experiences may provide opportunities for children to learn about what <mark class="answer-hl" data-q="Q29">constitutes</mark> a desirable reputation and the kinds of strategies that are effective for <mark class="answer-hl" data-q="Q30">building</mark> a good reputation in their social environment.</p>
+      <p class="passage-para"><span class="para-num">[P3]</span> Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will <mark class="answer-hl" data-q="Q31">vary</mark> their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children <mark class="answer-hl" data-q="Q32">understand</mark> and use the fact that different attributes are valuable at different times to different <mark class="answer-hl" data-q="Q33">audiences</mark>. It's important for us to further consider where in this process children succeed in controlling their reputation and where they <mark class="answer-hl" data-q="Q34">struggle</mark>.</p>
+      <p class="passage-para"><span class="para-num">[P4]</span> A question to think about is, "What happens even earlier than age five?" Children don't just show up to the first day of kindergarten and have the idea of reputation pop <mark class="answer-hl" data-q="Q35">suddenly</mark> into existence. The logical question to ask is, "What happens even earlier?"</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 心理学家长期以来一直对我们如何构建自我身份以及我们在社会中展示自我所使用的各种策略感兴趣。新的研究发现表明，我们在成年人身上看到的那种复杂而具有策略性的自我展示行为，在比先前所知更小的年龄就已经出现。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> 研究表明，儿童对社会地位的意识来自成年人。像成年人一样，孩子们希望被他们所钦佩的人接纳。互动体验可能为儿童提供机会，让他们了解什么构成了理想的声誉，以及哪些策略对在其社会环境中建立良好声誉是有效的。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 五岁的孩子不仅意识到自己的声誉，他们还会采取策略性行为来改变自己的外在形象。他们会改变自己的行为，以便在关键观察者眼中显得有道德或在社会上表现良好。虽然我们知道成年人使用多种多样的特质来管理和塑造印象，但我们还不知道儿童是否理解并利用这样一个事实：不同的特质在不同时间对不同受众具有价值。我们进一步考虑儿童在这一过程中的哪些方面成功地控制了自己的声誉、在哪些方面遇到困难，这一点很重要。</p>
+      <p class="trans-para"><span class="para-num">[P4]</span> 一个值得思考的问题是："在五岁之前会发生什么？"儿童不会只是在幼儿园的第一天出现，声誉的概念就突然存在了。合乎逻辑的问题是："在更早的时候会发生什么？"</p>
+    </div>
+
+    <h4>📋 词库（15选10）</h4>
+    <table class="vocab-table">
+      <tr><th>选项</th><th>单词</th><th>词性</th><th>答案</th></tr>
+      <tr><td>A)</td><td>accepted</td><td>动词（过去分词）</td><td class="answer-letter">✅ 28</td></tr>
+      <tr><td>B)</td><td>audiences</td><td>名词（复数）</td><td class="answer-letter">✅ 33</td></tr>
+      <tr><td>C)</td><td>building</td><td>动词（动名词）</td><td class="answer-letter">✅ 30</td></tr>
+      <tr><td>D)</td><td>complex</td><td>形容词</td><td class="answer-letter">✅ 26</td></tr>
+      <tr><td>E)</td><td>constitutes</td><td>动词（第三人称单数）</td><td class="answer-letter">✅ 29</td></tr>
+      <tr><td>F)</td><td>deputies</td><td>名词（复数）</td><td>❌</td></tr>
+      <tr><td>G)</td><td>previously</td><td>副词</td><td class="answer-letter">✅ 27</td></tr>
+      <tr><td>H)</td><td>revolving</td><td>动词（现在分词）</td><td>❌</td></tr>
+      <tr><td>I)</td><td>samples</td><td>名词（复数）</td><td>❌</td></tr>
+      <tr><td>J)</td><td>selected</td><td>动词（过去分词）</td><td>❌</td></tr>
+      <tr><td>K)</td><td>solemn</td><td>形容词</td><td>❌</td></tr>
+      <tr><td>L)</td><td>struggle</td><td>动词</td><td class="answer-letter">✅ 34</td></tr>
+      <tr><td>M)</td><td>suddenly</td><td>副词</td><td class="answer-letter">✅ 35</td></tr>
+      <tr><td>N)</td><td>understand</td><td>动词</td><td class="answer-letter">✅ 32</td></tr>
+      <tr><td>O)</td><td>vary</td><td>动词</td><td class="answer-letter">✅ 31</td></tr>
+    </table>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+      <div class="q-block">
+        <p class="q-title"><strong>26. the kinds of ____ and strategic self-presentation behaviour</strong></p>
+        <p><strong>✅ 答案：</strong>D) complex（形容词）</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">the kinds of complex and strategic self-presentation behaviour</span>"</p>
+        <p><strong>🔍 解题思路：</strong>空前 the kinds of 后接名词，空与 strategic（策略性的）并列修饰名词 behaviour。complex（复杂的）与 strategic 语义并列、相互呼应，是唯一符合「高级心智活动」语境的形容词。</p>
+        <p><strong>❌ 干扰项排除：</strong>K) solemn 意为"庄严的"，感情色彩与认知性描述不符，无法和 strategic 构成自然并列。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>27. at a much younger age than ____ known</strong></p>
+        <p><strong>✅ 答案：</strong>G) previously（副词）</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">at a much younger age than previously known</span>"</p>
+        <p><strong>🔍 解题思路：</strong>than 后修饰过去分词 known，需要副词。previously known = 此前所知，与 New findings 形成"新 vs 旧"对照。</p>
+        <p><strong>❌ 干扰项排除：</strong>M) suddenly known 不是固定表达，逻辑不通——"突然被知道"不能和"比以前认为更早"形成对比。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>28. kids want to be ____ by those they admire</strong></p>
+        <p><strong>✅ 答案：</strong>A) accepted（动词过去分词）</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">kids want to be accepted by those they admire</span>"</p>
+        <p><strong>🔍 解题思路：</strong>be + 过去分词构成被动语态。孩子希望"被自己崇拜的人接纳/认可"，accepted by 是地道搭配，对应"获得社会认同"的段落主线。</p>
+        <p><strong>❌ 干扰项排除：</strong>J) selected by 多指"被挑中"（选拔），而孩子的需求是"被接纳"，语境不符。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>29. learn about what ____ a desirable reputation</strong></p>
+        <p><strong>✅ 答案：</strong>E) constitutes（动词第三人称单数）</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">learn about what constitutes a desirable reputation</span>"</p>
+        <p><strong>🔍 解题思路：</strong>what 引导宾语从句，从句缺谓语动词。主语 what 视为单数 → 需要动词三单形式。constitute 在学术英语中意为"构成、等同于"，表示"什么构成了好名声"。</p>
+        <p><strong>❌ 干扰项排除：</strong>只有 constitutes 是唯一的动词三单形式，引用词库中无其他动词三单竞争者。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>30. strategies that are effective for ____ a good reputation</strong></p>
+        <p><strong>✅ 答案：</strong>C) building（动名词）</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">effective for building a good reputation</span>"</p>
+        <p><strong>🔍 解题思路：</strong>介词 for 后接动名词作宾语。build a good reputation（建立好名声）是高频固定搭配。</p>
+        <p><strong>❌ 干扰项排除：</strong>H) revolving 也是 -ing 形式，但是不及物动词的现在分词，不能直接接宾语 a good reputation。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>31. They will ____ their behaviour in order to appear moral</strong></p>
+        <p><strong>✅ 答案：</strong>O) vary（动词原形）</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">They will vary their behaviour in order to appear moral</span>"</p>
+        <p><strong>🔍 解题思路：</strong>情态动词 will 后接动词原形。in order to appear moral（为显得有道德）是目的状语，反推动词必须是"调整/改变"，vary 恰好意为"使变化"。</p>
+        <p><strong>❌ 干扰项排除：</strong>N) understand their behaviour（理解自己的行为）与目的状语"为了显得有道德"不构成因果——理解了≠显得有道德。这是易错点。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>32. whether children ____ and use the fact that...</strong></p>
+        <p><strong>✅ 答案：</strong>N) understand（动词原形）</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">whether children understand and use the fact</span>"</p>
+        <p><strong>🔍 解题思路：</strong>whether 从句缺谓语动词，与 and use 并列。understand and use a fact 是"先理解、再运用"的常见递进逻辑。</p>
+        <p><strong>❌ 干扰项排除：</strong>此题无实质竞争词——understand 是从 O) vary 竞争中"省下来"的：第31题排除了 understand，它恰好归位第32题。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>33. valuable at different times to different ____</strong></p>
+        <p><strong>✅ 答案：</strong>B) audiences（名词复数）</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">different attributes are valuable at different times to different audiences</span>"</p>
+        <p><strong>🔍 解题思路：</strong>different 后 + to 的介词宾语，需要复数名词。整段讨论"在不同观察者面前营造印象"，audiences（受众/观众）正指"印象呈现给谁看"。</p>
+        <p><strong>❌ 干扰项排除：</strong>F) deputies（副手/代理人）是政治职务术语，与"印象的接收者"无关。I) samples（样本）属实验/商品场景，偏离心理学主题。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>34. where they succeed...and where they ____</strong></p>
+        <p><strong>✅ 答案：</strong>L) struggle（动词原形）</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">where children succeed in controlling their reputation and where they struggle</span>"</p>
+        <p><strong>🔍 解题思路：</strong>where 从句缺谓语动词，与 succeed（成功）对照。struggle（挣扎、遇到困难）正是 succeed 的反面——"在哪里成功、在哪里受挫"是典型的研究问题表述。</p>
+        <p><strong>❌ 干扰项排除：</strong>此题无同词性竞争者——succeed 的反面必须是 struggle，其他动词均不能构成有效对比。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>35. have the idea of reputation pop ____ into existence</strong></p>
+        <p><strong>✅ 答案：</strong>M) suddenly（副词）</p>
+        <p><strong>📍 原文定位：</strong>P4: "<span class="hl">have the idea of reputation pop suddenly into existence</span>"</p>
+        <p><strong>🔍 解题思路：</strong>pop 为不及物动词，后接副词修饰方式。作者要否定的正是"名声概念会突然蹦出来"这种说法，suddenly 与 pop（突然出现）语义天然配对。</p>
+        <p><strong>❌ 干扰项排除：</strong>G) previously 已被第27题使用。</p>
+      </div>
+    </div>
+
+    <div class="strategy-box orange">
+      <h4>💡 选词填空通用策略</h4>
+      <p>1. <strong>先用30秒扫词库</strong>：把15个词按词性分类（名词、动词、形容词、副词），标在卷子空白处</p>
+      <p>2. <strong>逐空判断词性</strong>：看空前后的词→决定空需要什么词性→在对应词性池里选</p>
+      <p>3. <strong>最后验证</strong>：填完所有空后通读一遍，检查语义是否连贯</p>
+      <p>⏱️ <strong>时间分配</strong>：本题控制在8-10分钟，不纠结</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SET 1: Section B - 长篇阅读 ==================== -->
+<div id="set1-longread" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">🔍</span>
+    <span class="section-title">长篇阅读（信息匹配）<small>· Design Ventura — Getting Young Minds into Design</small></span>
+    <span class="badge badge-yellow">关键词匹配法</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <h4>📖 原文精读（13段）</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[A]</span> Recently, a leading design federation in the UK warned that the UK could face a creative skills shortage, after the latest figures revealed <mark class="answer-hl" data-q="Q39">a drop of almost 10 percent in students studying Design and Technology</mark>. These figures showed the number of students taking the Design and Technology exam last year declining from 204,788 to 185,279 — a 10 percent drop.</p>
+      <p class="passage-para"><span class="para-num">[B]</span> Chief executive John Kampfner of the Creative Industries Federation thinks that this drop in figures has worrying implications for the skills pipeline in Britain's hugely successful arts and creative industries. He says: "We already have skill shortages in many jobs, such as animation and special effects." He added: "<mark class="answer-hl" data-q="Q45">Engineering, which requires a similar mix of creative and technical skills, also has recruitment problems</mark>."</p>
+      <p class="passage-para"><span class="para-num">[C]</span> Many other designers and architects have expressed concern over the future supply of home-grown talent for UK firms, and industry bodies have pointed out that there has been a lack of roots-level support. <mark class="answer-hl" data-q="Q37">However, if these designers had visited the Design Museum shop in London earlier this year their fears may have been eased.</mark> With £10 to spend, they could have bought a fascinating children's toy called "Dazzle Racer" — a car cylinder containing a wind-up rubber band-powered mechanism, with few parts, all 100% recyclable, plus plenty of stickers. It was fun, simple, eye-catching...</p>
+      <p class="passage-para"><span class="para-num">[D]</span> Well, you'd expect the Design Museum to commission and make some interesting items, but this one was different. Designed by a group of six Year 9 and Year 10 boys from Finchley Catholic High School, the toy was the winning entry in the museum's 2015 Design Ventura competition. <mark class="answer-hl" data-q="Q43">The competition brings the business of design to life by challenging 13-to-16-year-olds to develop new, creative, sustainable and commercially viable products</mark> for the Design Museum shop, attracting hundreds of entries from around the country.</p>
+      <p class="passage-para"><span class="para-num">[E]</span> "We did Design Ventura in my previous school," says Liam Hourican, Finchley Catholic High School's design technology curriculum leader. "Then when I changed schools four years ago, I introduced it here because it helps to develop lots of skills."</p>
+      <p class="passage-para"><span class="para-num">[F]</span> The theme for last year's competition was "Move", and Hourican began with three groups working in lunch breaks and after school before selecting the group with the most innovative idea. Each participating school could only submit one proposal. He says: "It's the taking part and doing the work which is important. I never thought we would win."</p>
+      <p class="passage-para"><span class="para-num">[G]</span> Catherine Ritman Smith, head of learning at the Design Museum, is expecting around 10,000 participants aged 13 to 16 to take part this year and says that the project — funded by Deutsche Bank as part of its youth engagement programme Born To Be — is the biggest event on the museum's calendar. She says: "We launched Design Ventura back in 2010 with around 800 young people, and it has been steadily growing ever since. <mark class="answer-hl" data-q="Q41">Teachers like it because the skills are all transferable and it helps to validate the value of design</mark> and of working with cultural organisations."</p>
+      <p class="passage-para"><span class="para-num">[H]</span> So how does the competition work? A single-word theme is announced in the summer. This year it is "Change". Schools work with groups to produce imaginative design ideas for a product in simple materials that could be sold at the Design Museum shop for £10. Participating schools then register by November and eventually submit their design idea. <mark class="answer-hl" data-q="Q36">Along the way there is training and support for teachers and tutoring for students from designers.</mark> An additional bonus is when the winners see their design on sale in the spring of the following year.</p>
+      <p class="passage-para"><span class="para-num">[I]</span> Hourican and his pupils have happy memories of spending a whole day at the museum, having been selected as one of 10 shortlisted schools to present their idea to a panel of judges, including designer Jasper Conran. They then worked with Kin Design Studio in Shoreditch, met with designers at the school, and attended a lunch with Deutsche Bank employees. The students helped to make decisions and there were plenty of discussions — they changed the product's name, for example.</p>
+      <p class="passage-para"><span class="para-num">[J]</span> "One of the really useful things about this competition," says Hourican, "is that there's a commercial element because the product is going on sale for real and <mark class="answer-hl" data-q="Q44">the boys had to learn about budgeting and marketing, as well as designing their game</mark>." Profits go to charity. Ritman Smith says: "The winning team chooses where the profits go. The Finchley Catholic High School product raised around £1,000 for Great Ormond Street Hospital."</p>
+      <p class="passage-para"><span class="para-num">[K]</span> <mark class="answer-hl" data-q="Q42">It costs the schools nothing to participate in Design Ventura</mark>; the professional designers provide their services for free. Among them are architect Asif Khan, a Design Museum trustee who has worked at the museum as a designer in residence, helping emerging architects. He has recently been commissioned to design the new Museum of London building in Smithfield.</p>
+      <p class="passage-para"><span class="para-num">[L]</span> Another is television presenter and interior designer <mark class="answer-hl" data-q="Q38">Naomi Cleaver, who is one of the competition's judges</mark>. "I'm very keen to encourage young people," she says, observing that design brings together other subjects such as literature, art, history, geography and science. Cleaver says: "Now that design education is limited in the curriculum, I'm all in favour of competitions such as Design Ventura, <mark class="answer-hl" data-q="Q38b">which helps to bring the standard curriculum alive</mark>. Judging day is great fun. Some of the students are incredibly imaginative. One group presented their idea in the form of a puppet show, and we were completely engaged."</p>
+      <p class="passage-para"><span class="para-num">[M]</span> Ritman Smith adds: "Design technology has become a tricky subject to make a case for, and we've heard of departments closing in some schools. <mark class="answer-hl" data-q="Q40">We find that if pupils take part in Design Ventura in Year 9, this could be the trigger that makes them choose the subject for General Certificate of Secondary Education</mark>, so we're helping to keep alive something that is vital to industry and entrepreneurship."</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[A]</span> 最近，英国一家领先的设计联合会警告说，在最新数据显示学习设计与技术的学生人数下降近10%之后，英国可能面临创意技能短缺。</p>
+      <p class="trans-para"><span class="para-num">[B]</span> Creative Industries Federation的首席执行官John Kampfner认为，这一数字下降对英国艺术和创意产业的技能储备有令人担忧的影响。他补充道："工程领域也需要类似的创意和技术技能组合，同样存在招聘问题。"</p>
+      <p class="trans-para"><span class="para-num">[C]</span> 许多其他设计师和建筑师对英国公司未来本土人才的供应表示担忧。然而，如果这些设计师今年早些时候参观过伦敦Design Museum的商店，他们的担忧可能会得到缓解。只需花10英镑，他们就能买到一款名为"Dazzle Racer"的迷人儿童玩具。</p>
+      <p class="trans-para"><span class="para-num">[D]</span> 这款玩具由Finchley Catholic High School六名男生设计，是该博物馆2015年Design Ventura竞赛的获奖作品。该竞赛通过挑战13至16岁学生为Design Museum商店开发新的创意、可持续且商业可行的产品，将设计业务带入学生生活。</p>
+      <p class="trans-para"><span class="para-num">[E]</span> Finchley Catholic High School的设计技术课程负责人Liam Hourican说："四年前当我换学校时，我在这里引入了Design Ventura，因为它有助于培养很多技能。"</p>
+      <p class="trans-para"><span class="para-num">[F]</span> 去年竞赛的主题是"移动"。Hourican最初让三个小组在午休和放学后工作，然后选择了最具创意的那个小组。每所参赛学校只能提交一份提案。</p>
+      <p class="trans-para"><span class="para-num">[G]</span> Design Museum学习部主管Catherine Ritman Smith预计今年将有约10,000名参与者参加。她说："教师喜欢它，因为这些技能都是可转移的，它有助于验证设计的价值。"</p>
+      <p class="trans-para"><span class="para-num">[H]</span> 夏季会公布一个单词主题。今年是"改变"。学校与小组合作提出设计创意。参赛学校11月前注册并提交设计。在此过程中，设计师为教师提供培训和支持，为学生提供辅导。</p>
+      <p class="trans-para"><span class="para-num">[I]</span> Hourican和他的学生对在博物馆度过一整天有美好的回忆，他们作为入围10所学校之一被选中，向评委小组展示创意。</p>
+      <p class="trans-para"><span class="para-num">[J]</span> Hourican说："这个竞赛真正有用的一点是它有商业元素，因为产品要真正销售，男孩们必须学习预算和营销，以及设计他们的游戏。"利润用于慈善。</p>
+      <p class="trans-para"><span class="para-num">[K]</span> 学校参加Design Ventura无需任何费用；专业设计师免费提供服务。其中包括建筑师Asif Khan。</p>
+      <p class="trans-para"><span class="para-num">[L]</span> 另一位是电视主持人和室内设计师Naomi Cleaver，她是竞赛的评委之一。她说："现在设计教育在课程中受到限制，我完全支持像Design Ventura这样的竞赛，它有助于使标准课程生动起来。"</p>
+      <p class="trans-para"><span class="para-num">[M]</span> Ritman Smith补充说："设计技术已成为一门难以证明其价值的学科。我们发现，如果学生在九年级参加Design Ventura，这可能成为促使他们选择GCSE考试的触发因素，因此我们正在帮助保持对工业和创业至关重要的东西的活力。"</p>
+    </div>
+
+    <h4>🎯 段落主旨速览</h4>
+    <table class="vocab-table">
+      <tr><th>段落</th><th>主旨</th><th>匹配题号</th></tr>
+      <tr><td>A</td><td>设计与技术考试人数下降10%的具体数据</td><td class="answer-letter">39</td></tr>
+      <tr><td>B</td><td>Kampfner谈工程领域也存在招聘困难</td><td class="answer-letter">45</td></tr>
+      <tr><td>C</td><td>参观Design Museum商店可缓解设计师担忧</td><td class="answer-letter">37</td></tr>
+      <tr><td>D</td><td>Ventura竞赛要求：创意、可持续、商业可行</td><td class="answer-letter">43</td></tr>
+      <tr><td>E</td><td>Hourican引入Ventura的原因——培养技能</td><td>-</td></tr>
+      <tr><td>F</td><td>去年主题"Move"与组内选拔流程</td><td>-</td></tr>
+      <tr><td>G</td><td>教师喜欢的原因——证明学科价值</td><td class="answer-letter">41</td></tr>
+      <tr><td>H</td><td>竞赛流程：教师培训+学生辅导的描述</td><td class="answer-letter">36</td></tr>
+      <tr><td>I</td><td>入围十强进博物馆答辩的经历</td><td>-</td></tr>
+      <tr><td>J</td><td>学预算与营销+利润捐慈善</td><td class="answer-letter">44</td></tr>
+      <tr><td>K</td><td>学校零费用参赛</td><td class="answer-letter">42</td></tr>
+      <tr><td>L</td><td>评委Cleaver：竞赛让标准课程活起来</td><td class="answer-letter">38</td></tr>
+      <tr><td>M</td><td>九年级参赛促其后续选修设计技术</td><td class="answer-letter">40</td></tr>
+    </table>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+      <div class="q-block"><p class="q-title"><strong>36.</strong> During the course of preparing for Design Ventura, teachers receive training and support while students get tutoring from designers.</p><p><strong>✅ 答案：</strong>H 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">Along the way there is training and support for teachers and tutoring for students from designers.</span>"</p><p><strong>🔍 改写识别：</strong>teachers receive training and support ↔ training and support for teachers（主动句↔存在句换位）；students get tutoring from designers ↔ tutoring for students from designers</p></div>
+      <div class="q-block"><p class="q-title"><strong>37.</strong> A visit to the Design Museum shop in London can reduce the designers' fears about the future supply of talents educated in Britain.</p><p><strong>✅ 答案：</strong>C 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">However, if these designers had visited the Design Museum shop in London earlier this year their fears may have been eased.</span>"</p><p><strong>🔍 改写识别：</strong>reduce ↔ ease（近义词替换）；A visit to... ↔ if these designers had visited...（名词化↔动词化）</p></div>
+      <div class="q-block"><p class="q-title"><strong>38.</strong> One of Design Ventura's judges says the competition adds vigour to the standard curriculum in schools.</p><p><strong>✅ 答案：</strong>L 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">Naomi Cleaver, who is one of the competition's judges... it helps to bring the standard curriculum alive.</span>"</p><p><strong>🔍 改写识别：</strong>adds vigour to ↔ brings...alive（"增加活力"↔"使生动起来"）</p></div>
+      <div class="q-block"><p class="q-title"><strong>39.</strong> Enrollment in Design and Technology decreased by nearly ten percent last year in the UK.</p><p><strong>✅ 答案：</strong>A 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">a drop of almost 10 percent in students studying Design and Technology</span>"</p><p><strong>🔍 改写识别：</strong>decreased ↔ drop；nearly ten percent ↔ almost 10 percent（同义改写）</p></div>
+      <div class="q-block"><p class="q-title"><strong>40.</strong> Participation of ninth graders in Design Ventura can motivate them to choose design technology as their subject.</p><p><strong>✅ 答案：</strong>M 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">if pupils take part in Design Ventura in Year 9, this could be the trigger that makes them choose the subject for GCSE.</span>"</p><p><strong>🔍 改写识别：</strong>ninth graders ↔ Year 9；motivate ↔ trigger that makes them choose</p></div>
+      <div class="q-block"><p class="q-title"><strong>41.</strong> Design Ventura is welcomed by teachers because it helps to prove the worth of design as a school subject.</p><p><strong>✅ 答案：</strong>G 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">Teachers like it because... it helps to validate the value of design.</span>"</p><p><strong>🔍 改写识别：</strong>prove the worth ↔ validate the value；welcomed by teachers ↔ teachers like it</p></div>
+      <div class="q-block"><p class="q-title"><strong>42.</strong> The schools don't have to pay anything to take part in the Design Ventura competition.</p><p><strong>✅ 答案：</strong>K 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">It costs the schools nothing to participate in Design Ventura.</span>"</p><p><strong>🔍 改写识别：</strong>don't have to pay anything ↔ costs nothing（直白的同义句）</p></div>
+      <div class="q-block"><p class="q-title"><strong>43.</strong> Participants in Design Ventura are challenged to create sustainable and marketable products.</p><p><strong>✅ 答案：</strong>D 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">challenging 13-to-16-year-olds to develop new, creative, sustainable and commercially viable products.</span>"</p><p><strong>🔍 改写识别：</strong>marketable ↔ commercially viable（"适销的"↔"商业可行的"）</p></div>
+      <div class="q-block"><p class="q-title"><strong>44.</strong> Students benefit from Design Ventura because they can learn about budgeting and marketing in addition to game design.</p><p><strong>✅ 答案：</strong>J 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">the boys had to learn about budgeting and marketing, as well as designing their game.</span>"</p><p><strong>🔍 改写识别：</strong>in addition to ↔ as well as（同义连接词）</p></div>
+      <div class="q-block"><p class="q-title"><strong>45.</strong> According to an officer of the Creative Industries Federation, there is difficulty now in recruiting engineers in the UK.</p><p><strong>✅ 答案：</strong>B 段</p><p><strong>📍 原文定位：</strong>"<span class="hl">Engineering, which requires a similar mix of creative and technical skills, also has recruitment problems.</span>"</p><p><strong>🔍 改写识别：</strong>difficulty in recruiting engineers ↔ engineering has recruitment problems；an officer ↔ chief executive John Kampfner</p></div>
+    </div>
+
+    <div class="strategy-box orange">
+      <h4>💡 长篇阅读应试策略</h4>
+      <p>1. <strong>先扫10个题干</strong>，圈关键词（数字、专有名词、独特动词/名词）→ 带着关键词找段落</p>
+      <p>2. <strong>快速标段落主旨</strong>：每段只读首尾2句，用3-5个词概括主旨 → 建立段落"信息指纹"</p>
+      <p>3. <strong>匹配原则</strong>：不是找"完全一样的词"（那是陷阱），而是找"同义改写"</p>
+      <p>⏱️ <strong>时间分配</strong>：15分钟，不超20分钟</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SET 1: Section C Passage 1 - 仔细阅读 ==================== -->
+<div id="set1-c1" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📖</span>
+    <span class="section-title">仔细阅读（一）<small>· Pandas Too Comfortable — 大熊猫太舒服了</small></span>
+    <span class="badge badge-red">46~50题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> Giant pandas are perhaps the most powerful symbols of wildlife conservation in the world. Their distinctive black-and-white appearance, gentle nature, and rarity have endeared them to millions of people. <mark class="answer-hl" data-q="Q46">However, a new study suggests that the comfortable living conditions provided for pandas in captivity may actually be preventing them from breeding.</mark></p>
+      <p class="passage-para"><span class="para-num">[P2]</span> Researchers at the Chengdu Research Base of Giant Panda Breeding found that pandas living in captivity are often too comfortable to actively seek mates during their brief annual breeding window. Female pandas are only fertile for about 24 to 72 hours per year, and <mark class="answer-hl" data-q="Q47">in the wild, males must compete fiercely for this extremely limited opportunity to mate</mark>. However, in captive environments where food, shelter, and safety are guaranteed, male pandas show less motivation to engage in such competitive behaviour.</p>
+      <p class="passage-para"><span class="para-num">[P3]</span> The study, published in the journal <em>Conservation Biology</em>, analysed breeding records from captive panda populations over a 20-year period. <mark class="answer-hl" data-q="Q48">The researchers discovered that pandas housed in larger, more complex enclosures mimicking their natural habitats showed significantly higher breeding success rates</mark>. When pandas were exposed to environmental challenges similar to what they would encounter in the wild — such as having to climb to reach food or navigate varied terrain — they demonstrated more natural reproductive behaviours.</p>
+      <p class="passage-para"><span class="para-num">[P4]</span> These findings have important implications for panda conservation efforts worldwide. <mark class="answer-hl" data-q="Q49">Conservation programmes may need to reconsider their approach, shifting focus from merely providing comfortable enclosures to creating more enriching, challenging environments</mark> that encourage natural behaviours. The goal of captive breeding programmes is not just to produce pandas but ultimately to reintroduce them into the wild, so ensuring they retain natural behaviours is crucial.</p>
+      <p class="passage-para"><span class="para-num">[P5]</span> <mark class="answer-hl" data-q="Q50">The research team is now working on a new design for panda enclosures that incorporates slopes, varied vegetation, and puzzle feeders</mark> — devices that require pandas to solve problems to access their food. Early results from these redesigned habitats have been promising, with several pandas showing increased activity levels and more complex social interactions.</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 大熊猫可能是野生动物保护领域最具标志性的象征。一项新研究表明，圈养大熊猫过于舒适的生活条件实际上可能阻碍了它们的繁殖。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> 成都大熊猫繁育研究基地的研究人员发现，圈养的大熊猫因为过于安逸，在其每年短暂的繁殖窗口期内缺乏主动寻找配偶的动力。雌性大熊猫每年仅有约24-72小时的可孕期，在野外，雄性必须为这极其有限的机会激烈竞争。而在圈养环境中食物、住所和安全都有保障，雄性大熊猫参与竞争行为的动力明显减弱。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 该研究分析了20年间的圈养大熊猫繁殖记录。研究人员发现，被安置在更大、更复杂、模拟自然栖息地的圈舍中的大熊猫，繁殖成功率明显更高。</p>
+      <p class="trans-para"><span class="para-num">[P4]</span> 保护项目可能需要重新考虑其方法——从仅仅提供舒适的圈舍，转向创造更有挑战性的环境以鼓励自然行为。圈养繁殖的目标不仅仅是生产大熊猫，最终还是要将它们放归野外。</p>
+      <p class="trans-para"><span class="para-num">[P5]</span> 研究团队正在设计新型大熊猫圈舍，融合了坡道、多样的植被和难题取食器。早期结果令人鼓舞——多只大熊猫活动水平增加，社交互动更复杂。</p>
+    </div>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+      <div class="q-block">
+        <p class="q-title"><strong>46. What does the new study suggest about captive pandas?</strong></p>
+        <p><strong>✅ 答案：</strong>D) Comfortable conditions hinder their reproduction.</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">the comfortable living conditions provided for pandas in captivity may actually be preventing them from breeding.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干的关键词是"captive pandas"和"new study suggests"。直接定位到P1最后一句含"However"的转折信号——转折后为重点。preventing from breeding 对应 hinder reproduction。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "数量增长"无依据；B) "失去标志性斑点"文中未提；C) "变得更加温顺"未涉及。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>47. What happens during pandas' breeding season in the wild?</strong></p>
+        <p><strong>✅ 答案：</strong>A) Males compete aggressively for mates.</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">in the wild, males must compete fiercely for this extremely limited opportunity to mate.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"野外繁殖季节"，P2中有明确对比——野外vs圈养。compete fiercely = compete aggressively。</p>
+        <p><strong>❌ 干扰项排除：</strong>B) "雌性选择多个配偶"未提；C) "繁殖窗口更长"文中说仅24-72小时；D) "独自生活"未提。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>48. What did researchers find about enclosure design?</strong></p>
+        <p><strong>✅ 答案：</strong>B) More natural habitats improved breeding success.</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">pandas housed in larger, more complex enclosures mimicking their natural habitats showed significantly higher breeding success rates.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>enclosure design = 圈舍设计 → P3讲的就是圈舍环境与繁殖率的关系。mimicking natural habitats + higher breeding success 直接对应答案。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "更小圈舍更好"与原文相反；C) "社交隔离有效"未提；D) "恒温有用"未提。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>49. What should conservation programmes focus on?</strong></p>
+        <p><strong>✅ 答案：</strong>D) Creating more challenging living environments.</p>
+        <p><strong>📍 原文定位：</strong>P4: "<span class="hl">shifting focus from merely providing comfortable enclosures to creating more enriching, challenging environments.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"应该关注什么"，P4中"shifting focus from...to..."明确给出转变方向。challenging environments = 有挑战的环境。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "增加资金"未提；B) "减少圈舍数量"未提；C) "引进更多野生熊猫"未提。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>50. What is the research team currently doing?</strong></p>
+        <p><strong>✅ 答案：</strong>C) Designing new enclosures with slopes, varied vegetation and puzzle feeders.</p>
+        <p><strong>📍 原文定位：</strong>P5: "<span class="hl">The research team is now working on a new design for panda enclosures that incorporates slopes, varied vegetation, and puzzle feeders.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"currently doing"（目前正在做什么），P5开头 "is now working on" 直接给出答案，是典型的细节定位题。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "写新的研究论文"文中未提；B) "把熊猫放归野外"是长期目标，不是"currently"；D) "训练饲养员"未提。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SET 1: Section C Passage 2 - 仔细阅读 ==================== -->
+<div id="set1-c2" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📖</span>
+    <span class="section-title">仔细阅读（二）<small>· Duckworth's "Grit" — 天赋 vs 努力</small></span>
+    <span class="badge badge-red">51~55题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> In her bestselling book <em>Grit: The Power of Passion and Perseverance</em>, psychologist Angela Duckworth challenges what she sees as society's unhealthy obsession with talent. <mark class="answer-hl" data-q="Q51">Duckworth argues that what we perceive as "natural talent" is often the result of years of sustained effort and deliberate practice.</mark> Through extensive research, she has come to believe that grit — defined as a combination of passion and sustained persistence — is a far more reliable predictor of success than raw intelligence or innate ability.</p>
+      <p class="passage-para"><span class="para-num">[P2]</span> Duckworth's research spans diverse fields including military training, education, business, and sports. In one notable study conducted at the United States Military Academy at West Point, <mark class="answer-hl" data-q="Q52">she found that cadets who scored highest on a grit assessment were far more likely to survive the gruelling summer training known as "Beast Barracks"</mark> than those with higher IQ or physical fitness scores. This finding reinforced her conviction that determination matters more than natural gifts.</p>
+      <p class="passage-para"><span class="para-num">[P3]</span> Critics, however, have pointed out several limitations in Duckworth's framework. <mark class="answer-hl" data-q="Q53">Some researchers argue that grit overlaps too heavily with the established personality trait of conscientiousness</mark> — one of the Big Five personality dimensions — and thus may not be measuring anything genuinely new. Additionally, studies have shown that grit's predictive power weakens considerably when controlling for factors such as socioeconomic background and educational opportunity.</p>
+      <p class="passage-para"><span class="para-num">[P4]</span> Despite these criticisms, <mark class="answer-hl" data-q="Q54">Duckworth maintains that grit can be cultivated and developed, and she emphasises the importance of a "growth mindset"</mark> — the belief that abilities can be developed through dedication and hard work. She draws on the work of psychologist Carol Dweck, who showed that students who believe intelligence is malleable outperform those who see it as fixed.</p>
+      <p class="passage-para"><span class="para-num">[P5]</span> In educational settings, Duckworth's ideas have been both influential and controversial. <mark class="answer-hl" data-q="Q55">While some schools have enthusiastically incorporated grit-building activities into their curricula, others worry that an overemphasis on grit could lead to blaming students for struggles that are actually caused by systemic inequalities.</mark> Duckworth herself acknowledges this concern, stressing that grit should complement, not replace, structural support for disadvantaged students.</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 在畅销书《坚毅：激情与坚持的力量》中，心理学家Angela Duckworth挑战了她认为社会对天赋不健康的迷恋。Duckworth认为，我们视为"天赋"的东西往往是多年持续努力和刻意练习的结果。她相信坚毅（激情与持续坚持的结合）比天生的智商或天赋更能预测成功。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> Duckworth的研究横跨军事训练、教育、商业和体育。在西点军校的一项著名研究中，她发现坚毅评分最高的学员远比高智商或体能更好的学员更能熬过艰苦的"野兽兵营"夏季训练。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 批评者指出Duckworth框架的几个局限。一些研究者认为坚毅与人格特质中的"尽责性"重叠过多，可能并非在测量真正新的东西。此外，当控制社会经济背景和教育机会等因素时，坚毅的预测力显著减弱。</p>
+      <p class="trans-para"><span class="para-num">[P4]</span> 尽管存在这些批评，Duckworth坚持认为坚毅是可以培养和发展的，她强调"成长型思维"的重要性——相信能力可以通过投入和努力来发展。</p>
+      <p class="trans-para"><span class="para-num">[P5]</span> 在教育领域，Duckworth的观点既具影响力又具争议。一些学校热情地将坚毅培养活动纳入课程，而另一些则担心过度强调坚毅可能导致将系统性不平等造成的困难归咎于学生。Duckworth本人也承认这一担忧，强调坚毅应该补充而非替代对弱势学生的结构性支持。</p>
+    </div>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+      <div class="q-block">
+        <p class="q-title"><strong>51. What is Duckworth's main argument about "natural talent"?</strong></p>
+        <p><strong>✅ 答案：</strong>B) It is largely the product of sustained effort and practice.</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">what we perceive as 'natural talent' is often the result of years of sustained effort and deliberate practice.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干中"natural talent"加引号，直接对应P1中同样加引号的'natural talent'。result of sustained effort = product of sustained effort。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "天赋不存在"过于绝对，Duckworth承认有天赋差异，只是强调努力更重要；C) 与Duckworth观点相反；D) "天赋是天生的"恰恰是Duckworth挑战的观点。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>52. What did the West Point study demonstrate?</strong></p>
+        <p><strong>✅ 答案：</strong>A) Grit is a better survival predictor than IQ or fitness.</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">cadets who scored highest on a grit assessment were far more likely to survive...than those with higher IQ or physical fitness scores.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"West Point study demonstrate"，对应P2的"notable study at West Point"。grit > IQ/fitness in predicting survival。</p>
+        <p><strong>❌ 干扰项排除：</strong>B) "体能最重要"与研究发现相反；C) "所有学员都有坚毅"未提；D) "训练太容易"未提。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>53. What criticism has been made of Duckworth's grit concept?</strong></p>
+        <p><strong>✅ 答案：</strong>C) It closely resembles the existing trait of conscientiousness.</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">Some researchers argue that grit overlaps too heavily with the established personality trait of conscientiousness.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"criticism"，对应P3批评段落。overlaps too heavily with = closely resembles。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "太难测量"不是主要批评；B) "只适用于军队"Duckworth研究横跨多领域；D) "忽略智商"不准确。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>54. What does Duckworth believe about grit?</strong></p>
+        <p><strong>✅ 答案：</strong>D) It can be developed through a growth mindset.</p>
+        <p><strong>📍 原文定位：</strong>P4: "<span class="hl">Duckworth maintains that grit can be cultivated and developed, and she emphasises the importance of a 'growth mindset.'</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"believe about grit"（对坚毅的看法），P4开头"Despite criticisms, Duckworth maintains..."是明确的观点位置。cultivated = developed。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "天生的、不可改变"与Duckworth观点相反；B) "只在学术领域有效"文中说多领域都有效；C) "比社会经济背景更重要"她本人都承认不能替代结构性支持。</p>
+      </div>
+      <div class="q-block">
+        <p class="q-title"><strong>55. What concern has been raised about applying grit in education?</strong></p>
+        <p><strong>✅ 答案：</strong>B) It may unfairly blame students for challenges caused by systemic issues.</p>
+        <p><strong>📍 原文定位：</strong>P5: "<span class="hl">others worry that an overemphasis on grit could lead to blaming students for struggles that are actually caused by systemic inequalities.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>题干问"concern in education"（教育领域担忧），直接定位P5。blaming students for systemic inequalities = unfairly blame students for systemic issues。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) "太贵难以实施"未提；C) "只有富裕学校能用"未提；D) "降低学术标准"未提。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- SET 1 Translation -->
+  <div class="section-card open" id="set1-translation">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🌐</span>
+      <span class="section-title">翻译 <small>· 袁隆平 — 杂交水稻之父</small></span>
+      <span class="badge badge-blue">拆句法</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <h4>📄 中文原文</h4>
+      <div class="passage-box" style="background:#fffdf0;border-color:#fbd38d">
+        <p class="passage-para">袁隆平是中国著名的农业科学家，被誉为"<span class="hl">杂交水稻之父</span>"。他于1930年出生于北京，一生致力于水稻研究。<mark class="answer-hl" data-q="tr1-key">他成功培育出世界上第一个高产杂交水稻品种</mark>，大大提高了水稻的产量。<mark class="answer-hl" data-q="tr2-key">他的研究成果不仅解决了中国的粮食问题</mark>，也为解决世界饥饿问题作出了巨大贡献。袁隆平于2021年在长沙逝世，享年91岁。</p>
+      </div>
+
+      <div class="strategy-box blue">
+        <h4>🧩 拆句策略（翻译核心技巧）</h4>
+        <ol class="step-list">
+          <li><strong>拆成3句英文</strong>：第一句介绍身份+出生；第二句讲科研成果；第三句讲影响+逝世</li>
+          <li><strong>定主干</strong>：每句先找出主谓宾 → S1: 袁隆平(主) 是(系) 科学家(表) | S2: 他(主) 培育出(谓) 品种(宾) | S3: 成果(主) 解决(谓) 问题(宾)</li>
+          <li><strong>加修饰</strong>：被誉为... = known as... / 大大提高 = significantly increased / 不仅...也 = not only...but also...</li>
+          <li><strong>术语处理</strong>：杂交水稻之父 = Father of Hybrid Rice（专有名词首字母大写）</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">🌐 参考译文</h4>
+      <div class="translation-box">
+        <p class="trans-para"><strong>Yuan Longping</strong>, a renowned Chinese agricultural scientist, is known as the "<span class="hl-green">Father of Hybrid Rice</span>." Born in Beijing in 1930, he devoted his entire life to rice research. <mark class="answer-hl" data-q="tr1-en">He successfully cultivated the world's first high-yield hybrid rice variety</mark>, which significantly increased rice production. <mark class="answer-hl" data-q="tr2-en">His research achievements not only solved China's food problem</mark> but also made tremendous contributions to solving the world hunger issue. Yuan Longping passed away in Changsha in 2021 at the age of 91.</p>
+      </div>
+
+      <div class="strategy-box purple">
+        <h4>💡 得分点提示</h4>
+        <p><strong>黄色标记</strong>（"杂交水稻之父"）→ 专有名词翻译准确得分 | <strong>蓝色标记</strong> → 核心动词/短语译法</p>
+        <p>• 被誉为 = is known as / is hailed as</p>
+        <p>• 一生致力于 = devoted his entire life to</p>
+        <p>• 大大提高 = significantly increased / dramatically boosted</p>
+        <p>• 不仅...也 = not only...but also...（加分衔接！）</p>
+        <p>• 逝世 = passed away（委婉表达，比 died 更恰当）</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SET 2 ==================== -->
+<div class="tab-content" id="set2-content">
+  <div class="set-overview">
+    <h2>📋 第2套 · 2025年6月</h2>
+    <p><strong>写作：</strong>Appropriate Use of AI Technology in Assisting Learning（AI辅助学习的适当使用）</p>
+    <p><strong>翻译：</strong>中国东北地区冰雪资源开发</p>
+    <div class="meta">
+      <span>🎧 听力：25题（与第3套共用）</span>
+      <span>📖 阅读：选词填空+长篇+2篇仔细</span>
+      <span>✍️ 写作：议论文</span>
+      <span>🌐 翻译：社会发展</span>
+    </div>
+  </div>
+
+  <!-- SET 2 Writing -->
+  <div class="section-card open" id="set2-writing">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">✍️</span>
+      <span class="section-title">写作 <small>· AI Technology in Assisting Learning</small></span>
+      <span class="badge badge-blue">话题：科技教育</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is conducting a survey on the <span class="hl">use of AI technology in assisting learning</span>. You are to write an essay stating your opinion. (120-180 words)</p>
+
+      <div class="strategy-box blue">
+        <h4>🧠 审题三步</h4>
+        <ol class="step-list">
+          <li><strong>划关键词</strong>：AI technology / assisting learning → 讨论AI辅助学习的利与弊</li>
+          <li><strong>定立场</strong>：两面看——AI可以当工具但不能替代思考</li>
+          <li><strong>列框架</strong>：AI的好处（效率+个性化）→ AI的风险（依赖+抄袭）→ 结论（合理使用）</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">✏️ 参考范文（152词）</h4>
+      <div class="model-essay"><strong>From my perspective</strong>, AI technology can be a powerful tool for learning, but it should be used <span class="hl-green">appropriately</span>.
+
+<span class="hl-green">On the one hand</span>, <mark class="answer-hl" data-q="reason1">AI tools can provide instant explanations, generate practice questions, and help students understand complex concepts</mark>. They make learning more efficient and personalized.
+
+<span class="hl-red">On the other hand</span>, <mark class="answer-hl" data-q="risk1">over-reliance on AI may weaken students' critical thinking and problem-solving abilities</mark>. Some students simply copy AI-generated answers without understanding the reasoning behind them.
+
+<span class="hl-green">Therefore</span>, I believe AI should serve as a <mark class="answer-hl" data-q="solution">supplementary tool rather than a replacement for independent thinking</mark>. We should learn <strong>with</strong> AI, not <strong>from</strong> AI <strong>alone</strong>.</div>
+
+      <div class="strategy-box purple">
+        <h4>🔥 套模板说明</h4>
+        <p>用了<strong>利弊分析型模板</strong>：From my perspective 表态 → On the one hand...On the other hand 两面论证 → Therefore 总结</p>
+        <p><strong>亮点词汇</strong>：over-reliance（过度依赖）、supplementary tool（辅助工具）、personalized（个性化）</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 2 Listening -->
+  <div class="section-card open" id="set2-listening">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🎧</span>
+      <span class="section-title">听力 <small>· 25题（与第3套共用）</small></span>
+      <span class="badge badge-red">重点：信号词</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <div class="tip-box"><strong>答案速查：</strong>（与第3套共用同一套听力题）</div>
+      <div class="strategy-box">
+        <h4>📡 听力信号词技巧</h4>
+        <p>与第1套相同的信号词定位法：<span class="hl">but</span>（转折后出答案）、<span class="hl">because</span>（原因后出答案）、<span class="hl">actually / in fact</span>（强调真实情况）、<span class="hl">suggest / recommend</span>（建议是答案）、<span class="hl">the most important</span>（最高级定位）</p>
+        <p>详见第3套听力部分解析。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 2 Reading Sections — injected from cet4-enhanced-set2.html -->
+  
+<!-- ================================================================ -->
+<!-- SET 2: Section A — 选词填空 (Banked Cloze) 新布局: 原题→原文→翻译→解析 -->
+<!-- ================================================================ -->
+<div id="set2-cloze" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">🔤</span>
+    <span class="section-title">选词填空 <small>· Alfred Hitchcock — Master of Suspense</small></span>
+    <span class="badge badge-green">26~35题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <!-- 1) 原题词库 -->
+    <h4>📋 原题词库（15选10）</h4>
+    <div class="word-bank" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;margin:10px 0;">
+      <span class="word-chip answer">A) caught ✓32</span>
+      <span class="word-chip answer">B) cinema ✓27</span>
+      <span class="word-chip answer">C) engaging ✓28</span>
+      <span class="word-chip distractor">D) graphically ✗</span>
+      <span class="word-chip answer">E) highly ✓33</span>
+      <span class="word-chip distractor">F) incentive ✗</span>
+      <span class="word-chip distractor">G) instincts ✗</span>
+      <span class="word-chip answer">H) offences ✓31</span>
+      <span class="word-chip answer">I) punished ✓29</span>
+      <span class="word-chip answer">J) referred ✓26</span>
+      <span class="word-chip answer">K) stood ✓34</span>
+      <span class="word-chip answer">L) symbolic ✓30</span>
+      <span class="word-chip distractor">M) tuned ✗</span>
+      <span class="word-chip distractor">N) visually ✗</span>
+      <span class="word-chip answer">O) worshipped ✓35</span>
+    </div>
+
+    <hr class="section-rule">
+
+    <!-- 2) 原文精读 -->
+    <h4>📖 原文精读（答案已在空中标注）</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> Sir Alfred Hitchcock was an English movie director and producer. Famously <mark class="answer-hl" data-q="Q26">referred</mark> to as 'The Master of Suspense,' Hitchcock is one of the most influential filmmakers in the history of <mark class="answer-hl" data-q="Q27">cinema</mark>. He was an extraordinary director who entertained his audience with <mark class="answer-hl" data-q="Q28">engaging</mark> and gripping suspense movies.</p>
+      <p class="passage-para"><span class="para-num">[P2]</span> His fascination with crime began at an early age when he was <mark class="answer-hl" data-q="Q29">punished</mark> by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are <mark class="answer-hl" data-q="Q30">symbolic</mark> of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal <mark class="answer-hl" data-q="Q31">offences</mark> with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people <mark class="answer-hl" data-q="Q32">caught</mark> in unwanted and unavoidable situations.</p>
+      <p class="passage-para"><span class="para-num">[P3]</span> He was <mark class="answer-hl" data-q="Q33">highly</mark> productive and his amazing body of work is considered fascinating by the critics. Most of his movies have <mark class="answer-hl" data-q="Q34">stood</mark> the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also <mark class="answer-hl" data-q="Q35">worshipped</mark> by people around the world for his entertaining and exciting stories.</p>
+    </div>
+
+    <!-- 3) 中文翻译 -->
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 阿尔弗雷德·希区柯克爵士是一位英国电影导演和制片人。他被称为"悬念大师"，是电影史上最具影响力的电影制作人之一。他是一位杰出的导演，以引人入胜、扣人心弦的悬疑电影娱乐观众。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> 他对犯罪的迷恋始于童年时期，当时他因行为不端被父亲惩罚，被关在监狱里待了几分钟。因此，他的电影象征着犯罪者和受害者的罪与无辜。他具有创作故事的天赋，这些故事包含欺骗、抢劫、谋杀、腐败和其他犯罪行为，情节发展中有令人难以置信的转折。他电影中的主要人物往往是陷入不受欢迎且不可避免的境况中的普通人。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 他创作力旺盛，其令人惊叹的作品被评论家认为极具魅力。他的大多数电影都经受住了时间的考验，被视为杰作。他也被其他电影制作人铭记，因为他继续激励他们对工作充满热情。他也因其娱乐性和令人兴奋的故事而受到世界各地人们的崇拜。</p>
+    </div>
+
+    <hr class="section-rule">
+
+    <!-- 4) 逐题解析 -->
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+      <div class="q-block"><p class="q-title"><strong>26. Famously ____ to as 'The Master of Suspense'</strong></p><p><strong>✅ J) referred</strong> — be referred to as 是固定搭配（被称为）。P1 原句直接对应。</p><p><span class="loc-badge">📍 P1</span> <span class="kw">Famously referred to as</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>27. in the history of ____</strong></p><p><strong>✅ B) cinema</strong> — "电影史上"，history of cinema 是地道表达。Hitchcock = filmmaker → cinema。</p><p><span class="loc-badge">📍 P1</span> <span class="kw">the history of cinema</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>28. with ____ and gripping suspense movies</strong></p><p><strong>✅ C) engaging</strong> — engaging（引人入胜的）与 gripping（扣人心弦的）为同义并列。</p><p><span class="loc-badge">📍 P1</span> <span class="kw">engaging and gripping suspense movies</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>29. when he was ____ by his father</strong></p><p><strong>✅ I) punished</strong> — 父亲让他进监狱待几分钟→惩罚。be punished by sb.</p><p><span class="loc-badge">📍 P2</span> <span class="kw">was punished by his father</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>30. his movies are ____ of the guilt and innocence</strong></p><p><strong>✅ L) symbolic</strong> — be symbolic of = 象征着。电影"象征"罪与无辜。</p><p><span class="loc-badge">📍 P2</span> <span class="kw">are symbolic of the guilt and innocence</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>31. other criminal ____</strong></p><p><strong>✅ H) offences</strong> — criminal offences = 刑事罪行，是前面 deceit/robbery/murder/corruption 的总结。</p><p><span class="loc-badge">📍 P2</span> <span class="kw">criminal offences</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>32. ordinary people ____ in unwanted and unavoidable situations</strong></p><p><strong>✅ A) caught</strong> — be caught in + 情境 = 被困在……中。Hitchcock 电影中普通人卷入险境的典型。</p><p><span class="loc-badge">📍 P2</span> <span class="kw">people caught in unwanted and unavoidable situations</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>33. He was ____ productive</strong></p><p><strong>✅ E) highly</strong> — highly productive = 极为多产。高频搭配。</p><p><span class="loc-badge">📍 P3</span> <span class="kw">He was highly productive</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>34. have ____ the test of time</strong></p><p><strong>✅ K) stood</strong> — stand the test of time = 经得起时间考验。这句话是死搭配。</p><p><span class="loc-badge">📍 P3</span> <span class="kw">have stood the test of time</span></p></div>
+      <div class="q-block"><p class="q-title"><strong>35. He is also ____ by people around the world</strong></p><p><strong>✅ O) worshipped</strong> — "被全世界崇拜"。与上文盛赞口吻一脉相承。</p><p><span class="loc-badge">📍 P3</span> <span class="kw">He is also worshipped by people around the world</span></p></div>
+    </div>
+
+    <div class="strategy-box orange">
+      <h4>💡 选词填空三步法</h4>
+      <p>1. <strong>30秒扫词库</strong>：把15个词按词性分类（n./v./adj./adv.），标在空格旁</p>
+      <p>2. <strong>逐空判词性</strong>：看空前后的词→决定空需要什么词性→在对应词性池里选</p>
+      <p>3. <strong>通读验证</strong>：填完所有空后通读一遍，检查语义是否连贯</p>
+      <p>⏱️ <strong>时间分配</strong>：8-10分钟，不纠结</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!-- SET 2: Section B — 长篇阅读 (Long Reading) 新布局: 题干→原文→同义替换→翻译 -->
+<!-- ================================================================ -->
+<div id="set2-longread" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📑</span>
+    <span class="section-title">长篇阅读（信息匹配）<small>· Is Juicing Actually Good for You?</small></span>
+    <span class="badge badge-yellow">36~45题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <!-- 1) 原题 10 个匹配句（先读题！） -->
+    <h4>📋 原题匹配句（考场策略：先读这10句，圈关键词再扫原文）</h4>
+    <div class="question-display">
+      <div class="question-item"><span class="q-num">36</span><span class="q-stem">Fruit juice is different from whole fruit in that it contains much less fibre.</span><span class="q-keywords">关键词: <span>different from</span> <span>whole fruit</span> <span>less fibre</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ C 段 · fibre removed</span></div>
+      <div class="question-item"><span class="q-num">37</span><span class="q-stem">Some people believe a juice diet helps to rid our body of harmful or poisonous substances.</span><span class="q-keywords">关键词: <span>rid</span> <span>harmful</span> <span>poisonous</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ I 段 · remove poisonous or harmful substances</span></div>
+      <div class="question-item"><span class="q-num">38</span><span class="q-stem">A lot of research comes to the same conclusion that fruit juice does harm to the human body when it leads to surplus calories.</span><span class="q-keywords">关键词: <span>research</span> <span>does harm</span> <span>surplus calories</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ E 段 · many studies agree…is harmful…excess in calories</span></div>
+      <div class="question-item"><span class="q-num">39</span><span class="q-stem">The claimed health benefits of fruit and vegetable juices have rendered the industry very profitable.</span><span class="q-keywords">关键词: <span>health benefits</span> <span>profitable</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ A 段 · claims of helping with…made it very profitable</span></div>
+      <div class="question-item"><span class="q-num">40</span><span class="q-stem">To increase the benefits of fruit juice to our health, we'd better choose ripe fruit to make juice.</span><span class="q-keywords">关键词: <span>increase the benefits</span> <span>ripe fruit</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ H 段 · improve the effects…select ripe fruits</span></div>
+      <div class="question-item"><span class="q-num">41</span><span class="q-stem">Diets containing large amounts of fibre reduce the risk of heart disease, diabetes and other health hazards.</span><span class="q-keywords">关键词: <span>fibre</span> <span>heart disease</span> <span>diabetes</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ D 段 · high in fibre…lower risk of heart disease, diabetes</span></div>
+      <div class="question-item"><span class="q-num">42</span><span class="q-stem">According to a research paper, drinking fruit juice is beneficial on condition that it is consumed in reasonable amounts.</span><span class="q-keywords">关键词: <span>beneficial</span> <span>reasonable amounts</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ F 段 · some benefits…150ml…is reasonable</span></div>
+      <div class="question-item"><span class="q-num">43</span><span class="q-stem">One expert claims that juicing wastes a lot of nutrients contained in fruits.</span><span class="q-keywords">关键词: <span>expert</span> <span>nutrients</span> <span>wastes</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ J 段 · nutrients…are excluded when you juice</span></div>
+      <div class="question-item"><span class="q-num">44</span><span class="q-stem">It takes some time for fruit's cells to be digested and for fructose to be absorbed.</span><span class="q-keywords">关键词: <span>cells</span> <span>digested</span> <span>fructose</span> <span>absorbed</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ B 段 · break these cells down…fructose to enter the bloodstream</span></div>
+      <div class="question-item"><span class="q-num">45</span><span class="q-stem">A lot of research has demonstrated that drinking fruit juice does not reduce our daily consumption of other foods.</span><span class="q-keywords">关键词: <span>research</span> <span>does not reduce</span> <span>other foods</span></span><br><span style="color:#1a7a2e;margin-left:2.2rem;">✅ G 段 · Numerous studies…doesn't make us consume any less of other foods</span></div>
+    </div>
+
+    <hr class="section-rule">
+
+    <!-- 2) 同义替换对照表 -->
+    <h4>🔄 同义替换速查表</h4>
+    <table class="synonym-table">
+      <tr><th>题号</th><th>题干关键词</th><th class="syn-arrow">→</th><th>原文关键词</th><th>替换类型</th></tr>
+      <tr><td>36</td><td class="syn-q">different from…contains less fibre</td><td class="syn-arrow">→</td><td class="syn-p">unlike…has most of the fibre removed</td><td><span class="syn-type">同义改写</span></td></tr>
+      <tr><td>37</td><td class="syn-q">rid…of harmful or poisonous substances</td><td class="syn-arrow">→</td><td class="syn-p">remove poisonous or harmful substances</td><td><span class="syn-type">近义词替换 (rid → remove)</span></td></tr>
+      <tr><td>38</td><td class="syn-q">a lot of research…does harm…surplus calories</td><td class="syn-arrow">→</td><td class="syn-p">many studies agree…is harmful…excess in calories</td><td><span class="syn-type">同义词组替换</span></td></tr>
+      <tr><td>39</td><td class="syn-q">health benefits…profitable</td><td class="syn-arrow">→</td><td class="syn-p">claims of helping with weight loss…made it very profitable</td><td><span class="syn-type">具象化改写</span></td></tr>
+      <tr><td>40</td><td class="syn-q">increase…benefits…ripe fruit</td><td class="syn-arrow">→</td><td class="syn-p">improve the effects…select ripe fruits</td><td><span class="syn-type">同义词替换 (increase → improve)</span></td></tr>
+      <tr><td>41</td><td class="syn-q">large amounts of fibre…reduce the risk</td><td class="syn-arrow">→</td><td class="syn-p">diets high in fibre…lower risk</td><td><span class="syn-type">近义表达</span></td></tr>
+      <tr><td>42</td><td class="syn-q">beneficial…reasonable amounts</td><td class="syn-arrow">→</td><td class="syn-p">some benefits…150ml…is reasonable</td><td><span class="syn-type">具象化 (reasonable amounts → 150ml)</span></td></tr>
+      <tr><td>43</td><td class="syn-q">wastes…nutrients</td><td class="syn-arrow">→</td><td class="syn-p">nutrients…are excluded</td><td><span class="syn-type">换说法 (waste → exclude)</span></td></tr>
+      <tr><td>44</td><td class="syn-q">cells…digested…fructose…absorbed</td><td class="syn-arrow">→</td><td class="syn-p">break these cells down…fructose to enter the bloodstream</td><td><span class="syn-type">学术化改写</span></td></tr>
+      <tr><td>45</td><td class="syn-q">does not reduce…consumption of other foods</td><td class="syn-arrow">→</td><td class="syn-p">doesn't make us consume any less of other foods</td><td><span class="syn-type">换句式</span></td></tr>
+    </table>
+
+    <hr class="section-rule">
+
+    <!-- 3) 原文 -->
+    <h4>📖 原文精读（11段）</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[A]</span> Freshly juiced fruit has become a basic dietary item—especially for busy, health-conscious consumers who can save time on making (and perhaps even chewing) their food without missing out on nutrients. <mark class="answer-hl" data-q="Q39">Juices are also linked to claims of helping with weight loss and staying healthy. All of this has certainly made it very profitable.</mark> The global fruit and vegetable juice market was valued at $154 billion in 2016 and is expected to grow.</p>
+      <p class="passage-para"><span class="para-num">[B]</span> But is juicing really as healthy as we think? Most foods containing fructose—a naturally occurring sugar found in all fruits and fruit juices—don't seem to have harmful effects as long as they're not contributing to a daily excess of calories. This is because the fibre found in whole fruits is intact, and the sugar is contained within the fruit's cells. <mark class="answer-hl" data-q="Q44">It takes our digestive system a while to break these cells down and for fructose to enter the bloodstream.</mark></p>
+      <p class="passage-para"><span class="para-num">[C]</span> But this is not the case with fruit juice. <mark class="answer-hl" data-q="Q36">Unlike whole fruit, fruit juice has most of the fibre removed.</mark> This is why the fructose in fruit juices counts as 'free sugars'—which also include honey and the sugars added to foods. It's recommended by the World Health Organisation that adults have no more than 30g of added sugar per day, equivalent to 150ml of fruit juice. <mark class="answer-hl" data-q="Q38">The problem is that, with the fibre removed, the fructose in fruit juice is absorbed more quickly. The sudden rise in blood sugar causes insulin to be released to bring it back down to a stable level. Over time, this mechanism can stop working, increasing the risk of developing type 2 diabetes.</mark> In 2013, researchers analysed the health data of 100,000 people and found that fruit juice consumption was associated with an increased risk of type 2 diabetes.</p>
+      <p class="passage-para"><span class="para-num">[D]</span> Juices containing vegetables can provide more nutrients and less sugar than juices made up of just fruit—but they still lack valuable fibre. <mark class="answer-hl" data-q="Q41">Diets high in fibre have been linked to a lower risk of developing heart disease, stroke, high blood pressure and diabetes,</mark> and adults are advised to consume 30g per day.</p>
+      <p class="passage-para"><span class="para-num">[E]</span> <mark class="answer-hl" data-q="Q38">Aside from the link to type 2 diabetes, many studies agree that fruit juice is harmful if it contributes to an excess in calories.</mark> In an analysis of 155 studies, John Sievenpiper, associate professor in the Department of Nutritional Sciences at the University of Toronto, set out to understand whether the links between sugary soft drinks and health also applied to foods and drinks we typically consume as part of a healthy diet.</p>
+      <p class="passage-para"><span class="para-num">[F]</span> He found negative effects on blood sugar and insulin levels when food provided excess calories from sugars, including fruit juice. <mark class="answer-hl" data-q="Q42">However, when the calories weren't in excess overall, there were some benefits from consuming whole fruit—and even fruit juice.</mark> Sievenpiper concluded that a recommended 150ml glass of fruit juice per day, which is an average serving, is reasonable.</p>
+      <p class="passage-para"><span class="para-num">[G]</span> So while we know that fruit juice can cause diabetes if it's part of a diet that has more calories overall, it's less clear how juice affects the long-term health of those who aren't overweight. <mark class="answer-hl" data-q="Q45">Numerous studies have shown that drinking fruit juice doesn't make us consume any less of other foods throughout the day.</mark></p>
+      <p class="passage-para"><span class="para-num">[H]</span> As it is easy to consume large amounts of fruit juice quite quickly, extra calories are taken in. <mark class="answer-hl" data-q="Q40">One way we can improve the effects of fruit juice on our health is making sure we select ripe fruits to retain as much of their nutritional value as possible,</mark> says Roger Clemens, a professor of pharmaceutical sciences at the University of Southern California.</p>
+      <p class="passage-para"><span class="para-num">[I]</span> <mark class="answer-hl" data-q="Q37">Another reason for fruit juice's recent popularity is the argument that it can help to remove poisonous or harmful substances from the body.</mark> However, "the whole concept of a juice diet helping to remove poisonous or harmful substances from the body is completely wrong," Clemens says.</p>
+      <p class="passage-para"><span class="para-num">[J]</span> And juice isn't a cure-all for getting your nutrients, either. <mark class="answer-hl" data-q="Q43">"There are a lot of nutrients contained in the parts of the fruits, such as in apple skins, that are excluded when you juice them,"</mark> says medical professor Heather Ferris. "You end up with sugar water with some vitamins in it."</p>
+      <p class="passage-para"><span class="para-num">[K]</span> Plus, she adds, it's not an ideal way to reach the advised 'five a day'. "People try to get five servings of fruit and vegetables per day and don't realise this isn't just about getting vitamins," she says. "It's also about reducing the amount of grain carbohydrates, protein and fat in our diet and increasing fibre."</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[A]</span> 鲜榨果汁已成为一种基本的膳食品——尤其对于忙碌、注重健康的消费者而言。果汁还与有助于减肥和保持健康的说法联系在一起。所有这些当然使其极具盈利性。2016年全球水果和蔬菜汁市场价值为1540亿美元，预计还将增长。</p>
+      <p class="trans-para"><span class="para-num">[B]</span> 大多数含有果糖的食物只要不导致每日卡路里过量，似乎就没有有害影响。这是因为完整水果中的纤维是完好的，糖被包含在水果的细胞内。我们的消化系统需要一段时间来分解这些细胞，果糖才能进入血液。</p>
+      <p class="trans-para"><span class="para-num">[C]</span> 与完整水果不同，果汁已去除了大部分纤维。世界卫生组织建议成年人每天摄入的添加糖不超过30克，相当于150毫升果汁。去除纤维后，果汁中的果糖被更快地吸收。血糖的突然升高会导致胰岛素释放，将其降回稳定水平。随着时间的推移，这种机制可能会失效，增加患2型糖尿病的风险。</p>
+      <p class="trans-para"><span class="para-num">[D]</span> 含有蔬菜的果汁可以提供更多营养和更少的糖——但仍缺乏宝贵的纤维。高纤维饮食与降低患心脏病、中风、高血压和糖尿病的风险有关。</p>
+      <p class="trans-para"><span class="para-num">[E]</span> 除了与2型糖尿病的关联外，许多研究都认为，如果果汁导致卡路里过量，它就是有害的。</p>
+      <p class="trans-para"><span class="para-num">[F]</span> 当卡路里总体上没有过量时，摄入完整水果——甚至果汁——有一些好处。Sievenpiper得出结论，推荐的每天150毫升果汁（平均份量）是合理的。</p>
+      <p class="trans-para"><span class="para-num">[G]</span> 大量研究表明，喝果汁并不会让我们全天减少其他食物的摄入。</p>
+      <p class="trans-para"><span class="para-num">[H]</span> 由于很容易快速摄入大量果汁，就会摄入额外的卡路里。我们可以通过选择成熟的水果来尽可能保留其营养价值，从而改善果汁对健康的影响。</p>
+      <p class="trans-para"><span class="para-num">[I]</span> 果汁最近流行的另一个原因是，它可以帮助清除体内有毒或有害物质的说法。然而Clemens说："果汁饮食有助于清除体内有毒或有害物质的整个概念是完全错误的。我们的身体在清除和排出体内任何有害物质方面做得非常好。"</p>
+      <p class="trans-para"><span class="para-num">[J]</span> 果汁也不是获取营养的万能药。医学教授Heather Ferris说："水果的某些部分含有大量营养成分，比如苹果皮，但当你榨汁时这些部分被排除在外了。你最终得到的是含有一些维生素的糖水。"</p>
+      <p class="trans-para"><span class="para-num">[K]</span> "人们试图每天摄入五份水果和蔬菜，却没有意识到这不仅仅是为了获取维生素，也是为了减少谷物碳水化合物、蛋白质和脂肪的量，并增加纤维。"</p>
+    </div>
+
+    <div class="strategy-box orange">
+      <h4>💡 长篇阅读应试策略</h4>
+      <p>1. <strong>先扫10个题干</strong>圈关键词（数字、专有名词、独特动词/名词）→ 带着关键词找段落</p>
+      <p>2. <strong>快速标段落主旨</strong>：每段只读首尾2句，用3-5个词概括主旨</p>
+      <p>3. <strong>匹配不是找完全一样的词</strong>（那是陷阱），而是找同义改写</p>
+      <p>⏱️ <strong>时间分配</strong>：15分钟，不超20分钟</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!-- SET 2: Section C P1 — 仔细阅读 Dress for Success (46-50) -->
+<!-- ================================================================ -->
+<div id="set2-c1" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📖</span>
+    <span class="section-title">仔细阅读（一）<small>· Dress for Success — 着装如何影响行为</small></span>
+    <span class="badge badge-red">46~50题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <!-- 1) 原题 5 道仔细阅读题 -->
+    <h4>📋 原题重现（考场策略：先读题干→定位→做题）</h4>
+    <div class="question-display">
+      <div class="question-item">
+        <span class="q-num">46</span><span class="q-stem">What does science suggest the right dress may do?</span>
+        <div class="q-options"><span class="q-opt correct">A) Add to our advantage in work and life.</span><span class="q-opt">B) Enable us to look a lot more attractive.</span><span class="q-opt">C) Help us to enjoy a fuller personal life.</span><span class="q-opt">D) Provide extra energy for what we do.</span></div>
+        <div class="q-keywords">关键词: <span>science</span> <span>right dress</span> | <span class="loc-badge">📍 P1 尾句</span> ⚡ give extra edge → add advantage</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">47</span><span class="q-stem">Why does science say the clothes one wears may affect their interaction with others?</span>
+        <div class="q-options"><span class="q-opt">A) Clothes usually represent one's social and economic status.</span><span class="q-opt">B) Clothes largely determine one's likability by people around.</span><span class="q-opt">C) Different types of clothing markedly reflect different personalities.</span><span class="q-opt correct">D) Different types of clothing convey different messages symbolically.</span></div>
+        <div class="q-keywords">关键词: <span>interaction with others</span> <span>why</span> | <span class="loc-badge">📍 P2 尾句</span> ⚡ symbolic meaning → convey messages symbolically</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">48</span><span class="q-stem">How do the clothes we wear sway our evaluation of ourselves?</span>
+        <div class="q-options"><span class="q-opt">A) By exerting an effect on our power of judgment.</span><span class="q-opt correct">B) By impacting how we feel about ourselves.</span><span class="q-opt">C) By affecting what we take as the basis for assessment.</span><span class="q-opt">D) By influencing our interpretation of symbolic messages.</span></div>
+        <div class="q-keywords">关键词: <span>sway</span> <span>evaluation of ourselves</span> | <span class="loc-badge">📍 P3</span> ⚡ the way they make us feel → how we feel about ourselves</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">49</span><span class="q-stem">Why does the author say tailored jackets are associated with being 'dressed for success'?</span>
+        <div class="q-options"><span class="q-opt">A) They are necessary for formal business dealings.</span><span class="q-opt">B) They may help people concentrate on their business.</span><span class="q-opt">C) They are vital to keeping a dominant position in business transactions.</span><span class="q-opt correct">D) They may enable people to have the right mentality for doing business.</span></div>
+        <div class="q-keywords">关键词: <span>tailored jackets</span> <span>dressed for success</span> | <span class="loc-badge">📍 P4</span> ⚡ right frame of mind → right mentality</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">50</span><span class="q-stem">What are people advised to do when they want to socialize?</span>
+        <div class="q-options"><span class="q-opt">A) Focus on clothing.</span><span class="q-opt">B) Wear a good suit.</span><span class="q-opt correct">C) Dress casually.</span><span class="q-opt">D) Look unusual.</span></div>
+        <div class="q-keywords">关键词: <span>advised</span> <span>socialize</span> | <span class="loc-badge">📍 P5-P6</span> ⚡ casual dress → more friendly</div>
+      </div>
+    </div>
+
+    <!-- 2) 同义替换表 -->
+    <h4>🔄 同义替换速查表</h4>
+    <table class="synonym-table">
+      <tr><th>题号</th><th>题干关键表达</th><th class="syn-arrow">→</th><th>原文对应</th><th>类型</th></tr>
+      <tr><td>46</td><td class="syn-q">add to our advantage</td><td class="syn-arrow">→</td><td class="syn-p">give ourselves the extra edge</td><td><span class="syn-type">同义表述</span></td></tr>
+      <tr><td>46</td><td class="syn-q">work and life</td><td class="syn-arrow">→</td><td class="syn-p">professional and personal lives</td><td><span class="syn-type">近义替换</span></td></tr>
+      <tr><td>47</td><td class="syn-q">convey different messages</td><td class="syn-arrow">→</td><td class="syn-p">symbolic meaning…assign to different types</td><td><span class="syn-type">抽象↔具象</span></td></tr>
+      <tr><td>48</td><td class="syn-q">how we feel about ourselves</td><td class="syn-arrow">→</td><td class="syn-p">the way they make us feel</td><td><span class="syn-type">换说法</span></td></tr>
+      <tr><td>49</td><td class="syn-q">right mentality for business</td><td class="syn-arrow">→</td><td class="syn-p">right frame of mind to conduct business</td><td><span class="syn-type">同义改写</span></td></tr>
+      <tr><td>50</td><td class="syn-q">dress casually</td><td class="syn-arrow">→</td><td class="syn-p">a casual dress helps us become more friendly</td><td><span class="syn-type">概括</span></td></tr>
+    </table>
+
+    <hr class="section-rule">
+
+    <!-- 3) 原文 -->
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. <mark class="answer-hl" data-q="Q46">Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives.</mark></p>
+      <p class="passage-para"><span class="para-num">[P2]</span> We hear sayings like "dress for the job you want; not the job you have". Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be some truth in these sayings. <mark class="answer-hl" data-q="Q47">Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing.</mark></p>
+      <p class="passage-para"><span class="para-num">[P3]</span> We consider some clothes to be powerful, some to be fun, and so on. We even evaluate people whom we have just met based on their clothes. <mark class="answer-hl" data-q="Q48">We also evaluate ourselves based on what we are wearing because of the way they make us feel.</mark> This means that the experience of wearing certain clothes affects our attitudes and our choice of behavior.</p>
+      <p class="passage-para"><span class="para-num">[P4]</span> There's a reason tailored jackets are associated with being 'dressed for success'. <mark class="answer-hl" data-q="Q49">It seems that wearing formal office wear puts us in the right frame of mind to conduct business.</mark> Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.</p>
+      <p class="passage-para"><span class="para-num">[P5]</span> While a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal wear.</p>
+      <p class="passage-para"><span class="para-num">[P6]</span> <mark class="answer-hl" data-q="Q50">On the other hand, a casual dress helps us become more friendly and creative.</mark> These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time for socializing on the last working day of the week. I mean, who wants to hang out with someone wearing a suit?</p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 我们都会为特殊场合打扮得更精心一些。但我们对盛装打扮有矛盾的感受，并对花时间关注衣着感到内疚。科学研究现在表明，合适的着装可能会在我们的职业和个人生活中给予我们额外的优势。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> "穿你想要的工作所需的衣服，而不是你现有工作的衣服。"研究现在表明这些说法中可能确实有一定的道理。科学表明我们穿的衣服会影响我们的行为、情绪，甚至我们与他人互动的方式，这是因为我们赋予不同类型服装的象征意义。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 我们根据刚认识的人的衣着来评价他们。我们也根据自己穿的衣服来评价自己，因为衣服给我们带来的感受。</p>
+      <p class="trans-para"><span class="para-num">[P4]</span> 剪裁合身的西装外套与"成功着装"相关联是有原因的。穿着正式的办公服装能让我们进入处理业务的正确心态。穿着权力服装使我们感到更自信，帮助我们成为更好的谈判者。</p>
+      <p class="trans-para"><span class="para-num">[P5-6]</span> 当想要社交时穿正装不是好主意——人们穿正装时往往不那么开放。另一方面，休闲装帮助我们变得更友好、更有创造力。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!-- SET 2: Section C P2 — 仔细阅读 Plant-Based Meats (51-55) -->
+<!-- ================================================================ -->
+<div id="set2-c2" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📖</span>
+    <span class="section-title">仔细阅读（二）<small>· Plant-Based Meats — 植物肉真的健康吗？</small></span>
+    <span class="badge badge-red">51~55题</span>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <!-- 1) 原题 -->
+    <h4>📋 原题重现</h4>
+    <div class="question-display">
+      <div class="question-item">
+        <span class="q-num">51</span><span class="q-stem">What can we expect of plant-based meats?</span>
+        <div class="q-options"><span class="q-opt">A) A growing interest in analyzing the market.</span><span class="q-opt">B) A great effort in promoting their varieties.</span><span class="q-opt correct">C) A huge boost in their consumption.</span><span class="q-opt">D) Constant innovation in their ingredients.</span></div>
+        <div class="q-keywords"><span class="loc-badge">📍 P1</span> ⚡ skyrocket $74B / 957% surge → huge boost</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">52</span><span class="q-stem">What do we learn about consumers buying Beyond Burger and Impossible Foods products?</span>
+        <div class="q-options"><span class="q-opt correct">A) They are mostly non-vegetarians.</span><span class="q-opt">B) They are mostly animal right advocates.</span><span class="q-opt">C) They are mostly health-conscious individuals.</span><span class="q-opt">D) They are mostly environmental-friendly persons.</span></div>
+        <div class="q-keywords"><span class="loc-badge">📍 P2</span> ⚡ 9/10 also eat meat → mostly non-vegetarians</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">53</span><span class="q-stem">What can we conclude about Impossible Foods' products from Joan Solsman's remark?</span>
+        <div class="q-options"><span class="q-opt">A) They retain the typical flavor of meats.</span><span class="q-opt correct">B) They very much resemble animal meat.</span><span class="q-opt">C) They are packed with rare nutrients.</span><span class="q-opt">D) They are intended for non-vegetarians.</span></div>
+        <div class="q-keywords"><span class="loc-badge">📍 P3</span> ⚡ cracked the code to realistic fake meat → resemble animal meat</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">54</span><span class="q-stem">Why can the habit of eating a plant-based diet lead to better health?</span>
+        <div class="q-options"><span class="q-opt">A) It is free from any known link with cancer.</span><span class="q-opt">B) It supplies all nutrients needed by the body.</span><span class="q-opt">C) It helps lower blood pressure and blood sugar.</span><span class="q-opt correct">D) It reduces various health risks posed by meat consumption.</span></div>
+        <div class="q-keywords"><span class="loc-badge">📍 P5</span> ⚡ lower BP + sugar + cholesterol → reduces various health risks（概括最全）</div>
+      </div>
+      <div class="question-item">
+        <span class="q-num">55</span><span class="q-stem">What does the author recommend we eat at the end of the passage?</span>
+        <div class="q-options"><span class="q-opt correct">A) Naturally produced foods.</span><span class="q-opt">B) Processed meatless substitutes.</span><span class="q-opt">C) Red meat.</span><span class="q-opt">D) New generations of alternate meat.</span></div>
+        <div class="q-keywords"><span class="loc-badge">📍 P7</span> ⚡ whole grains, vegetables, beans → naturally produced foods</div>
+      </div>
+    </div>
+
+    <h4>🔄 同义替换速查表</h4>
+    <table class="synonym-table">
+      <tr><th>题号</th><th>题干关键</th><th class="syn-arrow">→</th><th>原文对应</th><th>类型</th></tr>
+      <tr><td>51</td><td class="syn-q">huge boost in consumption</td><td class="syn-arrow">→</td><td class="syn-p">market will skyrocket to $74 billion — a 957% surge</td><td><span class="syn-type">数据→概括</span></td></tr>
+      <tr><td>52</td><td class="syn-q">mostly non-vegetarians</td><td class="syn-arrow">→</td><td class="syn-p">More than nine out of ten…also eat meat</td><td><span class="syn-type">数据→概括</span></td></tr>
+      <tr><td>53</td><td class="syn-q">resemble animal meat</td><td class="syn-arrow">→</td><td class="syn-p">cracked the code to realistic fake meat</td><td><span class="syn-type">形象表达→直白</span></td></tr>
+      <tr><td>54</td><td class="syn-q">reduces various health risks</td><td class="syn-arrow">→</td><td class="syn-p">lower blood pressure, lower average blood sugar, lower cholesterol</td><td><span class="syn-type">具体→概括</span></td></tr>
+      <tr><td>55</td><td class="syn-q">naturally produced foods</td><td class="syn-arrow">→</td><td class="syn-p">whole grains, vegetables, beans</td><td><span class="syn-type">具体→归类</span></td></tr>
+    </table>
+
+    <hr class="section-rule">
+
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para"><span class="para-num">[P1]</span> Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, it's a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. <mark class="answer-hl" data-q="Q51">Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.</mark></p>
+      <p class="passage-para"><span class="para-num">[P2]</span> Plant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat—the current superstars of the alternative protein sector—are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. <mark class="answer-hl" data-q="Q52">So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.</mark></p>
+      <p class="passage-para"><span class="para-num">[P3]</span> Many vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. <mark class="answer-hl" data-q="Q53">She wrote: "Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite."</mark></p>
+      <p class="passage-para"><span class="para-num">[P4]</span> Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.</p>
+      <p class="passage-para"><span class="para-num">[P5]</span> If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. <mark class="answer-hl" data-q="Q54">Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.</mark></p>
+      <p class="passage-para"><span class="para-num">[P6]</span> However, just because it's plant-based doesn't mean it's health food. Most imitation meats are highly processed and contain high amounts of sodium compared to traditional beef.</p>
+      <p class="passage-para"><span class="para-num">[P7]</span> <mark class="answer-hl" data-q="Q55">These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today.</mark></p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">[P1]</span> 植物基肉类即将出现在你附近的餐桌上，但它们值得在你的盘子里占有一席之地吗？分析师预计无肉运动不会很快放缓；2021年的一份报告预测，到2030年该市场将飙升至740亿美元——增长957%。</p>
+      <p class="trans-para"><span class="para-num">[P2]</span> 植物基肉类不再只是素食主义者的选择。Impossible Foods和Beyond Meat正在追求那些喜欢肉类但出于动物权利、健康或环境原因想要减少肉类消费的消费者。超过十分之九的消费者也吃肉。</p>
+      <p class="trans-para"><span class="para-num">[P3]</span> 当记者Joan Solsman——一位长期素食主义者——尝试Impossible Foods的一道菜时，她感到非常恶心以至于无法吃完。她写道："也许Impossible Foods已经破解了逼真假肉密码的最好标志就是我无法再咬一口。"</p>
+      <p class="trans-para"><span class="para-num">[P4-6]</span> 无肉肉类通常比牛肉更健康，不含胆固醇。但仅仅因为是植物基的并不意味着它是健康食品——大多数仿制肉类都经过高度加工，含大量钠。</p>
+      <p class="trans-para"><span class="para-num">[P7]</span> 这些新一代替代肉类获得了所有关注，但不要忘记全谷物和蔬菜。豆类是特别优秀的蛋白质替代品——营养丰富、价格低廉，比任何加工过的无肉替代品都更可持续。</p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- SET 2 Translation -->
+  <div class="section-card open" id="set2-translation">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🌐</span>
+      <span class="section-title">翻译 <small>· 中国东北地区冰雪资源开发</small></span>
+      <span class="badge badge-blue">拆句法</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <h4>📄 中文原文</h4>
+      <div class="passage-box" style="background:#fffdf0;border-color:#fbd38d">
+        <p class="passage-para">中国东北地区<mark class="answer-hl" data-q="tr2-1">拥有丰富的冰雪资源</mark>。近年来，当地政府充分利用这一优势，<mark class="answer-hl" data-q="tr2-2">大力发展冰雪旅游产业</mark>。每年冬天，成千上万的游客来到这里，体验滑雪、滑冰等冰雪运动。<mark class="answer-hl" data-q="tr2-3">冰雪经济已经成为推动当地经济发展的重要力量</mark>，不仅增加了就业机会，也提高了当地居民的收入水平。</p>
+      </div>
+
+      <div class="strategy-box blue">
+        <h4>🧩 拆句策略</h4>
+        <ol class="step-list">
+          <li><strong>拆成3句</strong>：资源禀赋 → 产业发展+游客 → 经济影响</li>
+          <li><strong>关键短语</strong>：冰雪资源 = ice and snow resources | 大力发展 = vigorously develop | 冰雪经济 = ice and snow economy</li>
+          <li><strong>加分衔接</strong>：不仅...也... = not only...but also... | 充分利用 = make full use of / fully utilize</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">🌐 参考译文</h4>
+      <div class="translation-box">
+        <p class="trans-para"><mark class="answer-hl" data-q="tr2-1-en">Northeast China is endowed with abundant ice and snow resources</mark>. In recent years, the local government has <mark class="answer-hl" data-q="tr2-2-en">made full use of this advantage to vigorously develop the ice and snow tourism industry</mark>. Every winter, thousands of tourists flock to the region to experience winter sports such as skiing and skating. <mark class="answer-hl" data-q="tr2-3-en">The ice and snow economy has become a significant force driving local economic development</mark>, which has not only created more job opportunities but also increased the income levels of local residents.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SET 3 ==================== -->
+<div class="tab-content" id="set3-content">
+  <div class="set-overview">
+    <h2>📋 第3套 · 2025年6月</h2>
+    <p><strong>写作：</strong>Cross-cultural Communication Abilities（培养学生跨文化交际能力）</p>
+    <p><strong>翻译：</strong>"15分钟便民生活圈"（15-minute convenient living circles）</p>
+    <div class="meta">
+      <span>🎧 听力：与第2套共用</span>
+      <span>📖 阅读：选词填空+长篇+2篇仔细</span>
+      <span>✍️ 写作：议论文</span>
+      <span>🌐 翻译：社会民生</span>
+    </div>
+  </div>
+
+  <!-- SET 3 Writing -->
+  <div class="section-card open" id="set3-writing">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">✍️</span>
+      <span class="section-title">写作 <small>· Cross-cultural Communication Abilities</small></span>
+      <span class="badge badge-blue">话题：教育国际化</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <p style="margin-bottom:.5rem"><strong>📄 Directions:</strong> Suppose your university is taking measures to enhance students' <span class="hl">cross-cultural communication abilities</span>. You are to write an essay to state your suggestions. (120-180 words)</p>
+
+      <div class="strategy-box blue">
+        <h4>🧠 审题三步</h4>
+        <ol class="step-list">
+          <li><strong>划关键词</strong>：cross-cultural communication / taking measures → 提建议（几个具体措施）</li>
+          <li><strong>定结构</strong>：why重要 → 措施1（课程）→ 措施2（活动）→ 措施3（交流）→ 总结</li>
+          <li><strong>列框架</strong>：重要性 → three measures → 呼吁行动</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">✏️ 参考范文（155词）</h4>
+      <div class="model-essay"><strong>In today's globalized world</strong>, <mark class="answer-hl" data-q="importance">cross-cultural communication skills are no longer optional — they are essential</mark>. Here are my suggestions for how universities can help.
+
+<span class="hl-green">First</span>, universities should offer more <mark class="answer-hl" data-q="measure1">courses on intercultural studies, world history, and comparative culture</mark> to broaden students' horizons.
+
+<span class="hl-green">Second</span>, <mark class="answer-hl" data-q="measure2">organizing exchange programs with overseas universities</mark> gives students firsthand experience of different cultures.
+
+<span class="hl-green">Third</span>, <mark class="answer-hl" data-q="measure3">establishing international student clubs where local and foreign students can interact</mark> on a daily basis is another effective measure.
+
+<span class="hl-green">In conclusion</span>, enhancing cross-cultural communication requires <strong>both classroom learning and real-world practice</strong>. I believe these measures will make a real difference.</div>
+
+      <div class="strategy-box purple">
+        <h4>🔥 套模板说明</h4>
+        <p>用了<strong>建议型模板</strong>：背景引入 → 三个建议（First/Second/Third）→ In conclusion 总结</p>
+        <p><strong>亮点表达</strong>：no longer optional — they are essential（对比强调）、firsthand experience（原汁原味）、both...and...（并列加分）</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 3 Listening -->
+  <div class="section-card open" id="set3-listening">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🎧</span>
+      <span class="section-title">听力 <small>· 25题（与第2套共用）</small></span>
+      <span class="badge badge-red">重点：信号词</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <div class="tip-box"><strong>说明：</strong>第3套听力与第2套共用同一套听力题目，详见第2套。</div>
+      <div class="strategy-box orange">
+        <h4>⚡ 四级听力通用技巧（三套通用）</h4>
+        <p>1. <strong>读题时</strong>：圈出每组选项的<strong>差异词</strong>（名词、动词、数字）——这是听的时候要盯的关键信息</p>
+        <p>2. <strong>听的时候</strong>：耳朵捕捉 <span class="hl">but / however / because / actually / in fact / the most important / suggest</span> → 听到这些词，下一句必出答案</p>
+        <p>3. <strong>选的时候</strong>：选"<strong>同义改写</strong>"的选项，不选"原词复现"的选项（同义改写 = 听懂了的标志）</p>
+        <p>4. <strong>错过时</strong>：果断跳，不要纠结——四级听力每题只有一次机会，回头追=错过下一题</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET 3 Reading Sections — injected from cet4-enhanced-set3.html -->
+  
+<div id="set3-sectionA" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>Section A · 选词填空 (26–35) — 阿尔弗雷德·希区柯克</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para">
+        <span class="para-num">P1</span>
+        Sir Alfred Hitchcock was an English movie director and producer. Famously 
+        <mark class="answer-hl" data-q="Q26">referred</mark> to as 'The Master of Suspense,' Hitchcock is one of the most influential filmmakers in the history of 
+        <mark class="answer-hl" data-q="Q27">cinema</mark>. He was an extraordinary director who entertained his audience with 
+        <mark class="answer-hl" data-q="Q28">engaging</mark> and gripping suspense movies.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P2</span>
+        His fascination with crime began at an early age when he was 
+        <mark class="answer-hl" data-q="Q29">punished</mark> by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are 
+        <mark class="answer-hl" data-q="Q30">symbolic</mark> of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal 
+        <mark class="answer-hl" data-q="Q31">offences</mark> with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people 
+        <mark class="answer-hl" data-q="Q32">caught</mark> in unwanted and unavoidable situations.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P3</span>
+        He was 
+        <mark class="answer-hl" data-q="Q33">highly</mark> productive and his amazing body of work is considered fascinating by the critics. Most of his movies have 
+        <mark class="answer-hl" data-q="Q34">stood</mark> the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also 
+        <mark class="answer-hl" data-q="Q35">worshipped</mark> by people around the world for his entertaining and exciting stories.
+      </p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para">
+        <span class="para-num">P1</span>
+        阿尔弗雷德·希区柯克爵士是一位英国电影导演和制片人。他被称为"悬念大师"，是电影史上最具影响力的电影制作人之一。他是一位杰出的导演，以引人入胜、扣人心弦的悬疑电影娱乐观众。
+      </p>
+      <p class="trans-para">
+        <span class="para-num">P2</span>
+        他对犯罪的迷恋始于童年时期，当时他因行为不端被父亲惩罚，被关在监狱里待了几分钟。因此，他的电影象征着犯罪者和受害者的罪与无辜。他具有创作故事的天赋，这些故事包含欺骗、抢劫、谋杀、腐败和其他犯罪行为，情节发展中有令人难以置信的转折。他电影中的主要人物往往是陷入不受欢迎且不可避免的境况中的普通人。
+      </p>
+      <p class="trans-para">
+        <span class="para-num">P3</span>
+        他创作力旺盛，其令人惊叹的作品被评论家认为极具魅力。他的大多数电影都经受住了时间的考验，被视为杰作。他也被其他电影制作人铭记，因为他继续激励他们对工作充满热情。他也因其娱乐性和令人兴奋的故事而受到世界各地人们的崇拜。
+      </p>
+    </div>
+
+    <h4>📋 词库 (15选10)</h4>
+    <table class="word-bank">
+      <thead>
+        <tr><th>编号</th><th>单词</th><th>词性</th><th>中文释义</th><th>选用</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>A</td><td>caught</td><td>v./adj.</td><td>被困住的、陷入的</td><td class="word-used">✅ 第32空</td></tr>
+        <tr><td>B</td><td>cinema</td><td>n.</td><td>电影；电影业</td><td class="word-used">✅ 第27空</td></tr>
+        <tr><td>C</td><td>engaging</td><td>adj.</td><td>引人入胜的</td><td class="word-used">✅ 第28空</td></tr>
+        <tr><td>D</td><td>graphically</td><td>adv.</td><td>生动地</td><td class="word-unused">❌ 干扰词</td></tr>
+        <tr><td>E</td><td>highly</td><td>adv.</td><td>高度地、非常</td><td class="word-used">✅ 第33空</td></tr>
+        <tr><td>F</td><td>incentive</td><td>n.</td><td>激励、动机</td><td class="word-unused">❌ 干扰词</td></tr>
+        <tr><td>G</td><td>instincts</td><td>n.</td><td>本能、直觉</td><td class="word-unused">❌ 干扰词</td></tr>
+        <tr><td>H</td><td>offences</td><td>n.</td><td>罪行、违法行为</td><td class="word-used">✅ 第31空</td></tr>
+        <tr><td>I</td><td>punished</td><td>v.</td><td>惩罚</td><td class="word-used">✅ 第29空</td></tr>
+        <tr><td>J</td><td>referred</td><td>v.</td><td>被称为 (referred to as)</td><td class="word-used">✅ 第26空</td></tr>
+        <tr><td>K</td><td>stood</td><td>v.</td><td>经受 (stood the test of time)</td><td class="word-used">✅ 第34空</td></tr>
+        <tr><td>L</td><td>symbolic</td><td>adj.</td><td>象征性的</td><td class="word-used">✅ 第30空</td></tr>
+        <tr><td>M</td><td>tuned</td><td>v./adj.</td><td>调音、调试</td><td class="word-unused">❌ 干扰词</td></tr>
+        <tr><td>N</td><td>visually</td><td>adv.</td><td>视觉上</td><td class="word-unused">❌ 干扰词</td></tr>
+        <tr><td>O</td><td>worshipped</td><td>v.</td><td>崇拜、敬仰</td><td class="word-used">✅ 第35空</td></tr>
+      </tbody>
+    </table>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+
+      <!-- Q26 -->
+      <div class="q-block">
+        <p class="q-title"><strong>26.</strong> Famously __(26)__ to as 'The Master of Suspense'…</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">J) referred</span></p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">Famously referred to as 'The Master of Suspense'</span>"</p>
+        <p><strong>🔍 解题思路：</strong>be referred to as 是固定搭配 = "被称为"。Famously ___ to as 中 to as 紧跟空格后，这是经典短语 refer to A as B（把A称作B）的被动式。代入即"以'悬疑大师'之名广为人知"，与后文 one of the most influential filmmakers 的赞誉口吻完全一致。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) caught — catch 不和 to as 搭配；I) punished — "惩罚"与盛赞基调相反；K) stood — stand to as 不构成习语；M) tuned — "调音"与语境无关；O) worshipped — worshipped to as 不是英语搭配。</p>
+      </div>
+
+      <!-- Q27 -->
+      <div class="q-block">
+        <p class="q-title"><strong>27.</strong> …in the history of __(27)__</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">B) cinema</span></p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">one of the most influential filmmakers in the history of cinema</span>"</p>
+        <p><strong>🔍 解题思路：</strong>the history of ___ 介词宾语位锁定名词。上文已说他是 movie director and producer，话题主线是"电影行业"。filmmakers in the history of cinema = 电影史上最有影响力的导演之一，是地道表达。</p>
+        <p><strong>❌ 干扰项排除：</strong>F) incentive — "激励史"与电影主题脱节；G) instincts — instincts（本能）与电影导演的历史无关；H) offences — offences 在第31题的电影题材列表里更合适。</p>
+      </div>
+
+      <!-- Q28 -->
+      <div class="q-block">
+        <p class="q-title"><strong>28.</strong> …entertained his audience with __(28)__ and gripping suspense movies</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">C) engaging</span></p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">entertained his audience with engaging and gripping suspense movies</span>"</p>
+        <p><strong>🔍 解题思路：</strong>with ___ and gripping suspense movies 形容词作定语。gripping = 扣人心弦的，与 engaging = 引人入胜的 属同义并列，二者都是描述电影本身的积极特质，与 entertained his audience 完全自洽。</p>
+        <p><strong>❌ 干扰项排除：</strong>L) symbolic — symbolic = 象征性的，不直接形容电影对观众的吸引力，与 gripping 不构成同义并列；symbolic 更贴30题 be symbolic of 的死搭配。</p>
+      </div>
+
+      <!-- Q29 -->
+      <div class="q-block">
+        <p class="q-title"><strong>29.</strong> …when he was __(29)__ by his father who made him spend a few minutes inside a prison for his misconduct</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">I) punished</span></p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">when he was punished by his father who made him spend a few minutes inside a prison for his misconduct</span>"</p>
+        <p><strong>🔍 解题思路：</strong>was ___ by his father 被动语态。句中 made him spend a few minutes inside a prison for his misconduct = 因不当行为让他在监狱里待几分钟，明确是父亲对他施加的<strong>惩罚</strong>性教训，be punished by 完全贴合。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) caught — be caught by 意为"被……抓到"，但下文重点是父亲让他蹲监狱的"教训"行为；K) stood — stand 不能这样被动；M) tuned — tune 是调音/调试，与父亲管教孩子毫无联系。</p>
+      </div>
+
+      <!-- Q30 -->
+      <div class="q-block">
+        <p class="q-title"><strong>30.</strong> …his movies are __(30)__ of the guilt and innocence of the wrongdoer and the victim</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">L) symbolic</span></p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">his movies are symbolic of the guilt and innocence of the wrongdoer and the victim</span>"</p>
+        <p><strong>🔍 解题思路：</strong>are ___ of the guilt 系表结构。be symbolic of = 象征着、代表着，与 the guilt and innocence of the wrongdoer and the victim 形成的抽象主题（罪与无辜/施害者与受害者）高度匹配——希区柯克的电影在象征意义上探讨这些命题。</p>
+        <p><strong>❌ 干扰项排除：</strong>仅 symbolic 一个形容词候选，其他形容词 engaging 已用于28空。此空为高把握空。</p>
+      </div>
+
+      <!-- Q31 -->
+      <div class="q-block">
+        <p class="q-title"><strong>31.</strong> …deceit, robbery, murder, corruption, and other criminal __(31)__</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">H) offences</span></p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">stories that consisted of deceit, robbery, murder, corruption, and other criminal offences</span>"</p>
+        <p><strong>🔍 解题思路：</strong>other criminal ___ 形容词修饰的并列名词。criminal offences = 刑事罪行，是英语里高度固定的搭配；同时它正是 deceit/robbery/murder/corruption 这一串犯罪类名词的总括。</p>
+        <p><strong>❌ 干扰项排除：</strong>F) incentive — "激励/动机"是褒义或中性，与"犯罪"语境冲突；G) instincts — "本能/直觉"是心理/生物层面，不是"行为/罪行"范畴。⚠️ <em>易错：</em>G instincts 是最大陷阱——criminal instincts 在日常英语中常见，但并列项是"行为类"罪行，必须填"行为类"名词 offences。</p>
+      </div>
+
+      <!-- Q32 -->
+      <div class="q-block">
+        <p class="q-title"><strong>32.</strong> …ordinary people __(32)__ in unwanted and unavoidable situations</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">A) caught</span></p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">ordinary people caught in unwanted and unavoidable situations</span>"</p>
+        <p><strong>🔍 解题思路：</strong>ordinary people ___ in… 后置定语。be caught in + 情境名词 是固定搭配，意为"被困在/陷入……中"。in unwanted and unavoidable situations = 困于自己不想要、也无法回避的境地，正是希区柯克电影里普通人卷入险境的典型情节。</p>
+        <p><strong>❌ 干扰项排除：</strong>K) stood — stood in 多指"站在……里"或"代替……"，无"陷入境地"之义；M) tuned — tuned in 多指"调到某频道/有所了解"，与处境无关。</p>
+      </div>
+
+      <!-- Q33 -->
+      <div class="q-block">
+        <p class="q-title"><strong>33.</strong> He was __(33)__ productive…</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">E) highly</span></p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">He was highly productive and his amazing body of work is considered fascinating by the critics</span>"</p>
+        <p><strong>🔍 解题思路：</strong>He was ___ productive 副词修饰形容词。highly productive 是英语里极高频的搭配，表"高度多产/极为多产"，与后文 his amazing body of work 完全自洽。</p>
+        <p><strong>❌ 干扰项排除：</strong>D) graphically — graphically 多修饰描述类动词，不与 productive 搭配；N) visually — visually 修饰视觉相关属性（如 visually stunning），与 productive 语义维度无关。⚠️ <em>易错：</em>N visually 容易让考生联想到电影是"视觉艺术"而误填，但 visually productive 不是地道搭配。</p>
+      </div>
+
+      <!-- Q34 -->
+      <div class="q-block">
+        <p class="q-title"><strong>34.</strong> Most of his movies have __(34)__ the test of time…</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">K) stood</span></p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">Most of his movies have stood the test of time and are considered to be masterpieces</span>"</p>
+        <p><strong>🔍 解题思路：</strong>have ___ the test of time 完成时谓语。stand the test of time 是英语里"经得起时间考验/历久弥新"的死搭配，与下文 are considered to be masterpieces 完全呼应——只有经得起时间考验的作品才会被视为杰作。</p>
+        <p><strong>❌ 干扰项排除：</strong>M) tuned — tune the test of time 在英语里不存在，tune 与"时间考验"无搭配。</p>
+      </div>
+
+      <!-- Q35 -->
+      <div class="q-block">
+        <p class="q-title"><strong>35.</strong> He is also __(35)__ by people around the world for his entertaining and exciting stories</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">O) worshipped</span></p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">He is also worshipped by people around the world for his entertaining and exciting stories</span>"</p>
+        <p><strong>🔍 解题思路：</strong>is also ___ by people 被动语态。by people around the world for his entertaining and exciting stories 给出"全世界因他精彩的故事而……他"，褒义、强烈情感，worshipped（被敬仰、被崇拜）与上文 he continues to inspire them 的盛赞口吻一脉相承。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) caught — be caught by 多指"被……抓住/逮住"，含贬义；I) punished — "被惩罚"与全球观众因精彩故事而……完全反向；K) stood — stand 是不及物动词，没有被动用法；M) tuned — "被调音"与"被全球观众喜爱"完全不接。</p>
+      </div>
+    </div>
+
+    <h4>⚠️ 干扰词复盘</h4>
+    <div class="distractor-item"><strong>D) graphically</strong> — 易在33题伪装成"生动地多产"。graphically 几乎不修饰 productive，搭配感不对。</div>
+    <div class="distractor-item"><strong>F) incentive</strong> — 易在31题伪装成"犯罪动机"。并列项 deceit/robbery/murder/corruption 都是"行为/罪行"，不是"动机"。</div>
+    <div class="distractor-item"><strong>G) instincts</strong> — 易在31题伪装成"犯罪本能"。criminal instincts 在常识里是流行说法，但本句要的是"行为类"名词。</div>
+    <div class="distractor-item"><strong>M) tuned</strong> — 易在32、34题伪装成被动分词。但词义"调音/调试"和电影叙事、时间考验都不沾边。</div>
+    <div class="distractor-item"><strong>N) visually</strong> — 易在33题伪装成"视觉上多产"。visually 多搭 stunning/appealing 等视觉感受形容词，不修饰 productive。</div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- SECTION B: 长篇阅读 — Phantom Traffic Jams                  -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div id="set3-sectionB" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>Section B · 长篇阅读 (36–45) — 幽灵交通堵塞</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <h4>📖 原文精读 (14段)</h4>
+    <div class="passage-box">
+
+      <div class="para-block">
+        <span class="para-label">A</span>
+        Traffic jams are a common problem of most big cities, either in developed or in developing countries, but one kind of traffic jams in particular can be especially frustrating. <mark class="answer-hl" data-q="Q44">These are generally known as "phantom" traffic jams, in which dense traffic crawls to a halt for no apparent reason at all.</mark>
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">B</span>
+        <mark class="answer-hl" data-q="Q41">"When caught in such a traffic jam, it is common for drivers to assume that there must be an accident, or construction or something,"</mark> said Massachusetts Institute of Technology (MIT) computer science professor Berthold Horn. "And then you drive and drive and drive … and there's nothing."
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">C</span>
+        <mark class="answer-hl" data-q="Q36">The exact cause of these phantom traffic jams has long remained a mystery. But now, new research has found the cause and researchers may have come up with a solution</mark> for this frustrating traffic pattern: maintaining equal spacing between cars on the road, rather than following so closely behind another automobile that a crash is likely if it stops suddenly.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">D</span>
+        Horn said phantom traffic jams are an emergent property of the flow of vehicles down a highway. <mark class="answer-hl" data-q="Q44">A phantom jam begins when a car in dense traffic slows down even slightly, which causes the car behind that vehicle to slow even more—and the slowing action spreads backward through the lane of traffic like a wave, getting worse the farther it spreads.</mark> Eventually, the cars far behind are forced to stop completely or risk hitting the slower vehicles ahead—and so the traffic grinds to a halt for no reason, Horn said.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">E</span>
+        Horn has been working on the problem of phantom traffic jams for years, and he has come up with a solution: By splitting the difference between the cars in front and the cars behind, the spacing of cars in a flow of traffic can dampen phantom traffic jams. That is, it can keep the effect of slowing down from being enhanced by the vehicles that follow, he said. <mark class="answer-hl" data-q="Q38">In essence, each driver would constantly make adjustments to keep their car roughly halfway between the car in front and the car behind.</mark>
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">F</span>
+        Horn calls this method of vehicle spacing bilateral (双边的) control, and <mark class="answer-hl" data-q="Q40">he said it could be achieved with relatively simple modifications to the adaptive cruise control that many new cars already have.</mark> Adaptive cruise control is a driver-assistance technology that sets a maximum speed for a vehicle and automatically slows the car down when it senses traffic in front of the car. The technology is also known as autonomous cruise control. Such modifications, Horn said, could help fight phantom jams within a few years, maybe decades before an alternative solution like networked self-driving cars becomes a reality on the roads.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">G</span>
+        Traffic jams are caused by a number of factors, such as roads that are poorly designed or over-capacity, localized factors like city traffic-lighting patterns, and events like accidents and construction. But phantom traffic jams make all those problems worse, Horn said. <mark class="answer-hl" data-q="Q43">And the researchers in the new study have calculated that solving phantom jams could save at least some of the estimated $121 billion per year that traffic jams are estimated to cost the U.S. economy,</mark> Horn told Live Science.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">H</span>
+        <mark class="answer-hl" data-q="Q37">New research by Horn and MIT postdoctoral associate Liang Wang, published in the journal IEEE Transactions on Intelligent Transportation Systems, shows how bilateral control can fight the problem.</mark> The researchers made computer models of real-world traffic conditions, showing how a typical U.S. freeway could benefit from cars using bilateral control. That would be in place when human drivers fail to slow down, thus avoiding tailgating (紧跟) the car in front, Horn said. <mark class="answer-hl" data-q="Q37">"Under reasonable conditions today, you might get 1,800 cars per lane per hour. With bilateral control, you could almost double that."</mark>
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">I</span>
+        The main alternative to increasing traffic throughput per lane has been to build more lanes and more highways, and putting in new roads is very expensive, he said. "If we can increase the throughput on major highways, even if it's only by 50 percent, that would be a big deal," Horn said.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">J</span>
+        With the help of engineering students at high schools in Maine, Horn and Wang have also built a robot simulation (模拟) that shows how bilateral control can suppress phantom traffic jams. Increasing the spacing of vehicles dampens the effect of slowdowns by cars in front of a given car, so that the slowing does not worsen into a phantom jam, the researchers said.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">K</span>
+        A video from the project shows a train of autonomous robots running along a track without bilateral control; they eventually back up in phantom jams. But when the robots are switched over to bilateral control (by flashing the lights in the room), each autonomous robot tries to keep itself midway between the robot in front and the robot behind; and the phantom jams disappear, Horn said.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">L</span>
+        Since starting his research on phantom traffic jams, <mark class="answer-hl" data-q="Q45">Horn has learned that schools of fish and flocks of birds and bats use similar spacing strategies to avoid hitting each other while swimming or flying in densely packed groups.</mark> In particular, studies of millions of bats emerging at dusk from caves in Southeast Asia show that each bat uses a form of bilateral control to reduce the likelihood of collision with other bats while flying in dense crowds, Horn said.
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">M</span>
+        Unlike bats, birds and fish, however, humans have difficulty judging distances behind them. To address that weakness, Horn is now working with the car company Toyota to enable a form of bilateral control through <mark class="answer-hl" data-q="Q42">modifications to existing adaptive cruise control systems, which use forward-facing sensors to judge the distance to the vehicle ahead. The bilateral control approach would include adding rear-facing sensors to determine the distance to the vehicle following.</mark>
+      </div>
+
+      <div class="para-block">
+        <span class="para-label">N</span>
+        <mark class="answer-hl" data-q="Q39">But until those systems become standard, human drivers can help reduce phantom traffic jams simply by not following the car in front so closely.</mark> As Horn argues, "There's absolutely no advantage of tailgating the car in front of you."
+      </div>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">A</span> 交通堵塞是大多数大城市的常见问题，无论是在发达国家还是在发展中国家，但有一种交通堵塞尤其令人沮丧。这种堵塞通常被称为"幽灵"交通堵塞，在这种情况下，密集的车流会毫无明显原因地缓慢爬行直至停止。</p>
+      <p class="trans-para"><span class="para-num">B</span> "当遇到这种交通堵塞时，司机通常会认为前方一定发生了事故，或者有施工或其他什么情况，"MIT计算机科学教授Berthold Horn说。"然后你不停地开、不停地开……结果前面什么都没有。"</p>
+      <p class="trans-para"><span class="para-num">C</span> 这些幽灵交通堵塞的确切原因长期以来一直是个谜。但现在，新的研究发现了原因，研究人员可能已经找到了解决这种令人沮丧的交通模式的方法：在道路上保持车辆之间的等距间隔，而不是紧紧跟在另一辆车后面，以至于如果前车突然刹车就很可能发生碰撞。</p>
+      <p class="trans-para"><span class="para-num">D</span> Horn说，幽灵交通堵塞是车辆在高速公路上行驶流量的一个涌现性质。幽灵堵塞始于密集交通中的一辆车哪怕只是轻微减速，这导致该车后面的车减速得更多——减速行为像波浪一样向后传播到整个车道，传播得越远就越严重。最终，远处后面的车被迫完全停下来，否则就有撞上前面较慢车辆的风险——于是交通无缘无故地陷入停滞。</p>
+      <p class="trans-para"><span class="para-num">E</span> Horn多年来一直在研究幽灵交通堵塞问题，他提出了一个解决方案：通过折中前方车辆和后方车辆之间的距离，车流中车辆的间距可以对幽灵交通堵塞起到抑制作用。从本质上讲，每个司机都会不断调整，使自己的车大致保持在前车和后车之间的中间位置。</p>
+      <p class="trans-para"><span class="para-num">F</span> Horn将这种车辆间距方法称为双边控制，他说这可以通过对许多新车已经配备的自适应巡航控制系统进行相对简单的改进来实现。自适应巡航控制是一种驾驶辅助技术，为车辆设定最高速度并在感应到前方交通时自动降低车速。这种改进可以在几年内帮助对抗幽灵堵塞，这可能比联网自动驾驶汽车在道路上成为现实早几十年。</p>
+      <p class="trans-para"><span class="para-num">G</span> 交通堵塞由许多因素造成，如设计不良或超负荷的道路、城市交通信号灯模式等局部因素，以及事故和施工等事件。但幽灵交通堵塞会使所有这些问题变得更糟。新研究中的研究人员计算出，解决幽灵堵塞可以节省交通堵塞估计给美国经济造成的每年1210亿美元损失中的至少一部分。</p>
+      <p class="trans-para"><span class="para-num">H</span> Horn和MIT博士后研究员Liang Wang发表在IEEE Transactions on Intelligent Transportation Systems期刊上的新研究显示了双边控制如何对抗这个问题。研究人员建立了真实交通状况的计算机模型，展示了典型美国高速公路如何能从使用双边控制的汽车中受益。"在今天合理条件下，每车道每小时可能通过约1800辆车。采用双边控制，几乎可以翻倍。"</p>
+      <p class="trans-para"><span class="para-num">I</span> 增加每车道交通通行量的主要替代方案是修建更多车道和更多高速公路，而铺设新道路非常昂贵。"如果我们能增加主要高速公路的通行量，即使只增加50%，那也将是一件大事，"Horn说。</p>
+      <p class="trans-para"><span class="para-num">J</span> 在Maine州高中工程学生的帮助下，Horn和Wang还建立了一个机器人模拟，展示双边控制如何抑制幽灵交通堵塞。增加车辆间距可以抑制给定车辆前方汽车减速的影响，从而使减速不会恶化到形成幽灵堵塞。</p>
+      <p class="trans-para"><span class="para-num">K</span> 该项目的一段视频显示，一列自主机器人在没有双边控制的情况下沿轨道行驶；它们最终在幽灵堵塞中倒退。但当机器人切换到双边控制时，每个自主机器人都试图将自己保持在前面和后面机器人之间的中间位置；结果幽灵堵塞消失了。</p>
+      <p class="trans-para"><span class="para-num">L</span> 自从开始研究幽灵交通堵塞以来，Horn了解到鱼群、鸟群和蝙蝠群使用类似的间距策略，以避免在密集群体中游泳或飞行时相互碰撞。特别是，对东南亚洞穴中黄昏时涌出的数百万只蝙蝠的研究表明，每只蝙蝠都使用一种双边控制形式来减少在密集群体中与其他蝙蝠碰撞的可能性。</p>
+      <p class="trans-para"><span class="para-num">M</span> 然而，与蝙蝠、鸟类和鱼类不同，人类很难判断身后的距离。为了解决这一弱点，Horn正与Toyota合作，通过改进现有的自适应巡航控制系统来实现双边控制——使用前向传感器判断与前方车辆的距离，并添加后向传感器来确定与跟随车辆的距离。</p>
+      <p class="trans-para"><span class="para-num">N</span> 但在这些系统成为标准配置之前，人类司机可以通过不那么紧地跟随前车来帮助减少幽灵交通堵塞。正如Horn所说，"紧跟前车绝对没有任何好处。"</p>
+    </div>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+
+      <div class="q-block">
+        <p class="q-title"><strong>36.</strong> The age-long mystery has now been resolved as to how phantom traffic jams are caused.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">C 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">The exact cause of these phantom traffic jams has long remained a mystery. But now, new research has found the cause</span>"</p>
+        <p><strong>🔍 解题思路：</strong>has now been resolved ↔ new research has found the cause（解决=找到病因）。C段核心信息就是"谜题已解·找到病因"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>37.</strong> It is possible to nearly double the hourly throughput per lane by adopting bilateral control.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">H 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">Under reasonable conditions today, you might get 1,800 cars per lane per hour. With bilateral control, you could almost double that.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>nearly double the hourly throughput ↔ you could almost double that (1,800→~3,600)。H段核心信息指纹：通行量翻倍。</p>
+        <p><strong>❌ 干扰项排除：</strong>I段只说 increase the throughput … only by 50 percent，讲的是修路替代方案，不是双边控制翻倍。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>38.</strong> According to Horn, drivers making constant adjustments for equal spacing between cars in a flow of traffic can help reduce phantom traffic jams.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">E 段</span> (弱锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">In essence, each driver would constantly make adjustments to keep their car roughly halfway between the car in front and the car behind.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>making constant adjustments for equal spacing ↔ constantly make adjustments to keep their car roughly halfway。E段核心信息指纹：居中·不断调整。</p>
+        <p><strong>❌ 干扰项排除：</strong>C段 maintaining equal spacing 只是概括性点出解法叫"保持等距"，并没有讲"司机不断调整保持居中"这一具体动作。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>39.</strong> Before systems for bilateral control are installed, drivers should not follow the car in front too closely so as to reduce phantom traffic jams.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">N 段</span> (弱锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">But until those systems become standard, human drivers can help reduce phantom traffic jams simply by not following the car in front so closely.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>should not follow … too closely ↔ not following … so closely (too closely ≈ so closely)。N段核心信息指纹：别紧跟前车的建议。</p>
+        <p><strong>❌ 干扰项排除：</strong>F段讲的是技术如何实现，而非"普及前司机的行为建议"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>40.</strong> Horn said with some simple modifications to the existing equipment in new vehicles, their spacing bilateral control could be accomplished.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">F 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">it could be achieved with relatively simple modifications to the adaptive cruise control that many new cars already have.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>simple modifications to existing equipment in new vehicles ↔ relatively simple modifications to the adaptive cruise control that many new cars already have（上位概括）。F段核心信息指纹：命名双边控制·简单改装。</p>
+        <p><strong>❌ 干扰项排除：</strong>M段 modifications to existing systems 的落点是"加装后向传感器"（对应42题），重点不同。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>41.</strong> Drivers caught up in phantom traffic jams are likely to think an accident has happened or some construction is going on.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">B 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">When caught in such a traffic jam, it is common for drivers to assume that there must be an accident, or construction or something</span>"</p>
+        <p><strong>🔍 解题思路：</strong>think an accident has happened ↔ assume that there must be an accident (think ≈ assume)。B段核心信息指纹：司机的错误猜测。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>42.</strong> Two sets of sensors would be used to help drivers determine the distances between cars.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">M 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">forward-facing sensors to judge the distance to the vehicle ahead … adding rear-facing sensors to determine the distance to the vehicle following.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>Two sets of sensors ↔ forward-facing + rear-facing sensors（前向已有+后向新增=两组）。M段核心信息指纹：前后两组传感器。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>43.</strong> Solving the problem of phantom jams could save America billions of dollars every year.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">G 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">solving phantom jams could save at least some of the estimated $121 billion per year that traffic jams are estimated to cost the U.S. economy</span>"</p>
+        <p><strong>🔍 解题思路：</strong>save America billions of dollars every year ↔ save at least some of the estimated $121 billion per year（billions概括$121 billion）。G段核心信息指纹：经济损失数字。</p>
+        <p><strong>❌ 干扰项排除：</strong>I段 putting in new roads is very expensive 讲的是替代方案花钱多，方向相反。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>44.</strong> In a phantom traffic jam, the cars in the same lane slow down one after another, creating a wave-like effect.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">D 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">the slowing action spreads backward through the lane of traffic like a wave, getting worse the farther it spreads.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>slow down one after another, creating a wave-like effect ↔ the slowing action spreads backward … like a wave（蔓延=逐车）。D段核心信息指纹：波浪式蔓延机理。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>45.</strong> Horn has found that certain creatures use strategies similar to bilateral control to avoid hitting each other while moving in dense crowds.</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">L 段</span> (强锚点)</p>
+        <p><strong>📍 原文定位：</strong>"<span class="hl">schools of fish and flocks of birds and bats use similar spacing strategies to avoid hitting each other while swimming or flying in densely packed groups.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>use strategies similar to bilateral control ↔ use similar spacing strategies（上位词替换）。L段核心信息指纹：鱼鸟蝙蝠类比。</p>
+      </div>
+    </div>
+
+    <h4>📊 段落主旨速览</h4>
+    <table class="word-bank" style="font-size:0.9em">
+      <thead><tr><th>段</th><th>主旨</th><th>信息指纹</th><th>命中题号</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>提出话题：幻影堵车定义</td><td>幻影堵车定义</td><td>—</td></tr>
+        <tr style="background:#e0e7ff"><td>B</td><td>司机通常以为前方出了事故或施工</td><td>司机的错误猜测</td><td><strong>41</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>C</td><td>成因长期是谜，新研究找到了病因并给出解法</td><td>谜题已解·找到病因</td><td><strong>36</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>D</td><td>一辆车减速→波浪式向后蔓延→堵死</td><td>波浪式蔓延机理</td><td><strong>44</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>E</td><td>每个司机不断微调，保持在前车与后车中间</td><td>居中·不断调整</td><td><strong>38</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>F</td><td>命名为"双边控制"，对自适应巡航做简单改装</td><td>命名双边控制·简单改装</td><td><strong>40</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>G</td><td>解决幻影堵车每年为美国省下数十亿</td><td>经济损失数字</td><td><strong>43</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>H</td><td>计算机建模证明：双边控制可使通行量翻倍</td><td>通行量翻倍</td><td><strong>37</strong></td></tr>
+        <tr><td>I</td><td>替代方案：多修路非常贵</td><td>替代方案·修路昂贵</td><td>—</td></tr>
+        <tr><td>J</td><td>机器人模拟验证双边控制效果</td><td>机器人模拟</td><td>—</td></tr>
+        <tr><td>K</td><td>视频演示：双边控制开→堵车消失</td><td>视频演示·堵车消失</td><td>—</td></tr>
+        <tr style="background:#e0e7ff"><td>L</td><td>鱼群、鸟群和蝙蝠用类似的间距策略防撞</td><td>鱼鸟蝙蝠类比</td><td><strong>45</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>M</td><td>人难判断后方距离；加装前后两组传感器</td><td>前后两组传感器</td><td><strong>42</strong></td></tr>
+        <tr style="background:#e0e7ff"><td>N</td><td>系统普及前，只要不紧跟就能减少堵车</td><td>别紧跟前车的建议</td><td><strong>39</strong></td></tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- SECTION C PASSAGE 1: 仔细阅读1 — 着装与行为                -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div id="set3-sectionC1" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>Section C · Passage 1 (46–50) — 着装如何影响我们的行为与心态</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para">
+        <span class="para-num">P1</span>
+        We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. <mark class="answer-hl" data-q="Q46">Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P2</span>
+        We hear sayings like "dress for the job you want; not the job you have". Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. <mark class="answer-hl" data-q="Q47">Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P3</span>
+        We consider some clothes to be powerful, some to be fun, and so on. We even evaluate people whom we have just met based on their clothes. <mark class="answer-hl" data-q="Q48">We also evaluate ourselves based on what we are wearing because of the way they make us feel.</mark> This means that the experience of wearing something affects our attitudes and our choice of behavior.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P4</span>
+        <mark class="answer-hl" data-q="Q49">There's a reason tailored jackets are associated with being 'dressed for success'. It seems that wearing formal office wear puts us in the right frame of mind to conduct business.</mark> Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P5</span>
+        <mark class="answer-hl" data-q="Q50">While a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P6</span>
+        On the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?
+      </p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">P1</span> 我们都会为特殊场合打扮得更精心一些。但我们大多数人对盛装打扮有矛盾的感受，并对花时间关注衣着感到内疚。科学研究现在表明，合适的着装可能会在我们的职业和个人生活中给予我们额外的优势。</p>
+      <p class="trans-para"><span class="para-num">P2</span> 我们听到过这样的说法："穿你想要的工作所需的衣服，而不是你现有工作的衣服。"大多数人并不真正相信这些说法，但对衣服对行为影响的研究现在表明，这些说法中可能确实有一定的道理。科学表明，我们穿的衣服会影响我们的行为、情绪，甚至我们与他人互动的方式，这是因为我们赋予不同类型服装的象征意义。</p>
+      <p class="trans-para"><span class="para-num">P3</span> 我们认为有些衣服显得有力量，有些显得有趣，等等。我们甚至根据刚认识的人的衣着来评价他们。我们也根据自己穿的衣服来评价自己，因为衣服给我们带来的感受。这意味着穿着某种衣服的体验会影响我们的态度和行为选择。</p>
+      <p class="trans-para"><span class="para-num">P4</span> 剪裁合身的西装外套与"成功着装"相关联是有原因的。似乎穿着正式的办公服装能让我们进入处理业务的正确心态。穿着权力服装使我们感到更自信，甚至会增加展示支配力所需的激素。这反过来帮助我们成为更好的谈判者和抽象思考者。</p>
+      <p class="trans-para"><span class="para-num">P5</span> 虽然一套好西装对我们在会议室的表现很有帮助，但当我们想要社交时，穿正装并不是个好主意。研究发现，人们穿正装时往往不那么开放，也不太能放松。</p>
+      <p class="trans-para"><span class="para-num">P6</span> 另一方面，休闲装帮助我们变得更友好、更有创造力。这些发现支持了周五穿商务休闲装的做法，因为同事们最有可能在一周的最后一个工作日抽出时间进行社交。我的意思是，谁想和穿着西装的人一起出去玩呢？</p>
+    </div>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+
+      <div class="q-block">
+        <p class="q-title"><strong>46.</strong> What does science suggest the right dress may do?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">A</span> Add to our advantage in work and life.</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题。the extra edge ↔ Add to our advantage；professional and personal lives ↔ work and life。完全同义复述。</p>
+        <p><strong>❌ 干扰项排除：</strong>B) 偷换概念 — 原文谈的是优势(edge)，选项换成外貌吸引力(attractive)；C) 以偏概全 — 只保留 personal life，丢掉 professional 一面；D) 偷换概念 — edge 换成 energy（精力），熟词僻义误读。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>47.</strong> Why does science say the clothes one wears may affect their interaction with others?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">D</span> Different types of clothing convey different messages symbolically.</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">…because of the symbolic meaning that we assign to different types of clothing.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题，问原因。because of the symbolic meaning ↔ convey different messages symbolically，原封不动对应因果逻辑。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) 无中生有 — 原文从未提及 social and economic status；B) 偷换概念 — 把"象征意义影响互动"换成"决定受不受人喜欢"；C) 偷换概念 — 把"传递象征意义"换成"反映性格"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>48.</strong> How do the clothes we wear sway our evaluation of ourselves?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">B</span> By impacting how we feel about ourselves.</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">We also evaluate ourselves based on what we are wearing because of the way they make us feel.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题，问机制(How)。because of the way they make us feel ↔ By impacting how we feel about ourselves。衣服通过影响我们的感受来影响自我评价。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) 偷换概念 — feel（感受）换成 power of judgment（判断力）；C) 答非所问 — 原文没说"改变评判标准本身"；D) 张冠李戴 — symbolic messages 是P2的内容，挪到了P3。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>49.</strong> Why does the author say tailored jackets are associated with being 'dressed for success'?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">D</span> They may enable people to have the right mentality for doing business.</p>
+        <p><strong>📍 原文定位：</strong>P4: "<span class="hl">It seems that wearing formal office wear puts us in the right frame of mind to conduct business.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题，问原因。puts us in the right frame of mind to conduct business ↔ have the right mentality for doing business。mentality 是 frame of mind 的同义替换。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) necessary — 原文说"有帮助"而非"必须"；B) concentrate — 原文是 right frame of mind（正确心态），不是 concentrate（专注）；C) dominant position — 原文说的是 displaying dominance（展示支配力），不是"保持支配地位"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>50.</strong> What does the author think about wearing formal clothes when socializing?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">C</span> It is not advisable.</p>
+        <p><strong>📍 原文定位：</strong>P5: "<span class="hl">wearing formal wear isn't a great idea when we want to socialize … people tend to be less open and less able to relax when they wear formal clothes.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>作者态度题。isn't a great idea + less open + less able to relax → 不推荐在社交场合穿正装。not advisable 准确概括。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) It is beneficial — 与原文相反，原文说了社交场合穿正装不好；B) It proves to be rewarding — 正向评价，与原文反向；D) It does little harm — 弱化否定，原文明确说不好。</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- SECTION C PASSAGE 2: 仔细阅读2 — 植物肉                    -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div id="set3-sectionC2" class="section-card open">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>Section C · Passage 2 (51–55) — 植物肉：真的更健康吗？</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+
+    <h4>📖 原文精读</h4>
+    <div class="passage-box">
+      <p class="passage-para">
+        <span class="para-num">P1</span>
+        Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, it's a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. <mark class="answer-hl" data-q="Q51">Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P2</span>
+        Plant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat—the current superstars of the alternative protein sector—are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. <mark class="answer-hl" data-q="Q52">So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P3</span>
+        Many vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. <mark class="answer-hl" data-q="Q53">"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,"</mark> she wrote.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P4</span>
+        <mark class="answer-hl" data-q="Q54">Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P5</span>
+        <mark class="answer-hl" data-q="Q54">If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health.</mark> Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P6</span>
+        <mark class="answer-hl" data-q="Q55">However, just because it's plant-based doesn't mean it's health food. Most imitation meats are highly processed and contain high amounts of sodium (钠) compared to traditional beef.</mark>
+      </p>
+      <p class="passage-para">
+        <span class="para-num">P7</span>
+        These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. <mark class="answer-hl" data-q="Q55">Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today.</mark>
+      </p>
+    </div>
+
+    <h4>🌐 中文翻译</h4>
+    <div class="translation-box">
+      <p class="trans-para"><span class="para-num">P1</span> 植物基肉类即将出现在你附近的餐桌上，但它们值得在你的盘子里占有一席之地吗？如果你几年前尝试过蔬菜汉堡并认为它像橡胶一样且毫无味道，现在是再给无肉肉类一次机会的好时机。较新的品种模仿了肉类的外观、风味和质地。分析师预计无肉运动不会很快放缓；2021年的一份报告预测，到2030年该市场将飙升至740亿美元——增长957%。</p>
+      <p class="trans-para"><span class="para-num">P2</span> 植物基肉类不再只是素食主义者的选择。Impossible Foods和Beyond Meat等公司——目前替代蛋白质领域的超级明星——正在追求那些喜欢肉类但出于动物权利、健康或环境原因想要减少肉类消费的消费者。到目前为止，这是一个成功的策略：购买Beyond Burger和Impossible Foods产品的消费者中，超过十分之九的人也吃肉。</p>
+      <p class="trans-para"><span class="para-num">P3</span> 许多素食主义者实际上并不喜欢类似肉类的食物。当记者Joan Solsman——一位长期素食主义者——尝试Impossible Foods的一道菜时，她感到非常恶心以至于无法吃完。她写道："也许Impossible Foods已经破解了逼真假肉密码的最好标志就是我无法再咬一口。"</p>
+      <p class="trans-para"><span class="para-num">P4</span> 无肉肉类通常比牛肉更健康，因为它们不含胆固醇，而且是维生素、矿物质、蛋白质和纤维的良好来源。</p>
+      <p class="trans-para"><span class="para-num">P5</span> 如果无肉肉类可以帮助你坚持植物性饮食，那本身就能带来更好的健康。红肉不仅与癌症有关，而且研究表明，不吃肉的人血压更低、平均血糖更低、胆固醇水平也更低。</p>
+      <p class="trans-para"><span class="para-num">P6</span> 然而，仅仅因为它是植物基的并不意味着它是健康食品。与传统牛肉相比，大多数仿制肉类都经过高度加工，并含有大量钠。</p>
+      <p class="trans-para"><span class="para-num">P7</span> 这些新一代替代肉类获得了所有关注，但不要忘记全谷物和蔬菜。豆类是特别优秀的蛋白质替代品。它们营养丰富、价格低廉，而且比当今市场上任何加工过的无肉替代品都更可持续。</p>
+    </div>
+
+    <h4>🎯 逐题定位解析</h4>
+    <div class="strategy-box">
+
+      <div class="q-block">
+        <p class="q-title"><strong>51.</strong> What can we expect of plant-based meats?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">C</span> A huge boost in their consumption.</p>
+        <p><strong>📍 原文定位：</strong>P1: "<span class="hl">Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题（问预期）。the market will skyrocket … a 957 percent surge ↔ A huge boost in their consumption。市场规模激增=消费量大幅增长。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) 偷换概念 — "分析师们的预期"换成"对它们的分析兴趣"；B) 无中生有 — 原文没说企业投入推广；D) 偷换概念 — surge 的对象从"市场规模"换成"种类"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>52.</strong> What do we learn about consumers buying Beyond Burger and Impossible Foods products?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">A</span> They are mostly non-vegetarians.</p>
+        <p><strong>📍 原文定位：</strong>P2: "<span class="hl">More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>细节题。More than nine out of ten … also eat meat ↔ They are mostly non-vegetarians。超过十分之九也吃肉=大多数非素食者。</p>
+        <p><strong>❌ 干扰项排除：</strong>B/C/D 均犯"以偏概全"错误 — 原文并列了三类动机（animal rights, health, environmental），不能把其中一种说成"大多数"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>53.</strong> What can we conclude about Impossible Foods' products from Joan Solsman's remark?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">B</span> They very much resemble animal meat.</p>
+        <p><strong>📍 原文定位：</strong>P3: "<span class="hl">Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>推断题。cracked the code to realistic fake meat ↔ very much resemble animal meat。素食者吃不下去恰证明它太像真肉了——这是反讽式的证据。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) 答非所问 — 那是Q52的答案；C) 无中生有 — 原文没说是招牌菜；D) 偷换概念 — 把 realistic fake meat（逼真假肉）改成 sold as true fake meat。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>54.</strong> Why can the habit of eating a plant-based diet lead to better health?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">D</span> It helps to keep people away from red meat.</p>
+        <p><strong>📍 原文定位：</strong>P4–P5: "<span class="hl">Meatless meats are generally a healthier choice than beef … If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>因果推断题。植物性饮食带来更好健康的机制是——让人远离红肉。ditch meat ↔ keep people away from red meat。无肉肉类帮人坚持植物性饮食→远离红肉→更健康。</p>
+        <p><strong>❌ 干扰项排除：</strong>A) 夸大 — 说"消除任何癌症联系"过于绝对；B) 偷换 — 原文说 cholesterol-free，不是说降低胆固醇是主因；C) 无中生有 — 原文没说"增强免疫系统"。</p>
+      </div>
+
+      <div class="q-block">
+        <p class="q-title"><strong>55.</strong> What does the author recommend in the last paragraph?</p>
+        <p><strong>✅ 答案：</strong><span class="answer-badge">A</span> Eat more natural foods like beans.</p>
+        <p><strong>📍 原文定位：</strong>P6–P7: "<span class="hl">However, just because it's plant-based doesn't mean it's health food … Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today.</span>"</p>
+        <p><strong>🔍 解题思路：</strong>作者态度/建议题。先指出植物肉不一定健康（高度加工、高钠），再推荐豆类作为更优选择。Beans ← don't forget about whole grains and vegetables → Eat more natural foods like beans。</p>
+        <p><strong>❌ 干扰项排除：</strong>B) 反向 — 作者不推荐 processed meatless substitutes；C) 反向 — 作者没有推荐模仿真肉的品种；D) 无中生有 — 作者没说避免所有替代蛋白，只是说豆类比加工过的更好。</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- LISTENING NOTE (shared with Set 2)                            -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div id="set3-listening" class="section-card">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>🎧 听力部分说明 (与第2套共用)</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <div class="note-box">
+      <strong>📌 注意：</strong>Set 3 的听力部分与 Set 2 完全共用。答案相同：<br>
+      1 B · 2 D · 3 D · 4 A · 5 C · 6 D · 7 A · 8 C · 9 B · 10 C · 11 A · 12 C · 13 B · 14 B · 15 A · 16 B · 17 A · 18 D · 19 C · 20 D · 21 A · 22 B · 23 C · 24 D · 25 A
+    </div>
+    <p style="margin-top:12px;color:var(--text-light)">请参考 Set 2 的听力部分获取完整听力原文、翻译和逐题解析。</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- WRITING & TRANSLATION                                        -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div id="set3-writing" class="section-card">
+  <div class="section-header" onclick="toggleSection(this)">
+    <h3>✍️ 写作 & 翻译</h3>
+    <span class="toggle-icon">▼</span>
+  </div>
+  <div class="section-body">
+    <h4>📝 写作 (Writing)</h4>
+    <div class="passage-box">
+      <p><strong>题目：</strong>Suppose your university is organizing a forum on the development of students' cross-cultural communication abilities. You are now to write an essay to express your view. (120–180 words)</p>
+      <p><strong>题目中文：</strong>培养学生跨文化交际能力</p>
+    </div>
+
+    <h4>🌏 翻译 (Translation) — 15分钟便民生活圈</h4>
+    <div class="passage-box">
+      <p class="passage-para"><strong>原文：</strong>近年来，中国越来越多的城市着力打造"15分钟便民生活圈(convenient living circles)"。社区居民步行15分钟就能享受到日常所需的公共服务。生活圈内建有便利店、公园、健身场地、图书馆、学校、社区食堂、诊所等。生活圈的建立能够为居民提供更加便利、舒适、友好、愉悦的生活环境，更好地满足城市居民多元化的日常生活服务需求，提升居民的生活品质和幸福感。</p>
+    </div>
+    <div class="translation-box">
+      <p class="trans-para"><strong>参考译文：</strong>In recent years, more and more cities in China have been striving to build "15-minute convenient living circles." Community residents can access the public services they need in daily life within a 15-minute walk. Within these living circles, there are convenience stores, parks, fitness facilities, libraries, schools, community canteens, clinics, and more. The establishment of living circles can provide residents with a more convenient, comfortable, friendly, and pleasant living environment, better meet the diversified daily life service needs of urban residents, and improve their quality of life and sense of well-being.</p>
+    </div>
+    <table class="word-bank">
+      <thead><tr><th>关键词</th><th>英文</th></tr></thead>
+      <tbody>
+        <tr><td>便民生活圈</td><td>convenient living circles</td></tr>
+        <tr><td>公共服务</td><td>public services</td></tr>
+        <tr><td>便利店</td><td>convenience store</td></tr>
+        <tr><td>健身场地</td><td>fitness facilities</td></tr>
+        <tr><td>社区食堂</td><td>community canteen / dining hall</td></tr>
+        <tr><td>诊所</td><td>clinic</td></tr>
+        <tr><td>多元化</td><td>diversified</td></tr>
+        <tr><td>生活品质</td><td>quality of life</td></tr>
+        <tr><td>幸福感</td><td>sense of well-being / happiness</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+  <!-- SET 3 Translation -->
+  <div class="section-card open" id="set3-translation">
+    <div class="section-header" onclick="toggleSection(this)">
+      <span class="section-icon">🌐</span>
+      <span class="section-title">翻译 <small>· "15分钟便民生活圈"</small></span>
+      <span class="badge badge-blue">拆句法</span>
+      <span class="toggle-icon">▼</span>
+    </div>
+    <div class="section-body">
+      <h4>📄 中文原文</h4>
+      <div class="passage-box" style="background:#fffdf0;border-color:#fbd38d">
+        <p class="passage-para"><mark class="answer-hl" data-q="tr3-1">"15分钟便民生活圈"是指居民在步行15分钟的范围内就能满足大部分日常生活需求</mark>。在这个生活圈内，居民可以方便地找到<mark class="answer-hl" data-q="tr3-2">超市、药店、银行、学校和社区服务中心</mark>等基本设施。<mark class="answer-hl" data-q="tr3-3">这一理念的推广大大提高了居民的生活质量</mark>，使城市生活更加便利和舒适。</p>
+      </div>
+
+      <div class="strategy-box blue">
+        <h4>🧩 拆句策略</h4>
+        <ol class="step-list">
+          <li><strong>拆成3句</strong>：概念定义 → 具体设施 → 意义影响</li>
+          <li><strong>关键术语</strong>：15分钟便民生活圈 = 15-minute convenient living circle（可使用引号标注专有概念）</li>
+          <li><strong>关键动词</strong>：是指 = refers to | 满足...需求 = meet/satisfy daily needs | 推广 = promotion / implementation</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:.75rem">🌐 参考译文</h4>
+      <div class="translation-box">
+        <p class="trans-para"><mark class="answer-hl" data-q="tr3-1-en">The "15-minute convenient living circle" refers to the concept that residents can meet most of their daily needs within a 15-minute walk</mark>. Within this living circle, residents can conveniently access basic facilities such as <mark class="answer-hl" data-q="tr3-2-en">supermarkets, pharmacies, banks, schools, and community service centers</mark>. <mark class="answer-hl" data-q="tr3-3-en">The promotion of this concept has greatly improved residents' quality of life</mark>, making urban living more convenient and comfortable.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <p>📌 基于2025年6月英语四级三套真题 · 技巧解析为原创做题思路，非官方标准答案</p>
+  <p>真题来源：<a href="https://english-exam.lazynote.cn" target="_blank">懒笔记</a> · 仅供学习参考 · 黄色高亮 = 答案在原文中的精确位置</p>
+</footer>
+
+<script>
+function switchTab(tabId) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  document.querySelector('[data-tab="' + tabId + '"]').classList.add('active');
+  document.getElementById(tabId + '-content').classList.add('active');
+}
+function toggleSection(header) {
+  header.closest('.section-card').classList.toggle('open');
+}
+</script>
+
+</body>
+</html>
